@@ -268,6 +268,16 @@
     return K.mischen(liste, zufall).slice(0, anzahl);
   }
 
+  // Aufgaben einer Stufe aus der JSON-Datei; "gemischt": aus allen anderen Stufen
+  function quizAufgaben(stufe, daten, anzahl, zufall) {
+    let liste = stufe.aufgaben || [];
+    if (stufe.gemischt) {
+      liste = [];
+      daten.stufen.forEach(function (s) { if (!s.gemischt && s.aufgaben) liste = liste.concat(s.aufgaben); });
+    }
+    return auswahl(liste, anzahl, zufall);
+  }
+
   // ---------- Arbeitsblätter ----------
 
   /*
@@ -438,6 +448,7 @@
   K.starteBlatt = starteBlatt;
   K.blattAufgaben = blattAufgaben;
   K.auswahl = auswahl;
+  K.quizAufgaben = quizAufgaben;
   K.format = format;
   K.escape = escape;
   K.passt = passt;

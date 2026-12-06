@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Karten-Kompass · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+  <style>.b-bild svg { max-height: 30mm; } .gross svg { display: block; margin: 0 auto 4mm; max-height: 85mm; width: auto; }</style>
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="kompass.js"></script>
+  <script>
+    (function () {
+      const K = window.Knobelkiste;
+      K.starteStufenBlatt({
+        titel: "Karten-Kompass",
+        fach: "sachunterricht",
+        datei: "karten-kompass.json",
+        spalten: 2,
+        erzeugen: function (stufe, d, anzahl, zufall) { return window.Kompass.aufgaben(stufe, d, { richtung: 6, karte: 6, zeichen: 6, quiz: 7, muell: 8 }[stufe.art], zufall, true); },
+        ueberschrift: function () { return "Kreuze die richtige Antwort an."; },
+        darstellen: function (aufgaben, loesung, stufe) {
+          if (stufe.art !== "karte") return "";
+          const ohneBild = aufgaben.map(function (a) { return Object.assign({}, a, { blattBild: false }); });
+          return '<div class="gross">' + aufgaben[0].bild + "</div>" + K.blattAufgaben(ohneBild, loesung, "Schau auf die Karte. Kreuze die richtige Himmelsrichtung an.", 1, 1);
+        },
+        zusatz: function (stufe, loesung) {
+          if (!stufe.blattAufgabe) return "";
+          return '<section class="aufgabe"><h2><span class="nr">2</span>' + K.escape(stufe.blattAufgabe) + "</h2>" +
+            (loesung ? '<p class="loesung-text">Eigene Lösung</p>' : '<div class="schreib-linien"><div></div><div></div></div>') + "</section>";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

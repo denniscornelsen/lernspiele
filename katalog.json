@@ -25,6 +25,16 @@
         "groessen-messen": "Größen und Messen",
         "daten": "Daten, Häufigkeiten und Wahrscheinlichkeiten"
       }
+    },
+    "sachunterricht": {
+      "name": "Sachunterricht",
+      "bereiche": {
+        "natur-leben": "Natur und Leben",
+        "technik-arbeit": "Technik und Arbeit",
+        "raum-umwelt": "Raum, Umwelt und Mobilität",
+        "mensch-gemeinschaft": "Mensch und Gemeinschaft",
+        "zeit-kultur": "Zeit und Kultur"
+      }
     }
   },
   "spiele": [
@@ -179,6 +189,66 @@
       "fach": "mathe",
       "bereich": "daten",
       "ordner": "spiele/daten-zoo/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "forscher-station",
+      "titel": "Forscher-Station",
+      "beschreibung": "Körper, Wasser, Wald und Pflanzen: Rätsel aus der Natur.",
+      "fach": "sachunterricht",
+      "bereich": "natur-leben",
+      "ordner": "spiele/forscher-station/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "strom-werkstatt",
+      "titel": "Strom-Werkstatt",
+      "beschreibung": "Leuchtet die Lampe? Stromkreise, Leiter, Magnete und Sicherheit.",
+      "fach": "sachunterricht",
+      "bereich": "technik-arbeit",
+      "ordner": "spiele/strom-werkstatt/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "karten-kompass",
+      "titel": "Karten-Kompass",
+      "beschreibung": "Himmelsrichtungen, Karten lesen, Verkehrszeichen, Fahrrad und Müll trennen.",
+      "fach": "sachunterricht",
+      "bereich": "raum-umwelt",
+      "ordner": "spiele/karten-kompass/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "kinder-rat",
+      "titel": "Kinder-Rat",
+      "beschreibung": "Kinderrechte, Demokratie in der Klasse und gutes Zusammenleben.",
+      "fach": "sachunterricht",
+      "bereich": "mensch-gemeinschaft",
+      "ordner": "spiele/kinder-rat/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "zeitleiste",
+      "titel": "Zeitleiste",
+      "beschreibung": "Von der Steinzeit über Römer und Ritter bis heute.",
+      "fach": "sachunterricht",
+      "bereich": "zeit-kultur",
+      "ordner": "spiele/zeitleiste/",
       "klassen": [
         4
       ],

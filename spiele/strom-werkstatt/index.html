@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strom-Werkstatt · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .punkte { display: flex; gap: 6px; margin: 8px 0 12px; flex-wrap: wrap; }
+    .punkte span { width: 26px; height: 26px; border-radius: 50%; border: 3px solid #f9a825; opacity: 0.45; }
+    .punkte span.an { background: #f9a825; opacity: 1; }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="strom.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      K.starteSpiel({
+        spielId: "strom-werkstatt",
+        titel: "Strom-Werkstatt",
+        fach: "sachunterricht",
+        datei: "strom-werkstatt.json",
+        vorlesen: true,
+        anleitung: "In der Strom-Werkstatt wird getüftelt: Stromkreise, Leiter und Magnete. Wähle eine Werkbank:",
+        stufenWort: "Werkbank",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) { return window.Strom.aufgaben(stufe, d, anzahl); },
+        deko: function (el) {
+          return function (z) {
+            if (!z) { el.innerHTML = ""; return; }
+            let h = '<div class="punkte" aria-label="' + z.geloest + ' von ' + z.aufgaben.length + ' gelöst">';
+            for (let i = 0; i < z.aufgaben.length; i++) h += '<span class="' + (i < z.geloest ? "an" : "") + '"></span>';
+            el.innerHTML = h + "</div>";
+          };
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

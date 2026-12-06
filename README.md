@@ -1,7 +1,7 @@
 # Knobelkiste
 
 Lernspiele für die Grundschule, direkt im Browser. Ohne Installation, ohne Anmeldung, ohne Werbung.
-Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Klasse 4 (Kernlehrplan NRW): Deutsch und Mathe.
+Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Klasse 4 (Kernlehrplan NRW): Deutsch, Mathe und Sachunterricht.
 
 ## Spiele
 
@@ -20,6 +20,11 @@ Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Klasse 4
 | Formen-Baustelle | Mathe | Raum und Form | 4 | ja, mit Lösungsblatt |
 | Größen-Markt | Mathe | Größen und Messen | 4 | ja, mit Lösungsblatt |
 | Daten-Zoo | Mathe | Daten, Häufigkeiten und Wahrscheinlichkeiten | 4 | ja, mit Lösungsblatt |
+| Forscher-Station | Sachunterricht | Natur und Leben | 4 | ja, mit Lösungsblatt |
+| Strom-Werkstatt | Sachunterricht | Technik und Arbeit | 4 | ja, mit Lösungsblatt |
+| Karten-Kompass | Sachunterricht | Raum, Umwelt und Mobilität | 4 | ja, mit Lösungsblatt |
+| Kinder-Rat | Sachunterricht | Mensch und Gemeinschaft | 4 | ja, mit Lösungsblatt |
+| Zeitleiste | Sachunterricht | Zeit und Kultur | 4 | ja, mit Lösungsblatt |
 
 ## So ist das Projekt aufgebaut
 
@@ -83,6 +88,13 @@ Stufen mit Tipps und Merksätzen und, wo nötig, die Einstellungen: zum Beispiel
 Rechen-Labor, `max` im Zahlen-Tresor, Einheiten im Größen-Markt. Für Klasse 3 reicht oft eine Kopie mit kleineren Zahlen.
 Sachaufgaben (Größen-Markt) und Kombinieraufgaben (Daten-Zoo) sind Vorlagen: `{a}` und `{b}` werden durch Zufallszahlen
 aus dem Bereich `[von, bis, Schritt]` ersetzt, `rechnung` ist die Rechnung dazu, zum Beispiel `"a*b+c"`.
+
+### Sachunterricht
+
+Die Fragen stehen in `inhalte/sachunterricht/klasse-4/*.json`, je Stufe bei `aufgaben` (Auswahl-Aufgaben wie oben).
+`regel` ist der Merksatz oben auf dem Arbeitsblatt, `blattAufgabe` eine Schreibaufgabe darunter. Eine Stufe mit
+`"gemischt": true` nimmt Fragen aus allen anderen Stufen. Strom-Werkstatt und Karten-Kompass erzeugen einen Teil der
+Aufgaben selbst (Stromkreise, Magnete, Karten, Kompass) aus Listen in ihrer JSON-Datei, z. B. Leiter, Müll oder Orte.
 
 Neue Dateien bitte in `sw.js` bei `DATEIEN` eintragen und die Zahl bei `VERSION` um eins erhöhen. Änderungen erscheinen online sofort beim nächsten Laden; der Offline-Speicher wird nur genutzt, wenn das WLAN weg ist.
 

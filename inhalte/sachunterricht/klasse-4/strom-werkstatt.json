@@ -1,0 +1,175 @@
+{
+  "klasse": 4,
+  "proRunde": 8,
+  "leiter": {
+    "ja": [
+      "ein Eisennagel",
+      "ein Kupferdraht",
+      "Alufolie",
+      "eine Büroklammer aus Metall",
+      "ein Schlüssel",
+      "eine Münze",
+      "ein Löffel aus Metall",
+      "eine Bleistiftmine"
+    ],
+    "nein": [
+      "ein Holzstab",
+      "ein Lineal aus Plastik",
+      "ein Gummiband",
+      "ein Glas",
+      "ein Blatt Papier",
+      "ein Wollfaden",
+      "ein Radiergummi",
+      "ein Korken"
+    ]
+  },
+  "magnet": {
+    "ja": [
+      "ein Eisennagel",
+      "eine Büroklammer aus Stahl",
+      "eine Schraube aus Eisen",
+      "eine Stecknadel",
+      "ein Kronkorken"
+    ],
+    "nein": [
+      "Alufolie",
+      "ein Holzstab",
+      "ein Glas",
+      "ein Lineal aus Plastik",
+      "ein Blatt Papier",
+      "ein Kupferdraht",
+      "ein Goldring",
+      "ein Radiergummi"
+    ]
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Stromkreis",
+      "art": "stromkreis",
+      "beschreibung": "Leuchtet die Lampe?",
+      "beispiel": "Schalter zu und kein Draht unterbrochen: Die Lampe leuchtet.",
+      "tipp": "Fahre mit dem Finger den Weg vom Pluspol über die Lampe zum Minuspol. Ist der Weg irgendwo unterbrochen?",
+      "regel": "Die Lampe leuchtet nur, wenn der Stromkreis geschlossen ist: Batterie, Lampe, Schalter und Drähte ohne Lücke."
+    },
+    {
+      "nummer": 2,
+      "name": "Leiter",
+      "art": "leiter",
+      "beschreibung": "Leitet das den Strom?",
+      "beispiel": "Metall leitet, Holz nicht.",
+      "tipp": "Die meisten Metalle leiten Strom. Holz, Plastik, Gummi, Glas und Papier leiten nicht.",
+      "regel": "Leiter (z. B. Metalle) lassen Strom durch. Nichtleiter (z. B. Holz, Plastik, Gummi, Glas) lassen keinen Strom durch."
+    },
+    {
+      "nummer": 3,
+      "name": "Magnete",
+      "art": "magnet",
+      "beschreibung": "Anziehen oder abstoßen?",
+      "beispiel": "Nordpol und Südpol ziehen sich an.",
+      "tipp": "Ungleiche Pole (N und S) ziehen sich an, gleiche Pole (N und N, S und S) stoßen sich ab. Magnete ziehen Eisen an.",
+      "regel": "Ungleiche Pole ziehen sich an, gleiche Pole stoßen sich ab. Magnete ziehen Dinge aus Eisen oder Stahl an."
+    },
+    {
+      "nummer": 4,
+      "name": "Sicher mit Strom",
+      "art": "quiz",
+      "beschreibung": "Gefahren und Energie sparen",
+      "beispiel": "Niemals etwas in die Steckdose stecken!",
+      "tipp": "Strom aus der Steckdose ist lebensgefährlich. Für Versuche nimmt man nur Batterien.",
+      "regel": "Strom aus der Steckdose ist lebensgefährlich! Versuche nur mit Batterien. Strom sparen hilft der Umwelt.",
+      "aufgaben": [
+        {
+          "frage": "Womit darfst du Versuche zum Stromkreis machen?",
+          "optionen": [
+            "mit einer Flachbatterie (4,5 V)",
+            "mit der Steckdose",
+            "mit einer Stromleitung"
+          ],
+          "loesung": "mit einer Flachbatterie (4,5 V)"
+        },
+        {
+          "frage": "Was darfst du niemals tun?",
+          "optionen": [
+            "etwas in die Steckdose stecken",
+            "eine Batterie anschauen",
+            "das Licht ausschalten"
+          ],
+          "loesung": "etwas in die Steckdose stecken"
+        },
+        {
+          "frage": "Ein Kabel ist kaputt und die Drähte sind zu sehen. Was tust du?",
+          "optionen": [
+            "nicht anfassen und einem Erwachsenen Bescheid sagen",
+            "selbst reparieren",
+            "mit nassen Händen anfassen"
+          ],
+          "loesung": "nicht anfassen und einem Erwachsenen Bescheid sagen"
+        },
+        {
+          "frage": "Warum soll man elektrische Geräte nicht mit nassen Händen anfassen?",
+          "optionen": [
+            "Wasser leitet Strom, das ist gefährlich.",
+            "Die Geräte werden schmutzig.",
+            "Das Wasser wird kalt."
+          ],
+          "loesung": "Wasser leitet Strom, das ist gefährlich."
+        },
+        {
+          "frage": "Wie kannst du Strom sparen?",
+          "optionen": [
+            "Licht ausschalten, wenn du den Raum verlässt",
+            "den Fernseher immer anlassen",
+            "alle Lampen gleichzeitig einschalten"
+          ],
+          "loesung": "Licht ausschalten, wenn du den Raum verlässt"
+        },
+        {
+          "frage": "Welche Energie ist erneuerbar?",
+          "optionen": [
+            "Sonnenenergie",
+            "Kohle",
+            "Erdöl"
+          ],
+          "loesung": "Sonnenenergie"
+        },
+        {
+          "frage": "Was wandelt Windenergie in Strom um?",
+          "optionen": [
+            "ein Windrad",
+            "ein Fahrrad ohne Licht",
+            "ein Regenschirm"
+          ],
+          "loesung": "ein Windrad"
+        },
+        {
+          "frage": "Wohin gehören leere Batterien?",
+          "optionen": [
+            "in eine Sammelbox für Batterien",
+            "in den Hausmüll",
+            "in die Natur"
+          ],
+          "loesung": "in eine Sammelbox für Batterien"
+        },
+        {
+          "frage": "Was zeigt dieses Schild mit einem Blitz in einem gelben Dreieck?",
+          "optionen": [
+            "Achtung, gefährliche elektrische Spannung",
+            "Achtung, Gewitter",
+            "Hier gibt es Taschenlampen"
+          ],
+          "loesung": "Achtung, gefährliche elektrische Spannung"
+        },
+        {
+          "frage": "Was passiert bei einem Gewitter draußen am sichersten?",
+          "optionen": [
+            "Schutz in einem Haus oder Auto suchen",
+            "unter einen einzelnen Baum stellen",
+            "auf einen Hügel steigen"
+          ],
+          "loesung": "Schutz in einem Haus oder Auto suchen"
+        }
+      ]
+    }
+  ]
+}
