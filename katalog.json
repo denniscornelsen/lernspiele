@@ -35,6 +35,14 @@
         "mensch-gemeinschaft": "Mensch und Gemeinschaft",
         "zeit-kultur": "Zeit und Kultur"
       }
+    },
+    "englisch": {
+      "name": "Englisch",
+      "bereiche": {
+        "hoeren": "Hören",
+        "wortschatz": "Wörter",
+        "saetze": "Sätze und Dialoge"
+      }
     }
   },
   "spiele": [
@@ -249,6 +257,42 @@
       "fach": "sachunterricht",
       "bereich": "zeit-kultur",
       "ordner": "spiele/zeitleiste/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "listen-and-click",
+      "titel": "Listen & Click",
+      "beschreibung": "Hör genau zu: Farben, Zahlen, Wörter und Uhrzeiten auf Englisch.",
+      "fach": "englisch",
+      "bereich": "hoeren",
+      "ordner": "spiele/listen-and-click/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "word-wizard",
+      "titel": "Word Wizard",
+      "beschreibung": "Englische Wörter zu Tieren, Essen, Kleidung, Schule und mehr.",
+      "fach": "englisch",
+      "bereich": "wortschatz",
+      "ordner": "spiele/word-wizard/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "sentence-builder",
+      "titel": "Sentence Builder",
+      "beschreibung": "Baue englische Sätze und Fragen und finde die passende Antwort.",
+      "fach": "englisch",
+      "bereich": "saetze",
+      "ordner": "spiele/sentence-builder/",
       "klassen": [
         4
       ],

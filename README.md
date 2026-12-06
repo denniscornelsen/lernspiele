@@ -1,7 +1,7 @@
 # Knobelkiste
 
 Lernspiele für die Grundschule, direkt im Browser. Ohne Installation, ohne Anmeldung, ohne Werbung.
-Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Klasse 4 (Kernlehrplan NRW): Deutsch, Mathe und Sachunterricht.
+Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Klasse 4 (Kernlehrplan NRW): Deutsch, Mathe, Sachunterricht und Englisch.
 
 ## Spiele
 
@@ -25,6 +25,9 @@ Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Klasse 4
 | Karten-Kompass | Sachunterricht | Raum, Umwelt und Mobilität | 4 | ja, mit Lösungsblatt |
 | Kinder-Rat | Sachunterricht | Mensch und Gemeinschaft | 4 | ja, mit Lösungsblatt |
 | Zeitleiste | Sachunterricht | Zeit und Kultur | 4 | ja, mit Lösungsblatt |
+| Listen & Click | Englisch | Hören | 4 | ja, Partnerblatt mit Lösungsblatt |
+| Word Wizard | Englisch | Wörter | 4 | ja, mit Lösungsblatt |
+| Sentence Builder | Englisch | Sätze und Dialoge | 4 | ja, mit Lösungsblatt |
 
 ## So ist das Projekt aufgebaut
 
@@ -95,6 +98,13 @@ Die Fragen stehen in `inhalte/sachunterricht/klasse-4/*.json`, je Stufe bei `auf
 `regel` ist der Merksatz oben auf dem Arbeitsblatt, `blattAufgabe` eine Schreibaufgabe darunter. Eine Stufe mit
 `"gemischt": true` nimmt Fragen aus allen anderen Stufen. Strom-Werkstatt und Karten-Kompass erzeugen einen Teil der
 Aufgaben selbst (Stromkreise, Magnete, Karten, Kompass) aus Listen in ihrer JSON-Datei, z. B. Leiter, Müll oder Orte.
+
+### Englisch
+
+Alle englischen Wörter stehen in `inhalte/englisch/klasse-4/woerter.json` (nach Themen, jeweils `["englisch", "deutsch"]`,
+dazu die Farben). Word Wizard und Listen & Click nutzen diese Datei. Die Sätze des Sentence Builders stehen in
+`sentence-builder.json` (einfach als ganzer Satz mit Punkt oder Fragezeichen). Vorgelesen wird mit einer englischen Stimme
+des Browsers. Gibt es keine, erscheint der Text.
 
 Neue Dateien bitte in `sw.js` bei `DATEIEN` eintragen und die Zahl bei `VERSION` um eins erhöhen. Änderungen erscheinen online sofort beim nächsten Laden; der Offline-Speicher wird nur genutzt, wenn das WLAN weg ist.
 

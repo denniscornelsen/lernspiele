@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Listen &amp; Click · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+  <style>
+    .karte { border: 2px dashed #555; border-radius: 8px; padding: 10px 14px; margin-top: 16px; }
+    .karte h3 { margin: 0 0 6px; font-size: 1rem; }
+    .karte ol { margin: 0; padding-left: 1.4em; columns: 2; column-gap: 24px; }
+  </style>
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="hoeren.js"></script>
+  <script>
+    (function () {
+      const K = window.Knobelkiste;
+      K.starteStufenBlatt({
+        titel: "Listen & Click",
+        fach: "englisch",
+        datei: "listen-and-click.json",
+        dateien: { woerter: "woerter.json" },
+        regel: function () { return "Partnerarbeit: Ein Kind liest die Wörter auf der Karte auf Englisch vor, das andere hört zu und kreuzt an."; },
+        erzeugen: function (stufe, d, anzahl, zufall) { return window.Hoeren.aufgaben(stufe, d, 8, zufall); },
+        darstellen: function (aufgaben, loesung, stufe, d) {
+          const deutsch = {};
+          d.woerter.farben.forEach(function (f) { deutsch[f[0]] = f[1]; });
+          const fuers = aufgaben.map(function (a) {
+            return { typ: "auswahl", frage: "Was hörst du?", optionen: a.optionen.map(function (o) { return a.farben ? deutsch[o] : o; }), loesung: a.farben ? deutsch[a.loesung] : a.loesung };
+          });
+          return K.blattAufgaben(fuers, loesung, "Hör zu und kreuze an.", 1, 2) +
+            '<div class="karte"><h3>' + (loesung ? "Vorlesekarte" : "Vorlesekarte: abschneiden und dem Partner geben") + "</h3><ol>" +
+            aufgaben.map(function (a) { return '<li lang="en">' + K.escape(a.sagen) + "</li>"; }).join("") + "</ol></div>";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

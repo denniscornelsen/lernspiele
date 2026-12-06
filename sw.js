@@ -5,7 +5,7 @@
  * wird die gespeicherte Version gezeigt.
  * Bei neuen Dateien: VERSION erhöhen und Datei in DATEIEN eintragen.
  */
-const VERSION = "knobelkiste-v9";
+const VERSION = "knobelkiste-v10";
 const DATEIEN = [
   "./",
   "index.html",
@@ -98,7 +98,20 @@ const DATEIEN = [
   "inhalte/sachunterricht/klasse-4/kinder-rat.json",
   "spiele/zeitleiste/arbeitsblatt.html",
   "spiele/zeitleiste/index.html",
-  "inhalte/sachunterricht/klasse-4/zeitleiste.json"
+  "inhalte/sachunterricht/klasse-4/zeitleiste.json",
+  "spiele/listen-and-click/arbeitsblatt.html",
+  "spiele/listen-and-click/hoeren.js",
+  "spiele/listen-and-click/index.html",
+  "inhalte/englisch/klasse-4/listen-and-click.json",
+  "spiele/word-wizard/arbeitsblatt.html",
+  "spiele/word-wizard/index.html",
+  "spiele/word-wizard/wizard.js",
+  "inhalte/englisch/klasse-4/word-wizard.json",
+  "spiele/sentence-builder/arbeitsblatt.html",
+  "spiele/sentence-builder/index.html",
+  "spiele/sentence-builder/saetze.js",
+  "inhalte/englisch/klasse-4/sentence-builder.json",
+  "inhalte/englisch/klasse-4/woerter.json"
 ];
 
 self.addEventListener("install", function (event) {

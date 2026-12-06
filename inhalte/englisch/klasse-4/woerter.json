@@ -1,0 +1,515 @@
+{
+  "klasse": 4,
+  "proRunde": 8,
+  "themen": {
+    "animals": {
+      "name": "Animals – Tiere",
+      "woerter": [
+        [
+          "dog",
+          "der Hund"
+        ],
+        [
+          "cat",
+          "die Katze"
+        ],
+        [
+          "horse",
+          "das Pferd"
+        ],
+        [
+          "cow",
+          "die Kuh"
+        ],
+        [
+          "pig",
+          "das Schwein"
+        ],
+        [
+          "sheep",
+          "das Schaf"
+        ],
+        [
+          "bird",
+          "der Vogel"
+        ],
+        [
+          "fish",
+          "der Fisch"
+        ],
+        [
+          "rabbit",
+          "das Kaninchen"
+        ],
+        [
+          "mouse",
+          "die Maus"
+        ],
+        [
+          "elephant",
+          "der Elefant"
+        ],
+        [
+          "lion",
+          "der Löwe"
+        ],
+        [
+          "monkey",
+          "der Affe"
+        ],
+        [
+          "snake",
+          "die Schlange"
+        ],
+        [
+          "duck",
+          "die Ente"
+        ]
+      ]
+    },
+    "food": {
+      "name": "Food – Essen",
+      "woerter": [
+        [
+          "apple",
+          "der Apfel"
+        ],
+        [
+          "banana",
+          "die Banane"
+        ],
+        [
+          "bread",
+          "das Brot"
+        ],
+        [
+          "cheese",
+          "der Käse"
+        ],
+        [
+          "milk",
+          "die Milch"
+        ],
+        [
+          "water",
+          "das Wasser"
+        ],
+        [
+          "egg",
+          "das Ei"
+        ],
+        [
+          "orange juice",
+          "der Orangensaft"
+        ],
+        [
+          "chicken",
+          "das Hähnchen"
+        ],
+        [
+          "potato",
+          "die Kartoffel"
+        ],
+        [
+          "carrot",
+          "die Karotte"
+        ],
+        [
+          "cake",
+          "der Kuchen"
+        ],
+        [
+          "ice cream",
+          "das Eis"
+        ],
+        [
+          "sandwich",
+          "das Sandwich"
+        ],
+        [
+          "tea",
+          "der Tee"
+        ]
+      ]
+    },
+    "clothes": {
+      "name": "Clothes – Kleidung",
+      "woerter": [
+        [
+          "T-shirt",
+          "das T-Shirt"
+        ],
+        [
+          "trousers",
+          "die Hose"
+        ],
+        [
+          "shoes",
+          "die Schuhe"
+        ],
+        [
+          "dress",
+          "das Kleid"
+        ],
+        [
+          "skirt",
+          "der Rock"
+        ],
+        [
+          "jacket",
+          "die Jacke"
+        ],
+        [
+          "hat",
+          "der Hut"
+        ],
+        [
+          "cap",
+          "die Mütze / Kappe"
+        ],
+        [
+          "socks",
+          "die Socken"
+        ],
+        [
+          "jumper",
+          "der Pullover"
+        ],
+        [
+          "scarf",
+          "der Schal"
+        ],
+        [
+          "gloves",
+          "die Handschuhe"
+        ]
+      ]
+    },
+    "school": {
+      "name": "School – Schule",
+      "woerter": [
+        [
+          "pencil",
+          "der Bleistift"
+        ],
+        [
+          "pen",
+          "der Füller / Kuli"
+        ],
+        [
+          "rubber",
+          "der Radiergummi"
+        ],
+        [
+          "ruler",
+          "das Lineal"
+        ],
+        [
+          "book",
+          "das Buch"
+        ],
+        [
+          "bag",
+          "die Tasche"
+        ],
+        [
+          "pencil case",
+          "das Mäppchen"
+        ],
+        [
+          "scissors",
+          "die Schere"
+        ],
+        [
+          "glue",
+          "der Kleber"
+        ],
+        [
+          "teacher",
+          "die Lehrerin / der Lehrer"
+        ],
+        [
+          "board",
+          "die Tafel"
+        ],
+        [
+          "desk",
+          "der Schreibtisch / Tisch"
+        ]
+      ]
+    },
+    "family": {
+      "name": "Family – Familie",
+      "woerter": [
+        [
+          "mother",
+          "die Mutter"
+        ],
+        [
+          "father",
+          "der Vater"
+        ],
+        [
+          "sister",
+          "die Schwester"
+        ],
+        [
+          "brother",
+          "der Bruder"
+        ],
+        [
+          "grandma",
+          "die Oma"
+        ],
+        [
+          "grandpa",
+          "der Opa"
+        ],
+        [
+          "baby",
+          "das Baby"
+        ],
+        [
+          "aunt",
+          "die Tante"
+        ],
+        [
+          "uncle",
+          "der Onkel"
+        ],
+        [
+          "cousin",
+          "der Cousin / die Cousine"
+        ],
+        [
+          "friend",
+          "der Freund / die Freundin"
+        ],
+        [
+          "family",
+          "die Familie"
+        ]
+      ]
+    },
+    "body": {
+      "name": "Body – Körper",
+      "woerter": [
+        [
+          "head",
+          "der Kopf"
+        ],
+        [
+          "eye",
+          "das Auge"
+        ],
+        [
+          "ear",
+          "das Ohr"
+        ],
+        [
+          "nose",
+          "die Nase"
+        ],
+        [
+          "mouth",
+          "der Mund"
+        ],
+        [
+          "hand",
+          "die Hand"
+        ],
+        [
+          "arm",
+          "der Arm"
+        ],
+        [
+          "leg",
+          "das Bein"
+        ],
+        [
+          "foot",
+          "der Fuß"
+        ],
+        [
+          "hair",
+          "die Haare"
+        ],
+        [
+          "tooth",
+          "der Zahn"
+        ],
+        [
+          "knee",
+          "das Knie"
+        ]
+      ]
+    },
+    "weather": {
+      "name": "Weather – Wetter",
+      "woerter": [
+        [
+          "sunny",
+          "sonnig"
+        ],
+        [
+          "rainy",
+          "regnerisch"
+        ],
+        [
+          "windy",
+          "windig"
+        ],
+        [
+          "cloudy",
+          "bewölkt"
+        ],
+        [
+          "snowy",
+          "verschneit"
+        ],
+        [
+          "cold",
+          "kalt"
+        ],
+        [
+          "hot",
+          "heiß"
+        ],
+        [
+          "warm",
+          "warm"
+        ],
+        [
+          "spring",
+          "der Frühling"
+        ],
+        [
+          "summer",
+          "der Sommer"
+        ],
+        [
+          "autumn",
+          "der Herbst"
+        ],
+        [
+          "winter",
+          "der Winter"
+        ]
+      ]
+    },
+    "days": {
+      "name": "Days and months – Tage und Monate",
+      "woerter": [
+        [
+          "Monday",
+          "Montag"
+        ],
+        [
+          "Tuesday",
+          "Dienstag"
+        ],
+        [
+          "Wednesday",
+          "Mittwoch"
+        ],
+        [
+          "Thursday",
+          "Donnerstag"
+        ],
+        [
+          "Friday",
+          "Freitag"
+        ],
+        [
+          "Saturday",
+          "Samstag"
+        ],
+        [
+          "Sunday",
+          "Sonntag"
+        ],
+        [
+          "January",
+          "Januar"
+        ],
+        [
+          "March",
+          "März"
+        ],
+        [
+          "May",
+          "Mai"
+        ],
+        [
+          "July",
+          "Juli"
+        ],
+        [
+          "October",
+          "Oktober"
+        ],
+        [
+          "December",
+          "Dezember"
+        ]
+      ]
+    }
+  },
+  "farben": [
+    [
+      "red",
+      "rot",
+      "#e53935"
+    ],
+    [
+      "blue",
+      "blau",
+      "#1e88e5"
+    ],
+    [
+      "green",
+      "grün",
+      "#43a047"
+    ],
+    [
+      "yellow",
+      "gelb",
+      "#fdd835"
+    ],
+    [
+      "orange",
+      "orange",
+      "#fb8c00"
+    ],
+    [
+      "purple",
+      "lila",
+      "#8e24aa"
+    ],
+    [
+      "pink",
+      "rosa",
+      "#f48fb1"
+    ],
+    [
+      "brown",
+      "braun",
+      "#6d4c41"
+    ],
+    [
+      "black",
+      "schwarz",
+      "#212121"
+    ],
+    [
+      "white",
+      "weiß",
+      "#ffffff"
+    ],
+    [
+      "grey",
+      "grau",
+      "#9e9e9e"
+    ]
+  ]
+}

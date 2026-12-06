@@ -106,6 +106,19 @@
     }
   };
 
+  // Hauptdatei laden, dazu optionale weitere Dateien (o.zusatz: { name: "datei.json" } → daten[name])
+  function ladeAlles(o, fach, klasse, pfad) {
+    return (o.datei ? K.ladeJSON(pfad) : Promise.resolve({})).then(function (d) {
+      const namen = Object.keys(o.dateien || {});
+      return Promise.all(namen.map(function (n) {
+        return K.ladeJSON("inhalte/" + fach + "/klasse-" + klasse + "/" + o.dateien[n]);
+      })).then(function (extra) {
+        namen.forEach(function (n, i) { d[n] = extra[i]; });
+        return d;
+      });
+    });
+  }
+
   // ---------- Spielablauf ----------
 
   function starteSpiel(o) {
@@ -252,7 +265,7 @@
     }
 
     const pfad = "inhalte/" + fach + "/klasse-" + klasse + "/" + o.datei;
-    (o.datei ? K.ladeJSON(pfad) : Promise.resolve({})).then(function (d) {
+    ladeAlles(o, fach, klasse, pfad).then(function (d) {
       daten = d;
       if (o.deko) deko = o.deko($("r-deko"), daten);
       wahlZeigen();
@@ -306,7 +319,7 @@
     function neueNummer() { return 1000 + Math.floor(Math.random() * 9000); }
 
     const pfad = "inhalte/" + fach + "/klasse-" + klasse + "/" + o.datei;
-    (o.datei ? K.ladeJSON(pfad) : Promise.resolve({})).then(function (daten) {
+    ladeAlles(o, fach, klasse, pfad).then(function (daten) {
       const liste = o.auswahl(daten);
       liste.forEach(function (x) {
         const opt = document.createElement("option");
@@ -395,7 +408,7 @@
    */
   function starteStufenBlatt(o) {
     starteBlatt({
-      titel: o.titel, datei: o.datei, fach: o.fach,
+      titel: o.titel, datei: o.datei, fach: o.fach, dateien: o.dateien,
       auswahl: function (d) { return d.stufen.map(function (s) { return { wert: s.nummer, text: s.name }; }); },
       zeichnen: function (d, wert, zufall, loesung) {
         const stufe = d.stufen.find(function (s) { return String(s.nummer) === wert; });
