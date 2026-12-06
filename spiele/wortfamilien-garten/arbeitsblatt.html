@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Wortfamilien-Garten · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      const REGELN = {
+        1: "Wörter mit demselben Wortstamm gehören zu einer Wortfamilie: fahren, Fahrer, Fahrrad, Abfahrt.",
+        2: "Der Wortstamm ist der Kern des Wortes. Lass Vorsilben und Nachsilben weg: Fahrer → fahr.",
+        3: "Vorsilben stehen vor dem Wortstamm und ändern die Bedeutung: ver-, be-, ent-, ab-, er-.",
+        4: "-heit, -keit und -ung machen Nomen (groß). -lich, -ig und -isch machen Adjektive (klein)."
+      };
+      K.starteBlatt({
+        titel: "Wortfamilien-Garten",
+        datei: "wortfamilien-garten.json",
+        auswahl: function (d) {
+          return d.stufen.map(function (s) { return { wert: s.nummer, text: s.name }; });
+        },
+        zeichnen: function (d, wert, zufall, loesung) {
+          const stufe = d.stufen.find(function (s) { return String(s.nummer) === wert; });
+          const aufgaben = K.auswahl(stufe.aufgaben, 10, zufall).map(function (a) {
+            return Object.assign({}, a, { optionen: K.mischen(a.optionen, zufall) });
+          });
+          return '<p class="regel">' + REGELN[stufe.nummer] + "</p>" +
+            K.blattAufgaben(aufgaben, loesung, "Kreuze das richtige Wort oder die richtige Silbe an.") +
+            '<section class="aufgabe"><h2><span class="nr">2</span>Sammle Wörter aus der Wortfamilie <strong>spielen</strong>.</h2>' +
+            (loesung ? '<p class="loesung-text">z. B. Spieler, Spielplatz, Spielzeug, verspielt, Spielerin, abspielen</p>'
+              : '<div class="schreib-linien"><div></div><div></div></div>') + "</section>";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

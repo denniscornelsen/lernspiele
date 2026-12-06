@@ -11,6 +11,9 @@ Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Deutsch 
 | Lese-Expedition | Deutsch | Lesen | 4 | ja, mit Lösungsblatt |
 | Geschichten-Werkstatt | Deutsch | Schreiben | 4 | ja, mit Lösungsblatt |
 | Rechtschreib-Detektive | Deutsch | Schreiben (Rechtschreibung) | 4 | ja, mit Lösungsblatt |
+| Zeitmaschine | Deutsch | Sprache untersuchen (Zeitformen) | 4 | ja, mit Lösungsblatt |
+| Satzglieder-Zug | Deutsch | Sprache untersuchen (Satzglieder) | 4 | ja, mit Lösungsblatt |
+| Wortfamilien-Garten | Deutsch | Schreiben (Wortbausteine) | 4 | ja, mit Lösungsblatt |
 
 ## So ist das Projekt aufgebaut
 
@@ -19,6 +22,7 @@ index.html                 Startseite: Klasse wählen, dann Spiel
 katalog.json               Liste aller Spiele (Klasse, Fach, Bereich)
 sw.js                      Offline-Speicher, damit die Spiele auch bei schwachem WLAN laufen
 gemeinsam/                 Design, Schrift (Andika), Sterne, Vorlesen, Farbeinstellungen
+  runde.js                 gemeinsamer Spielablauf und Arbeitsblatt-Rahmen für neue Spiele
 spiele/<spiel>/            Spielcode und Arbeitsblatt, gleich für alle Klassen
 inhalte/<fach>/klasse-N/   Wörter, Sätze und Stufen für eine Klasse
 ```
@@ -50,6 +54,18 @@ Die Fälle der Rechtschreib-Detektive stehen in `inhalte/deutsch/klasse-4/rechts
 (Werkzeugen) sortiert. Die Lücke ist ein `_`, zum Beispiel `{ "text": "der Hun_", "optionen": ["d", "t"], "loesung": "d",
 "probe": "die Hun▢e", "beweis": "die Hunde" }`. `probe` sieht das Kind im Spiel als Hilfe, `beweis` steht auf dem Lösungsblatt.
 Die Akte „gemischt“ nimmt automatisch Fälle aus allen anderen Akten.
+
+### Spiele mit dem gemeinsamen Ablauf (Zeitmaschine, Satzglieder-Zug, Wortfamilien-Garten)
+
+Diese Spiele nutzen `gemeinsam/runde.js`. Ihre Inhalte haben Stufen mit Aufgaben. Eine Auswahl-Aufgabe sieht so aus:
+`{ "frage": "Welches Wort gehört zur Wortfamilie **fahren**?", "optionen": ["Fahrrad", "Farbe", "fallen"], "loesung": "Fahrrad", "tipp": "..." }`.
+In `frage` wird `**so**` fett und `[so]` farbig markiert. `tipp` erscheint nach dem ersten Fehler, nach dem zweiten Fehler die Lösung.
+
+- Zeitmaschine (`zeitmaschine.json`): `ziel` ist die Zeitform, die oben in der Zeitanzeige leuchtet.
+- Satzglieder-Zug (`satzglieder-zug.json`): Bei `saetze` steht jeder Satz als Liste von Satzgliedern mit `rolle`
+  (S Subjekt, P Prädikat, A Akkusativobjekt, D Dativobjekt, Z Zeit oder Ort). Das erste Satzglied klein schreiben
+  (außer Namen), das Spiel macht es selbst groß. Die Umstellprobe entsteht automatisch aus diesen Sätzen.
+- Wortfamilien-Garten (`wortfamilien-garten.json`): nur Auswahl-Aufgaben.
 
 Neue Dateien bitte in `sw.js` bei `DATEIEN` eintragen und die Zahl bei `VERSION` um eins erhöhen. Änderungen erscheinen online sofort beim nächsten Laden; der Offline-Speicher wird nur genutzt, wenn das WLAN weg ist.
 

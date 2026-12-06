@@ -66,6 +66,42 @@
         4
       ],
       "arbeitsblatt": true
+    },
+    {
+      "id": "zeitmaschine",
+      "titel": "Zeitmaschine",
+      "beschreibung": "Reise durch die Zeit: Präsens, Präteritum, Perfekt und Futur.",
+      "fach": "deutsch",
+      "bereich": "sprache-untersuchen",
+      "ordner": "spiele/zeitmaschine/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "satzglieder-zug",
+      "titel": "Satzglieder-Zug",
+      "beschreibung": "Jeder Waggon ist ein Satzglied. Finde Subjekt, Prädikat und Objekte.",
+      "fach": "deutsch",
+      "bereich": "sprache-untersuchen",
+      "ordner": "spiele/satzglieder-zug/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "wortfamilien-garten",
+      "titel": "Wortfamilien-Garten",
+      "beschreibung": "Wortstamm, Vorsilben und Nachsilben: Lass den Garten blühen.",
+      "fach": "deutsch",
+      "bereich": "schreiben",
+      "ordner": "spiele/wortfamilien-garten/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
     }
   ]
 }

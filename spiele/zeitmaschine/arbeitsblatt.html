@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Zeitmaschine · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      K.starteBlatt({
+        titel: "Zeitmaschine",
+        datei: "zeitmaschine.json",
+        auswahl: function (d) {
+          return d.stufen.map(function (s) { return { wert: s.nummer, text: s.name }; });
+        },
+        zeichnen: function (d, wert, zufall, loesung) {
+          const stufe = d.stufen.find(function (s) { return String(s.nummer) === wert; });
+          let liste = stufe.aufgaben;
+          if (stufe.gemischt) { liste = []; d.stufen.forEach(function (s) { if (!s.gemischt) liste = liste.concat(s.aufgaben); }); }
+          const aufgaben = K.auswahl(liste, 10, zufall).map(function (a) {
+            return Object.assign({}, a, { optionen: a.festeReihenfolge ? a.optionen : K.mischen(a.optionen, zufall) });
+          });
+          const regel = '<p class="regel">Präsens: ich spiele · Präteritum: ich spielte, ich ging · Perfekt: ich habe gespielt, ich bin gegangen · Futur: ich werde spielen</p>';
+          return regel + K.blattAufgaben(aufgaben, loesung, stufe.nummer === 1 ? "Kreuze die Zeitform an." : "Kreuze die richtige Verbform an.") +
+            '<section class="aufgabe"><h2><span class="nr">2</span>Schreibe drei Sätze über dein letztes Wochenende im Perfekt.</h2>' +
+            (loesung ? '<p class="loesung-text">Eigene Lösung, z. B.: Ich habe Fußball gespielt.</p>' : '<div class="schreib-linien"><div></div><div></div><div></div></div>') + "</section>";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

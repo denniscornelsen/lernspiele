@@ -1,0 +1,478 @@
+{
+ "klasse": 4,
+ "proRunde": 8,
+ "stufen": [
+  {
+   "nummer": 1,
+   "name": "Wortfamilien",
+   "beschreibung": "Welches Wort gehört dazu?",
+   "beispiel": "fahren → Fahrrad",
+   "aufgaben": [
+    {
+     "frage": "Welches Wort gehört zur Wortfamilie **fahren**?",
+     "optionen": [
+      "Fahrrad",
+      "Farbe",
+      "fallen"
+     ],
+     "loesung": "Fahrrad",
+     "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. fahr: fahren, Fahrer, Fahrrad."
+    },
+    {
+     "frage": "Welches Wort gehört zur Wortfamilie **spielen**?",
+     "optionen": [
+      "Spielplatz",
+      "spülen",
+      "Spiegel"
+     ],
+     "loesung": "Spielplatz",
+     "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. fahr: fahren, Fahrer, Fahrrad."
+    },
+    {
+     "frage": "Welches Wort gehört zur Wortfamilie **lesen**?",
+     "optionen": [
+      "Leser",
+      "leer",
+      "lassen"
+     ],
+     "loesung": "Leser",
+     "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. fahr: fahren, Fahrer, Fahrrad."
+    },
+    {
+     "frage": "Welches Wort gehört zur Wortfamilie **backen**?",
+     "optionen": [
+      "Bäckerei",
+      "Backe",
+      "packen"
+     ],
+     "loesung": "Bäckerei",
+     "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. fahr: fahren, Fahrer, Fahrrad."
+    },
+    {
+     "frage": "Welches Wort gehört zur Wortfamilie **schreiben**?",
+     "optionen": [
+      "Schreibtisch",
+      "schreien",
+      "scheinen"
+     ],
+     "loesung": "Schreibtisch",
+     "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. fahr: fahren, Fahrer, Fahrrad."
+    },
+    {
+     "frage": "Welches Wort gehört zur Wortfamilie **Hand**?",
+     "optionen": [
+      "handeln",
+      "Hund",
+      "Wand"
+     ],
+     "loesung": "handeln",
+     "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. fahr: fahren, Fahrer, Fahrrad."
+    },
+    {
+     "frage": "Welches Wort gehört zur Wortfamilie **fliegen**?",
+     "optionen": [
+      "Flugzeug",
+      "Fliese",
+      "flicken"
+     ],
+     "loesung": "Flugzeug",
+     "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. fahr: fahren, Fahrer, Fahrrad."
+    },
+    {
+     "frage": "Welches Wort gehört zur Wortfamilie **Freund**?",
+     "optionen": [
+      "freundlich",
+      "freuen",
+      "Frau"
+     ],
+     "loesung": "freundlich",
+     "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. fahr: fahren, Fahrer, Fahrrad."
+    },
+    {
+     "frage": "Welches Wort gehört zur Wortfamilie **Kind**?",
+     "optionen": [
+      "kindisch",
+      "Rind",
+      "kennen"
+     ],
+     "loesung": "kindisch",
+     "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. fahr: fahren, Fahrer, Fahrrad."
+    },
+    {
+     "frage": "Welches Wort gehört zur Wortfamilie **wohnen**?",
+     "optionen": [
+      "Wohnung",
+      "wohl",
+      "Wolle"
+     ],
+     "loesung": "Wohnung",
+     "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. fahr: fahren, Fahrer, Fahrrad."
+    },
+    {
+     "frage": "Welches Wort gehört zur Wortfamilie **trinken**?",
+     "optionen": [
+      "Getränk",
+      "Trecker",
+      "Tritt"
+     ],
+     "loesung": "Getränk",
+     "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. fahr: fahren, Fahrer, Fahrrad."
+    },
+    {
+     "frage": "Welches Wort gehört zur Wortfamilie **schlafen**?",
+     "optionen": [
+      "schläfrig",
+      "Schlauch",
+      "Schaf"
+     ],
+     "loesung": "schläfrig",
+     "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. fahr: fahren, Fahrer, Fahrrad."
+    }
+   ]
+  },
+  {
+   "nummer": 2,
+   "name": "Wortstamm",
+   "beschreibung": "Finde den Kern des Wortes",
+   "beispiel": "Fahrer → fahr",
+   "aufgaben": [
+    {
+     "frage": "Was ist der Wortstamm von **Fahrer**?",
+     "optionen": [
+      "fahr",
+      "fah",
+      "rer"
+     ],
+     "loesung": "fahr",
+     "tipp": "Lass die Vorsilben und Nachsilben weg. Der Stamm bleibt übrig. Aus ä wird oft a: Bäcker → back."
+    },
+    {
+     "frage": "Was ist der Wortstamm von **Spielerin**?",
+     "optionen": [
+      "spiel",
+      "spi",
+      "erin"
+     ],
+     "loesung": "spiel",
+     "tipp": "Lass die Vorsilben und Nachsilben weg. Der Stamm bleibt übrig. Aus ä wird oft a: Bäcker → back."
+    },
+    {
+     "frage": "Was ist der Wortstamm von **Wohnung**?",
+     "optionen": [
+      "wohn",
+      "woh",
+      "ung"
+     ],
+     "loesung": "wohn",
+     "tipp": "Lass die Vorsilben und Nachsilben weg. Der Stamm bleibt übrig. Aus ä wird oft a: Bäcker → back."
+    },
+    {
+     "frage": "Was ist der Wortstamm von **verlaufen**?",
+     "optionen": [
+      "lauf",
+      "ver",
+      "laufen"
+     ],
+     "loesung": "lauf",
+     "tipp": "Lass die Vorsilben und Nachsilben weg. Der Stamm bleibt übrig. Aus ä wird oft a: Bäcker → back."
+    },
+    {
+     "frage": "Was ist der Wortstamm von **Bäckerei**?",
+     "optionen": [
+      "back",
+      "bäck",
+      "erei"
+     ],
+     "loesung": "back",
+     "tipp": "Lass die Vorsilben und Nachsilben weg. Der Stamm bleibt übrig. Aus ä wird oft a: Bäcker → back."
+    },
+    {
+     "frage": "Was ist der Wortstamm von **Lehrerin**?",
+     "optionen": [
+      "lehr",
+      "leh",
+      "rerin"
+     ],
+     "loesung": "lehr",
+     "tipp": "Lass die Vorsilben und Nachsilben weg. Der Stamm bleibt übrig. Aus ä wird oft a: Bäcker → back."
+    },
+    {
+     "frage": "Was ist der Wortstamm von **gefährlich**?",
+     "optionen": [
+      "fahr",
+      "gefähr",
+      "lich"
+     ],
+     "loesung": "fahr",
+     "tipp": "Lass die Vorsilben und Nachsilben weg. Der Stamm bleibt übrig. Aus ä wird oft a: Bäcker → back."
+    },
+    {
+     "frage": "Was ist der Wortstamm von **Schreiber**?",
+     "optionen": [
+      "schreib",
+      "schrei",
+      "ber"
+     ],
+     "loesung": "schreib",
+     "tipp": "Lass die Vorsilben und Nachsilben weg. Der Stamm bleibt übrig. Aus ä wird oft a: Bäcker → back."
+    },
+    {
+     "frage": "Was ist der Wortstamm von **Freundschaft**?",
+     "optionen": [
+      "freund",
+      "schaft",
+      "freu"
+     ],
+     "loesung": "freund",
+     "tipp": "Lass die Vorsilben und Nachsilben weg. Der Stamm bleibt übrig. Aus ä wird oft a: Bäcker → back."
+    },
+    {
+     "frage": "Was ist der Wortstamm von **unglücklich**?",
+     "optionen": [
+      "glück",
+      "un",
+      "lich"
+     ],
+     "loesung": "glück",
+     "tipp": "Lass die Vorsilben und Nachsilben weg. Der Stamm bleibt übrig. Aus ä wird oft a: Bäcker → back."
+    }
+   ]
+  },
+  {
+   "nummer": 3,
+   "name": "Vorsilben",
+   "beschreibung": "ver-, be-, ent-, ab-, er-",
+   "beispiel": "ver + stecken → verstecken",
+   "aufgaben": [
+    {
+     "frage": "Der Dieb hat sich hinter dem Baum ___steckt.",
+     "optionen": [
+      "ver",
+      "be",
+      "ab"
+     ],
+     "loesung": "ver",
+     "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+    },
+    {
+     "frage": "Ich ___suche meine Oma im Krankenhaus.",
+     "optionen": [
+      "be",
+      "ver",
+      "ab"
+     ],
+     "loesung": "be",
+     "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+    },
+    {
+     "frage": "Der Bus ___fährt um acht Uhr.",
+     "optionen": [
+      "ab",
+      "ver",
+      "be"
+     ],
+     "loesung": "ab",
+     "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+    },
+    {
+     "frage": "Die Kinder ___lachen den Clown.",
+     "optionen": [
+      "be",
+      "ab",
+      "ent"
+     ],
+     "loesung": "be",
+     "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+    },
+    {
+     "frage": "Ich habe meinen Schlüssel ___loren.",
+     "optionen": [
+      "ver",
+      "ent",
+      "be"
+     ],
+     "loesung": "ver",
+     "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+    },
+    {
+     "frage": "Der Vogel ist aus dem Käfig ___flogen.",
+     "optionen": [
+      "ent",
+      "be",
+      "ab"
+     ],
+     "loesung": "ent",
+     "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+    },
+    {
+     "frage": "Kannst du mir das Wort ___klären?",
+     "optionen": [
+      "er",
+      "ent",
+      "ab"
+     ],
+     "loesung": "er",
+     "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+    },
+    {
+     "frage": "Wir ___reisen morgen in den Urlaub.",
+     "optionen": [
+      "ver",
+      "be",
+      "ent"
+     ],
+     "loesung": "ver",
+     "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+    },
+    {
+     "frage": "Bitte ___schreibe dein Haustier.",
+     "optionen": [
+      "be",
+      "ver",
+      "ab"
+     ],
+     "loesung": "be",
+     "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+    },
+    {
+     "frage": "Das Eis ist in der Sonne ___schmolzen.",
+     "optionen": [
+      "ge",
+      "be",
+      "ab"
+     ],
+     "loesung": "ge",
+     "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+    }
+   ]
+  },
+  {
+   "nummer": 4,
+   "name": "Nachsilben",
+   "beschreibung": "-heit, -keit, -ung, -lich, -ig",
+   "beispiel": "frei → Freiheit",
+   "aufgaben": [
+    {
+     "frage": "Aus **frei** wird **Frei___**",
+     "optionen": [
+      "heit",
+      "keit",
+      "ung"
+     ],
+     "loesung": "heit",
+     "tipp": "-heit, -keit und -ung machen aus Wörtern Nomen (groß!). -lich, -ig und -isch machen Adjektive (klein)."
+    },
+    {
+     "frage": "Aus **freundlich** wird **Freundlich___**",
+     "optionen": [
+      "keit",
+      "heit",
+      "ung"
+     ],
+     "loesung": "keit",
+     "tipp": "-heit, -keit und -ung machen aus Wörtern Nomen (groß!). -lich, -ig und -isch machen Adjektive (klein)."
+    },
+    {
+     "frage": "Aus **wohnen** wird **Wohn___**",
+     "optionen": [
+      "ung",
+      "heit",
+      "keit"
+     ],
+     "loesung": "ung",
+     "tipp": "-heit, -keit und -ung machen aus Wörtern Nomen (groß!). -lich, -ig und -isch machen Adjektive (klein)."
+    },
+    {
+     "frage": "Aus **krank** wird **Krank___**",
+     "optionen": [
+      "heit",
+      "keit",
+      "ung"
+     ],
+     "loesung": "heit",
+     "tipp": "-heit, -keit und -ung machen aus Wörtern Nomen (groß!). -lich, -ig und -isch machen Adjektive (klein)."
+    },
+    {
+     "frage": "Aus **ordnen** wird **Ordn___**",
+     "optionen": [
+      "ung",
+      "heit",
+      "keit"
+     ],
+     "loesung": "ung",
+     "tipp": "-heit, -keit und -ung machen aus Wörtern Nomen (groß!). -lich, -ig und -isch machen Adjektive (klein)."
+    },
+    {
+     "frage": "Aus **traurig** wird **Traurig___**",
+     "optionen": [
+      "keit",
+      "heit",
+      "ung"
+     ],
+     "loesung": "keit",
+     "tipp": "-heit, -keit und -ung machen aus Wörtern Nomen (groß!). -lich, -ig und -isch machen Adjektive (klein)."
+    },
+    {
+     "frage": "Aus **dunkel** wird **Dunkel___**",
+     "optionen": [
+      "heit",
+      "keit",
+      "ung"
+     ],
+     "loesung": "heit",
+     "tipp": "-heit, -keit und -ung machen aus Wörtern Nomen (groß!). -lich, -ig und -isch machen Adjektive (klein)."
+    },
+    {
+     "frage": "Aus **üben** wird **Üb___**",
+     "optionen": [
+      "ung",
+      "heit",
+      "keit"
+     ],
+     "loesung": "ung",
+     "tipp": "-heit, -keit und -ung machen aus Wörtern Nomen (groß!). -lich, -ig und -isch machen Adjektive (klein)."
+    },
+    {
+     "frage": "Aus **Freund** wird **freund___**",
+     "optionen": [
+      "lich",
+      "ig",
+      "isch"
+     ],
+     "loesung": "lich",
+     "tipp": "-heit, -keit und -ung machen aus Wörtern Nomen (groß!). -lich, -ig und -isch machen Adjektive (klein)."
+    },
+    {
+     "frage": "Aus **Sonne** wird **sonn___**",
+     "optionen": [
+      "ig",
+      "lich",
+      "isch"
+     ],
+     "loesung": "ig",
+     "tipp": "-heit, -keit und -ung machen aus Wörtern Nomen (groß!). -lich, -ig und -isch machen Adjektive (klein)."
+    },
+    {
+     "frage": "Aus **Kind** wird **kind___**",
+     "optionen": [
+      "isch",
+      "ig",
+      "lich"
+     ],
+     "loesung": "isch",
+     "tipp": "-heit, -keit und -ung machen aus Wörtern Nomen (groß!). -lich, -ig und -isch machen Adjektive (klein)."
+    },
+    {
+     "frage": "Aus **Gefahr** wird **gefähr___**",
+     "optionen": [
+      "lich",
+      "ig",
+      "isch"
+     ],
+     "loesung": "lich",
+     "tipp": "-heit, -keit und -ung machen aus Wörtern Nomen (groß!). -lich, -ig und -isch machen Adjektive (klein)."
+    }
+   ]
+  }
+ ]
+}

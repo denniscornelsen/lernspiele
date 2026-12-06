@@ -1,0 +1,346 @@
+{
+ "klasse": 4,
+ "proRunde": 8,
+ "saetze": [
+  [
+   {
+    "text": "der Hund",
+    "rolle": "S"
+   },
+   {
+    "text": "frisst",
+    "rolle": "P"
+   },
+   {
+    "text": "einen Knochen",
+    "rolle": "A"
+   }
+  ],
+  [
+   {
+    "text": "die Lehrerin",
+    "rolle": "S"
+   },
+   {
+    "text": "erklärt",
+    "rolle": "P"
+   },
+   {
+    "text": "den Kindern",
+    "rolle": "D"
+   },
+   {
+    "text": "die Aufgabe",
+    "rolle": "A"
+   }
+  ],
+  [
+   {
+    "text": "Mia",
+    "rolle": "S"
+   },
+   {
+    "text": "schenkt",
+    "rolle": "P"
+   },
+   {
+    "text": "ihrer Freundin",
+    "rolle": "D"
+   },
+   {
+    "text": "ein Buch",
+    "rolle": "A"
+   }
+  ],
+  [
+   {
+    "text": "mein Bruder",
+    "rolle": "S"
+   },
+   {
+    "text": "spielt",
+    "rolle": "P"
+   },
+   {
+    "text": "jeden Tag",
+    "rolle": "Z"
+   },
+   {
+    "text": "Fußball",
+    "rolle": "A"
+   }
+  ],
+  [
+   {
+    "text": "die Katze",
+    "rolle": "S"
+   },
+   {
+    "text": "jagt",
+    "rolle": "P"
+   },
+   {
+    "text": "eine Maus",
+    "rolle": "A"
+   }
+  ],
+  [
+   {
+    "text": "Opa",
+    "rolle": "S"
+   },
+   {
+    "text": "erzählt",
+    "rolle": "P"
+   },
+   {
+    "text": "uns",
+    "rolle": "D"
+   },
+   {
+    "text": "eine Geschichte",
+    "rolle": "A"
+   }
+  ],
+  [
+   {
+    "text": "der Postbote",
+    "rolle": "S"
+   },
+   {
+    "text": "bringt",
+    "rolle": "P"
+   },
+   {
+    "text": "Frau Weber",
+    "rolle": "D"
+   },
+   {
+    "text": "einen Brief",
+    "rolle": "A"
+   }
+  ],
+  [
+   {
+    "text": "wir",
+    "rolle": "S"
+   },
+   {
+    "text": "besuchen",
+    "rolle": "P"
+   },
+   {
+    "text": "am Sonntag",
+    "rolle": "Z"
+   },
+   {
+    "text": "unsere Oma",
+    "rolle": "A"
+   }
+  ],
+  [
+   {
+    "text": "das Baby",
+    "rolle": "S"
+   },
+   {
+    "text": "schläft",
+    "rolle": "P"
+   },
+   {
+    "text": "im Kinderwagen",
+    "rolle": "Z"
+   }
+  ],
+  [
+   {
+    "text": "der Koch",
+    "rolle": "S"
+   },
+   {
+    "text": "gibt",
+    "rolle": "P"
+   },
+   {
+    "text": "dem Gast",
+    "rolle": "D"
+   },
+   {
+    "text": "die Suppe",
+    "rolle": "A"
+   }
+  ],
+  [
+   {
+    "text": "die Kinder",
+    "rolle": "S"
+   },
+   {
+    "text": "bauen",
+    "rolle": "P"
+   },
+   {
+    "text": "im Garten",
+    "rolle": "Z"
+   },
+   {
+    "text": "ein Baumhaus",
+    "rolle": "A"
+   }
+  ],
+  [
+   {
+    "text": "Jonas",
+    "rolle": "S"
+   },
+   {
+    "text": "hilft",
+    "rolle": "P"
+   },
+   {
+    "text": "seinem Vater",
+    "rolle": "D"
+   }
+  ],
+  [
+   {
+    "text": "der Wind",
+    "rolle": "S"
+   },
+   {
+    "text": "weht",
+    "rolle": "P"
+   },
+   {
+    "text": "die Blätter",
+    "rolle": "A"
+   },
+   {
+    "text": "vom Baum",
+    "rolle": "Z"
+   }
+  ],
+  [
+   {
+    "text": "Lena",
+    "rolle": "S"
+   },
+   {
+    "text": "malt",
+    "rolle": "P"
+   },
+   {
+    "text": "ein buntes Bild",
+    "rolle": "A"
+   }
+  ],
+  [
+   {
+    "text": "unser Nachbar",
+    "rolle": "S"
+   },
+   {
+    "text": "repariert",
+    "rolle": "P"
+   },
+   {
+    "text": "am Samstag",
+    "rolle": "Z"
+   },
+   {
+    "text": "sein Fahrrad",
+    "rolle": "A"
+   }
+  ],
+  [
+   {
+    "text": "die Oma",
+    "rolle": "S"
+   },
+   {
+    "text": "strickt",
+    "rolle": "P"
+   },
+   {
+    "text": "ihrem Enkel",
+    "rolle": "D"
+   },
+   {
+    "text": "einen Schal",
+    "rolle": "A"
+   }
+  ]
+ ],
+ "rollen": {
+  "P": {
+   "name": "Prädikat",
+   "frage": "Was tut jemand? Klicke auf das **Prädikat**.",
+   "tipp": "Das Prädikat ist das Verb. Es steht im Aussagesatz an zweiter Stelle."
+  },
+  "S": {
+   "name": "Subjekt",
+   "frage": "Wer oder was tut etwas? Klicke auf das **Subjekt**.",
+   "tipp": "Frage: Wer oder was …? Setze das Prädikat ein, z. B.: Wer oder was frisst?"
+  },
+  "A": {
+   "name": "Akkusativobjekt",
+   "frage": "Wen oder was? Klicke auf das **Akkusativobjekt**.",
+   "tipp": "Frage mit wen oder was und dem Prädikat, z. B.: Wen oder was frisst der Hund?"
+  },
+  "D": {
+   "name": "Dativobjekt",
+   "frage": "Wem? Klicke auf das **Dativobjekt**.",
+   "tipp": "Frage mit wem und dem Prädikat, z. B.: Wem hilft Jonas?"
+  }
+ },
+ "stufen": [
+  {
+   "nummer": 1,
+   "name": "Prädikat",
+   "beschreibung": "Finde das Verb im Satz",
+   "beispiel": "Der Hund [frisst] einen Knochen.",
+   "rollen": [
+    "P"
+   ]
+  },
+  {
+   "nummer": 2,
+   "name": "Subjekt",
+   "beschreibung": "Wer oder was?",
+   "beispiel": "[Der Hund] frisst einen Knochen.",
+   "rollen": [
+    "S"
+   ]
+  },
+  {
+   "nummer": 3,
+   "name": "Objekte",
+   "beschreibung": "Wen oder was? Wem?",
+   "beispiel": "Mia schenkt [ihrer Freundin] [ein Buch].",
+   "rollen": [
+    "A",
+    "D"
+   ]
+  },
+  {
+   "nummer": 4,
+   "name": "Umstellprobe",
+   "beschreibung": "Waggons umstellen, ohne dass der Satz kaputtgeht",
+   "beispiel": "Einen Knochen frisst der Hund.",
+   "umstellen": true
+  },
+  {
+   "nummer": 5,
+   "name": "Gemischt",
+   "beschreibung": "Alle Satzglieder",
+   "beispiel": "",
+   "rollen": [
+    "P",
+    "S",
+    "A",
+    "D"
+   ],
+   "proRunde": 10
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zeitmaschine · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .zeitanzeige { display: flex; gap: 6px; margin-bottom: 12px; background: #263238; border-radius: 14px; padding: 8px; }
+    .zeitanzeige span { flex: 1; text-align: center; color: #78909c; font-weight: 700; padding: 8px 4px; border-radius: 8px; font-size: 0.9rem; }
+    .zeitanzeige span.an { background: #ffca28; color: #263238; box-shadow: 0 0 14px #ffca28; }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      const ZEITEN = ["Präteritum", "Perfekt", "Präsens", "Futur"];
+      K.starteSpiel({
+        spielId: "zeitmaschine",
+        titel: "Zeitmaschine",
+        datei: "zeitmaschine.json",
+        vorlesen: true,
+        anleitung: "Steig ein! Die Zeitmaschine reist in die Vergangenheit und in die Zukunft. Bilde die richtige Verbform. Wähle ein Reiseziel:",
+        stufenWort: "Reise",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) {
+          let liste = stufe.aufgaben;
+          if (stufe.gemischt) {
+            liste = [];
+            d.stufen.forEach(function (s) { if (!s.gemischt) liste = liste.concat(s.aufgaben); });
+          }
+          return K.auswahl(liste, anzahl);
+        },
+        // Anzeige oben: Wohin reist die Zeitmaschine gerade?
+        deko: function (el) {
+          return function (zustand) {
+            if (!zustand) { el.innerHTML = ""; return; }
+            const ziel = zustand.aufgaben[zustand.index].ziel;
+            el.innerHTML = '<div class="zeitanzeige" aria-label="Reiseziel: ' + ziel + '">' + ZEITEN.map(function (z) {
+              return '<span class="' + (z === ziel ? "an" : "") + '">' + z + "</span>";
+            }).join("") + "</div>";
+          };
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

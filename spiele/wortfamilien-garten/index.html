@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wortfamilien-Garten · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .garten { display: flex; justify-content: center; margin-bottom: 8px; }
+    .garten svg { width: 100%; max-width: 520px; height: auto; }
+    .garten .blume { transition: transform 0.5s; transform-origin: center bottom; transform-box: fill-box; }
+    .garten .blume.neu { animation: wachsen 0.6s ease-out; }
+    @keyframes wachsen { from { transform: scale(0); } to { transform: scale(1); } }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      const FARBEN = ["#e53935", "#fb8c00", "#fdd835", "#8e24aa", "#1e88e5", "#ec407a"];
+
+      // Eine Blume pro gelöster Aufgabe
+      function blume(i, gesamt) {
+        const x = 30 + i * (460 / Math.max(1, gesamt - 1));
+        const h = 40 + (i % 3) * 12;
+        const f = FARBEN[i % FARBEN.length];
+        let blaetter = "";
+        for (let k = 0; k < 5; k++) {
+          const w = k * 72;
+          blaetter += '<ellipse cx="' + x + '" cy="' + (110 - h - 9) + '" rx="6" ry="10" fill="' + f + '" transform="rotate(' + w + " " + x + " " + (110 - h) + ')"/>';
+        }
+        return '<g class="blume' + "" + '"><line x1="' + x + '" y1="110" x2="' + x + '" y2="' + (110 - h) + '" stroke="#388e3c" stroke-width="4"/>' +
+          '<ellipse cx="' + (x + 7) + '" cy="' + (110 - h / 2) + '" rx="8" ry="4" fill="#66bb6a"/>' + blaetter +
+          '<circle cx="' + x + '" cy="' + (110 - h) + '" r="6" fill="#fff59d"/></g>';
+      }
+
+      K.starteSpiel({
+        spielId: "wortfamilien-garten",
+        titel: "Wortfamilien-Garten",
+        datei: "wortfamilien-garten.json",
+        vorlesen: true,
+        anleitung: "In diesem Garten wachsen Wörter. Für jede richtige Antwort blüht eine neue Blume. Wähle ein Beet:",
+        stufenWort: "Beet",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) { return K.auswahl(stufe.aufgaben, anzahl); },
+        deko: function (el) {
+          return function (zustand, ereignis) {
+            if (!zustand) { el.innerHTML = ""; return; }
+            let svg = '<svg viewBox="0 0 520 125" role="img" aria-label="Garten mit ' + zustand.geloest + ' Blumen">' +
+              '<rect x="0" y="108" width="520" height="17" rx="6" fill="#8d6e63"/>';
+            for (let i = 0; i < zustand.geloest; i++) svg += blume(i, zustand.aufgaben.length);
+            el.innerHTML = '<div class="garten">' + svg + "</svg></div>";
+            if (ereignis === "richtig") {
+              const alle = el.querySelectorAll(".blume");
+              alle[alle.length - 1].classList.add("neu");
+            }
+          };
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
