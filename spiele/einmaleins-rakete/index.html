@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Einmaleins-Rakete · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .weltall { background: linear-gradient(90deg, #1a237e, #311b92); border-radius: 14px; padding: 6px 10px; margin-bottom: 12px; }
+    .weltall svg { display: block; width: 100%; height: auto; }
+    .rakete { transition: transform 0.6s ease-out; }
+    #r-inhalt .r-frage strong { font-size: 1.6rem; }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="mal.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+
+      // Die Rakete fliegt mit jeder gelösten Aufgabe ein Stück weiter zum Planeten
+      function weltall(geloest, gesamt) {
+        const x = 20 + (geloest / Math.max(gesamt, 1)) * 400;
+        let sterne = "";
+        for (let i = 0; i < 18; i++) sterne += '<circle cx="' + ((i * 97) % 500) + '" cy="' + (8 + (i * 37) % 74) + '" r="' + (i % 3 === 0 ? 2 : 1.2) + '" fill="#fff" opacity="0.8"/>';
+        return '<svg viewBox="0 0 500 90" role="img" aria-label="Rakete: ' + geloest + " von " + gesamt + ' Aufgaben">' + sterne +
+          '<circle cx="470" cy="45" r="26" fill="#ffb300"/><ellipse cx="470" cy="45" rx="40" ry="8" fill="none" stroke="#ffe082" stroke-width="3"/>' +
+          '<g class="rakete" transform="translate(' + x + ' 0)">' +
+          '<path d="M0 37 L-14 30 L-14 60 L0 53 Z" fill="#ff7043"/>' +
+          '<path d="M0 32 L40 32 Q62 45 40 58 L0 58 Z" fill="#eceff1" stroke="#90a4ae" stroke-width="2"/>' +
+          '<circle cx="34" cy="45" r="6" fill="#4fc3f7" stroke="#0277bd" stroke-width="2"/>' +
+          '<path d="M6 32 L-4 20 L16 32 Z M6 58 L-4 70 L16 58 Z" fill="#e53935"/></g></svg>';
+      }
+
+      K.starteSpiel({
+        spielId: "einmaleins-rakete",
+        titel: "Einmaleins-Rakete",
+        fach: "mathe",
+        datei: "einmaleins-rakete.json",
+        anleitung: "3, 2, 1, Start! Jede richtige Aufgabe bringt die Rakete näher zum Planeten. Wähle eine Mission:",
+        stufenWort: "Mission",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) { return window.Einmaleins.aufgaben(stufe, d, anzahl); },
+        deko: function (el) {
+          return function (z) {
+            if (!z) { el.innerHTML = ""; return; }
+            el.innerHTML = '<div class="weltall">' + weltall(z.geloest, z.aufgaben.length) + "</div>";
+          };
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

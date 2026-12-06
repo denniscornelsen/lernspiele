@@ -43,9 +43,20 @@
     }
   };
 
-  function ueberschlag(st, r) {
-    const art = ["plus", "minus", "mal1"][Math.floor(r() * 3)];
-    const x = ARTEN[art](st, r);
+  // Eine Rechnung erzeugen; mit "max" (z. B. Klasse 3: bis 1 000) so lange neu, bis alle Zahlen passen
+  function rechnung(art, stufe, r) {
+    let x;
+    for (let i = 0; i < 50; i++) {
+      x = ARTEN[art](stufe.stellen, r);
+      if (!stufe.max || Math.max(x.a, x.ergebnis) <= stufe.max) break;
+    }
+    return x;
+  }
+
+  function ueberschlag(stufe, r) {
+    const arten = stufe.arten || ["plus", "minus", "mal1"];
+    const art = arten[Math.floor(r() * arten.length)];
+    const x = rechnung(art, stufe, r);
     const e = x.ergebnis;
     const p = Math.pow(10, String(e).length - 2);
     const falsch = K.mischen([e * 10, Math.round(e / 10), e + 3 * p, Math.max(1, e - 3 * p)], r)
@@ -62,8 +73,8 @@
     const r = zufall || Math.random;
     const liste = [];
     for (let i = 0; i < anzahl; i++) {
-      if (stufe.art === "ueberschlag") { liste.push(ueberschlag(stufe.stellen, r)); continue; }
-      const x = ARTEN[stufe.art](stufe.stellen, r);
+      if (stufe.art === "ueberschlag") { liste.push(ueberschlag(stufe, r)); continue; }
+      const x = rechnung(stufe.art, stufe, r);
       liste.push(Object.assign(x, {
         typ: stufe.art === "geteilt" ? "eingabe" : "schriftlich",
         frage: K.zahlText(x.a) + " " + ZEICHEN[x.op] + " " + K.zahlText(x.b) + " = ?",

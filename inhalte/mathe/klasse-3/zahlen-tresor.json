@@ -1,0 +1,83 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "max": 1000,
+  "stellen": [
+    "Einer",
+    "Zehner",
+    "Hunderter"
+  ],
+  "kuerzel": [
+    "E",
+    "Z",
+    "H"
+  ],
+  "nachbarn": [
+    10,
+    100
+  ],
+  "rundenBis": 2,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Stellenwerte",
+      "art": "stellenwert",
+      "beschreibung": "Welche Ziffer steht wo?",
+      "beispiel": "4[7]3: 7 Zehner",
+      "tipp": "Zähle von rechts: Einer, Zehner, Hunderter.",
+      "regel": "H Hunderter · Z Zehner · E Einer. In 473 stehen 4 H, 7 Z und 3 E.",
+      "blattText": "Löse die Aufgaben zu den Stellenwerten."
+    },
+    {
+      "nummer": 2,
+      "name": "Zahlen bauen",
+      "art": "zusammensetzen",
+      "beschreibung": "Aus Hundertern, Zehnern und Einern eine Zahl bauen",
+      "beispiel": "3 H + 4 Z + 5 E = 345",
+      "tipp": "Schreibe die Ziffern in eine Stellenwerttafel. Leere Stellen bekommen eine 0.",
+      "regel": "H Hunderter · Z Zehner · E Einer. Leere Stellen bekommen eine 0: 3 H + 5 E = 305.",
+      "blattText": "Schreibe die Zahl."
+    },
+    {
+      "nummer": 3,
+      "name": "Nachbarn",
+      "art": "nachbarn",
+      "beschreibung": "Vorgänger, Nachfolger, Nachbarzehner und Nachbarhunderter",
+      "beispiel": "Nachfolger von 399: 400",
+      "tipp": "Vorgänger ist 1 weniger, Nachfolger ist 1 mehr. Achte auf den Übergang bei 9.",
+      "regel": "Vorgänger: 1 weniger · Nachfolger: 1 mehr · Nachbarzehner von 347: 340 und 350 · Nachbarhunderter von 347: 300 und 400",
+      "blattText": "Finde die Nachbarn."
+    },
+    {
+      "nummer": 4,
+      "name": "Runden",
+      "art": "runden",
+      "beschreibung": "Auf Zehner und Hunderter",
+      "beispiel": "347 ≈ 350 ≈ 300",
+      "tipp": "Schau auf die Ziffer rechts neben der Rundungsstelle: 0 bis 4 abrunden, 5 bis 9 aufrunden.",
+      "regel": "Schau auf die Ziffer rechts neben der Rundungsstelle: 0, 1, 2, 3, 4 → abrunden. 5, 6, 7, 8, 9 → aufrunden.",
+      "blattText": "Runde."
+    },
+    {
+      "nummer": 5,
+      "name": "Vergleichen",
+      "art": "vergleichen",
+      "beschreibung": "Größer, kleiner oder gleich?",
+      "beispiel": "345 < 354",
+      "tipp": "Vergleiche die Ziffern von links nach rechts. Die erste Ziffer, die sich unterscheidet, entscheidet.",
+      "regel": "< kleiner als · > größer als · = gleich. Vergleiche von links: Die erste Ziffer, die sich unterscheidet, entscheidet.",
+      "blattText": "Setze <, > oder = ein."
+    },
+    {
+      "nummer": 6,
+      "name": "Zahlenstrahl",
+      "art": "zahlenstrahl",
+      "beschreibung": "Welche Zahl zeigt der Pfeil?",
+      "beispiel": "",
+      "tipp": "Wie groß ist ein Schritt von Strich zu Strich? Zähle dann vom Anfang aus weiter.",
+      "regel": "Finde zuerst heraus, wie groß ein Schritt von Strich zu Strich ist.",
+      "blattText": "Welche Zahl zeigt der Pfeil?",
+      "blattSpalten": 1
+    }
+  ]
+}

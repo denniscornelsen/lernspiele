@@ -178,6 +178,7 @@
       "bereich": "zahlen-operationen",
       "ordner": "spiele/zahlen-tresor/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -190,7 +191,20 @@
       "bereich": "zahlen-operationen",
       "ordner": "spiele/rechen-labor/",
       "klassen": [
+        3,
         4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "einmaleins-rakete",
+      "titel": "Einmaleins-Rakete",
+      "beschreibung": "Einmaleins, Teilen mit Rest und Malnehmen mit großen Zahlen.",
+      "fach": "mathe",
+      "bereich": "zahlen-operationen",
+      "ordner": "spiele/einmaleins-rakete/",
+      "klassen": [
+        3
       ],
       "arbeitsblatt": true
     },
@@ -202,6 +216,7 @@
       "bereich": "raum-form",
       "ordner": "spiele/formen-baustelle/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -214,6 +229,7 @@
       "bereich": "groessen-messen",
       "ordner": "spiele/groessen-markt/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -226,6 +242,7 @@
       "bereich": "daten",
       "ordner": "spiele/daten-zoo/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
