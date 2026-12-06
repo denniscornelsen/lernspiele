@@ -1,0 +1,546 @@
+{
+ "klasse": 4,
+ "proRunde": 8,
+ "stufen": [
+  {
+   "nummer": 1,
+   "name": "Zeitform erkennen",
+   "beschreibung": "In welcher Zeit spielt der Satz?",
+   "beispiel": "Wir spielten im Garten. → Präteritum",
+   "tipp": "Präteritum: ein Wort (spielte). Perfekt: haben/sein + ge... Futur: werden + Grundform.",
+   "aufgaben": [
+    {
+     "frage": "Der Hund [bellt] laut. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Präsens",
+     "ziel": "Präsens"
+    },
+    {
+     "frage": "Wir [spielten] im Garten. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Präteritum",
+     "ziel": "Präteritum"
+    },
+    {
+     "frage": "Ich [habe] mein Zimmer [aufgeräumt]. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Perfekt",
+     "ziel": "Perfekt"
+    },
+    {
+     "frage": "Morgen [wird] es [regnen]. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Futur",
+     "ziel": "Futur"
+    },
+    {
+     "frage": "Mama [kocht] heute Nudeln. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Präsens",
+     "ziel": "Präsens"
+    },
+    {
+     "frage": "Die Kinder [liefen] zum Spielplatz. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Präteritum",
+     "ziel": "Präteritum"
+    },
+    {
+     "frage": "Tim [ist] nach Hause [gegangen]. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Perfekt",
+     "ziel": "Perfekt"
+    },
+    {
+     "frage": "Im Sommer [werden] wir ans Meer [fahren]. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Futur",
+     "ziel": "Futur"
+    },
+    {
+     "frage": "Opa [las] die Zeitung. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Präteritum",
+     "ziel": "Präteritum"
+    },
+    {
+     "frage": "Du [hast] die Aufgabe gut [gelöst]. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Perfekt",
+     "ziel": "Perfekt"
+    },
+    {
+     "frage": "Die Sonne [scheint] hell. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Präsens",
+     "ziel": "Präsens"
+    },
+    {
+     "frage": "Ich [werde] dir [helfen]. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Futur",
+     "ziel": "Futur"
+    },
+    {
+     "frage": "Der Vogel [flog] auf den Baum. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Präteritum",
+     "ziel": "Präteritum"
+    },
+    {
+     "frage": "Wir [sind] mit dem Zug [gefahren]. In welcher Zeitform steht der Satz?",
+     "optionen": [
+      "Präsens",
+      "Präteritum",
+      "Perfekt",
+      "Futur"
+     ],
+     "festeReihenfolge": true,
+     "loesung": "Perfekt",
+     "ziel": "Perfekt"
+    }
+   ]
+  },
+  {
+   "nummer": 2,
+   "name": "Ab ins Präteritum",
+   "beschreibung": "Reise in die Vergangenheit",
+   "beispiel": "gehen → ging",
+   "aufgaben": [
+    {
+     "frage": "Heute spiele ich Fußball. **Gestern ___ ich Fußball.**",
+     "optionen": [
+      "spielte",
+      "spielt",
+      "spielen"
+     ],
+     "loesung": "spielte",
+     "ziel": "Präteritum",
+     "tipp": "Manche Verben verändern sich im Präteritum ganz: gehen → ging, laufen → lief."
+    },
+    {
+     "frage": "Heute malt Lea ein Bild. **Gestern ___ Lea ein Bild.**",
+     "optionen": [
+      "malte",
+      "malt",
+      "malten"
+     ],
+     "loesung": "malte",
+     "ziel": "Präteritum",
+     "tipp": "Manche Verben verändern sich im Präteritum ganz: gehen → ging, laufen → lief."
+    },
+    {
+     "frage": "Heute lachen wir viel. **Gestern ___ wir viel.**",
+     "optionen": [
+      "lachten",
+      "lachen",
+      "lachte"
+     ],
+     "loesung": "lachten",
+     "ziel": "Präteritum",
+     "tipp": "Manche Verben verändern sich im Präteritum ganz: gehen → ging, laufen → lief."
+    },
+    {
+     "frage": "Heute gehe ich zur Schule. **Gestern ___ ich zur Schule.**",
+     "optionen": [
+      "ging",
+      "gehte",
+      "gang"
+     ],
+     "loesung": "ging",
+     "ziel": "Präteritum",
+     "tipp": "Manche Verben verändern sich im Präteritum ganz: gehen → ging, laufen → lief."
+    },
+    {
+     "frage": "Heute läuft der Hund schnell. **Gestern ___ der Hund schnell.**",
+     "optionen": [
+      "lief",
+      "laufte",
+      "läufte"
+     ],
+     "loesung": "lief",
+     "ziel": "Präteritum",
+     "tipp": "Manche Verben verändern sich im Präteritum ganz: gehen → ging, laufen → lief."
+    },
+    {
+     "frage": "Heute schreibt Ben einen Brief. **Gestern ___ Ben einen Brief.**",
+     "optionen": [
+      "schrieb",
+      "schreibte",
+      "schrob"
+     ],
+     "loesung": "schrieb",
+     "ziel": "Präteritum",
+     "tipp": "Manche Verben verändern sich im Präteritum ganz: gehen → ging, laufen → lief."
+    },
+    {
+     "frage": "Heute singen die Kinder. **Gestern ___ die Kinder.**",
+     "optionen": [
+      "sangen",
+      "singten",
+      "sungen"
+     ],
+     "loesung": "sangen",
+     "ziel": "Präteritum",
+     "tipp": "Manche Verben verändern sich im Präteritum ganz: gehen → ging, laufen → lief."
+    },
+    {
+     "frage": "Heute trinkt Opa Tee. **Gestern ___ Opa Tee.**",
+     "optionen": [
+      "trank",
+      "trinkte",
+      "trunk"
+     ],
+     "loesung": "trank",
+     "ziel": "Präteritum",
+     "tipp": "Manche Verben verändern sich im Präteritum ganz: gehen → ging, laufen → lief."
+    },
+    {
+     "frage": "Heute finde ich meinen Schlüssel. **Gestern ___ ich meinen Schlüssel.**",
+     "optionen": [
+      "fand",
+      "findete",
+      "fund"
+     ],
+     "loesung": "fand",
+     "ziel": "Präteritum",
+     "tipp": "Manche Verben verändern sich im Präteritum ganz: gehen → ging, laufen → lief."
+    },
+    {
+     "frage": "Heute kommt Tante Ayla zu Besuch. **Gestern ___ Tante Ayla zu Besuch.**",
+     "optionen": [
+      "kam",
+      "kommte",
+      "kamm"
+     ],
+     "loesung": "kam",
+     "ziel": "Präteritum",
+     "tipp": "Manche Verben verändern sich im Präteritum ganz: gehen → ging, laufen → lief."
+    },
+    {
+     "frage": "Heute sehen wir einen Film. **Gestern ___ wir einen Film.**",
+     "optionen": [
+      "sahen",
+      "sehten",
+      "sehen"
+     ],
+     "loesung": "sahen",
+     "ziel": "Präteritum",
+     "tipp": "Manche Verben verändern sich im Präteritum ganz: gehen → ging, laufen → lief."
+    },
+    {
+     "frage": "Heute isst Mia einen Apfel. **Gestern ___ Mia einen Apfel.**",
+     "optionen": [
+      "aß",
+      "esste",
+      "isste"
+     ],
+     "loesung": "aß",
+     "ziel": "Präteritum",
+     "tipp": "Manche Verben verändern sich im Präteritum ganz: gehen → ging, laufen → lief."
+    }
+   ]
+  },
+  {
+   "nummer": 3,
+   "name": "Ab ins Perfekt",
+   "beschreibung": "haben oder sein?",
+   "beispiel": "ich bin gegangen",
+   "aufgaben": [
+    {
+     "frage": "Ich gehe ins Kino. Im Perfekt: **Ich ___ ins Kino ___.**",
+     "optionen": [
+      "bin … gegangen",
+      "habe … gegangen",
+      "bin … gegeht"
+     ],
+     "loesung": "bin … gegangen",
+     "ziel": "Perfekt",
+     "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, fliegen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+    },
+    {
+     "frage": "Wir spielen Fußball. Im Perfekt: **Wir ___ Fußball ___.**",
+     "optionen": [
+      "haben … gespielt",
+      "sind … gespielt",
+      "haben … spielten"
+     ],
+     "loesung": "haben … gespielt",
+     "ziel": "Perfekt",
+     "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, fliegen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+    },
+    {
+     "frage": "Lea schwimmt im See. Im Perfekt: **Lea ___ im See ___.**",
+     "optionen": [
+      "ist … geschwommen",
+      "hat … geschwimmt",
+      "ist … geschwimmt"
+     ],
+     "loesung": "ist … geschwommen",
+     "ziel": "Perfekt",
+     "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, fliegen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+    },
+    {
+     "frage": "Du liest ein Buch. Im Perfekt: **Du ___ ein Buch ___.**",
+     "optionen": [
+      "hast … gelesen",
+      "bist … gelesen",
+      "hast … gelest"
+     ],
+     "loesung": "hast … gelesen",
+     "ziel": "Perfekt",
+     "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, fliegen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+    },
+    {
+     "frage": "Der Vogel fliegt weg. Im Perfekt: **Der Vogel ___ weg___.**",
+     "optionen": [
+      "ist … geflogen",
+      "hat … geflogen",
+      "ist … gefliegt"
+     ],
+     "loesung": "ist … geflogen",
+     "ziel": "Perfekt",
+     "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, fliegen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+    },
+    {
+     "frage": "Mama kauft Brot. Im Perfekt: **Mama ___ Brot ___.**",
+     "optionen": [
+      "hat … gekauft",
+      "ist … gekauft",
+      "hat … gekaufen"
+     ],
+     "loesung": "hat … gekauft",
+     "ziel": "Perfekt",
+     "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, fliegen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+    },
+    {
+     "frage": "Ich schreibe eine Nachricht. Im Perfekt: **Ich ___ eine Nachricht ___.**",
+     "optionen": [
+      "habe … geschrieben",
+      "habe … geschreibt",
+      "bin … geschrieben"
+     ],
+     "loesung": "habe … geschrieben",
+     "ziel": "Perfekt",
+     "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, fliegen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+    },
+    {
+     "frage": "Die Kinder rennen nach Hause. Im Perfekt: **Die Kinder ___ nach Hause ___.**",
+     "optionen": [
+      "sind … gerannt",
+      "haben … gerannt",
+      "sind … gerennt"
+     ],
+     "loesung": "sind … gerannt",
+     "ziel": "Perfekt",
+     "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, fliegen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+    },
+    {
+     "frage": "Papa trinkt Kaffee. Im Perfekt: **Papa ___ Kaffee ___.**",
+     "optionen": [
+      "hat … getrunken",
+      "hat … getrinkt",
+      "ist … getrunken"
+     ],
+     "loesung": "hat … getrunken",
+     "ziel": "Perfekt",
+     "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, fliegen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+    },
+    {
+     "frage": "Wir fahren ans Meer. Im Perfekt: **Wir ___ ans Meer ___.**",
+     "optionen": [
+      "sind … gefahren",
+      "haben … gefahrt",
+      "sind … gefahrt"
+     ],
+     "loesung": "sind … gefahren",
+     "ziel": "Perfekt",
+     "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, fliegen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+    },
+    {
+     "frage": "Ben baut eine Sandburg. Im Perfekt: **Ben ___ eine Sandburg ___.**",
+     "optionen": [
+      "hat … gebaut",
+      "ist … gebaut",
+      "hat … gebauen"
+     ],
+     "loesung": "hat … gebaut",
+     "ziel": "Perfekt",
+     "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, fliegen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+    },
+    {
+     "frage": "Ich finde einen Euro. Im Perfekt: **Ich ___ einen Euro ___.**",
+     "optionen": [
+      "habe … gefunden",
+      "habe … gefindet",
+      "bin … gefunden"
+     ],
+     "loesung": "habe … gefunden",
+     "ziel": "Perfekt",
+     "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, fliegen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+    }
+   ]
+  },
+  {
+   "nummer": 4,
+   "name": "Ab in die Zukunft",
+   "beschreibung": "Futur mit werden",
+   "beispiel": "ich werde spielen",
+   "aufgaben": [
+    {
+     "frage": "Ich besuche meine Oma. In der Zukunft (Futur): **Morgen ___ ich meine Oma ___.**",
+     "optionen": [
+      "werde … besuchen",
+      "wird … besuchen",
+      "werde … besucht"
+     ],
+     "loesung": "werde … besuchen",
+     "ziel": "Futur",
+     "tipp": "Das Futur bildest du mit werden und der Grundform: ich werde spielen."
+    },
+    {
+     "frage": "Wir backen einen Kuchen. In der Zukunft (Futur): **Morgen ___ wir einen Kuchen ___.**",
+     "optionen": [
+      "werden … backen",
+      "werdet … backen",
+      "werden … gebacken"
+     ],
+     "loesung": "werden … backen",
+     "ziel": "Futur",
+     "tipp": "Das Futur bildest du mit werden und der Grundform: ich werde spielen."
+    },
+    {
+     "frage": "Es schneit. In der Zukunft (Futur): **Morgen ___ es ___.**",
+     "optionen": [
+      "wird … schneien",
+      "werde … schneien",
+      "wird … geschneit"
+     ],
+     "loesung": "wird … schneien",
+     "ziel": "Futur",
+     "tipp": "Das Futur bildest du mit werden und der Grundform: ich werde spielen."
+    },
+    {
+     "frage": "Du gewinnst das Spiel. In der Zukunft (Futur): **Morgen ___ du das Spiel ___.**",
+     "optionen": [
+      "wirst … gewinnen",
+      "wird … gewinnen",
+      "wirst … gewonnen"
+     ],
+     "loesung": "wirst … gewinnen",
+     "ziel": "Futur",
+     "tipp": "Das Futur bildest du mit werden und der Grundform: ich werde spielen."
+    },
+    {
+     "frage": "Die Klasse macht einen Ausflug. In der Zukunft (Futur): **Morgen ___ die Klasse einen Ausflug ___.**",
+     "optionen": [
+      "wird … machen",
+      "werden … machen",
+      "wird … gemacht"
+     ],
+     "loesung": "wird … machen",
+     "ziel": "Futur",
+     "tipp": "Das Futur bildest du mit werden und der Grundform: ich werde spielen."
+    },
+    {
+     "frage": "Ihr spielt im Park. In der Zukunft (Futur): **Morgen ___ ihr im Park ___.**",
+     "optionen": [
+      "werdet … spielen",
+      "werden … spielen",
+      "werdet … gespielt"
+     ],
+     "loesung": "werdet … spielen",
+     "ziel": "Futur",
+     "tipp": "Das Futur bildest du mit werden und der Grundform: ich werde spielen."
+    }
+   ]
+  },
+  {
+   "nummer": 5,
+   "name": "Zeitreise gemischt",
+   "beschreibung": "Alle Zeitformen durcheinander",
+   "beispiel": "",
+   "gemischt": true,
+   "proRunde": 10,
+   "aufgaben": []
+  }
+ ]
+}

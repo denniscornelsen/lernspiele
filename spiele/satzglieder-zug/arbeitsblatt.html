@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Satzglieder-Zug · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+  <style>
+    .zug-satz { display: flex; flex-wrap: wrap; gap: 6px 4px; align-items: flex-start; margin: 2px 0 10px; font-size: 1.05rem; }
+    .zug-satz .glied { display: inline-flex; flex-direction: column; align-items: center; min-width: 3em; }
+    .zug-satz .glied .wort { padding: 2px 4px; }
+    .zug-satz .glied .feld { width: 100%; min-height: 1.4em; border-bottom: 1.5px solid #555; text-align: center; font-size: 0.85rem; }
+    .zug-satz.loesung .glied .wort { border: 2px solid #555; border-radius: 4px; }
+    .b-liste > li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="zug.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      const KURZ = { S: "S", P: "P", A: "A", D: "D", Z: "Z" };
+      K.starteBlatt({
+        titel: "Satzglieder-Zug",
+        datei: "satzglieder-zug.json",
+        auswahl: function () {
+          return [{ wert: "bestimmen", text: "Satzglieder bestimmen" }, { wert: "umstellen", text: "Umstellprobe" }];
+        },
+        zeichnen: function (d, wert, zufall, loesung) {
+          const regel = '<p class="regel"><strong>S</strong> Subjekt (Wer oder was?) · <strong>P</strong> Prädikat (Was tut jemand?) · ' +
+            "<strong>A</strong> Akkusativobjekt (Wen oder was?) · <strong>D</strong> Dativobjekt (Wem?) · <strong>Z</strong> Zeit oder Ort (Wann? Wo?)</p>";
+          if (wert === "umstellen") {
+            const aufgaben = window.Zug.aufgaben({ umstellen: true }, d, 6, zufall).map(function (a) {
+              return Object.assign({}, a, { optionen: K.mischen(a.optionen, zufall) });
+            });
+            return '<p class="regel">Umstellprobe: Satzglieder bleiben zusammen wie ein Waggon. Das Prädikat steht immer an zweiter Stelle.</p>' +
+              K.blattAufgaben(aufgaben, loesung, "Welcher Satz ist richtig umgestellt? Kreuze an.") +
+              '<section class="aufgabe"><h2><span class="nr">2</span>Stelle den Satz zweimal um: Lena malt am Nachmittag ein buntes Bild.</h2>' +
+              (loesung ? '<p class="loesung-text">Am Nachmittag malt Lena ein buntes Bild. Ein buntes Bild malt Lena am Nachmittag.</p>'
+                : '<div class="schreib-linien"><div></div><div></div></div>') + "</section>";
+          }
+          const saetze = K.auswahl(d.saetze, 8, zufall);
+          let html = regel + '<section class="aufgabe"><h2><span class="nr">1</span>Trenne die Satzglieder mit Strichen. Schreibe darunter: S, P, A, D oder Z.</h2><ol class="b-liste">';
+          saetze.forEach(function (satz) {
+            if (!loesung) { html += '<li><div class="zug-satz">' + K.escape(window.Zug.satzText(satz)) + '</div><span class="b-linie"></span></li>'; return; }
+            html += '<li><div class="zug-satz loesung">';
+            satz.forEach(function (g, i) {
+              const text = (i === 0 ? window.Zug.gross(g.text) : g.text) + (i === satz.length - 1 ? "." : "");
+              html += '<span class="glied"><span class="wort">' + K.escape(text) + '</span>' +
+                (loesung ? '<span class="feld loesung-text">' + KURZ[g.rolle] + "</span>" : "") + "</span>";
+            });
+            html += "</div></li>";
+          });
+          return html + "</ol></section>";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

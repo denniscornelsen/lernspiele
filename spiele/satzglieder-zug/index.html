@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Satzglieder-Zug · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .zug { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0; padding: 10px 0 26px; }
+    .lok {
+      position: relative; width: 74px; height: 64px; margin-right: 6px; background: #c62828; border-radius: 10px 4px 4px 10px;
+      box-shadow: inset 0 -8px 0 rgba(0,0,0,0.15);
+    }
+    .lok::before { content: ""; position: absolute; left: 10px; top: -18px; width: 16px; height: 20px; background: #37474f; border-radius: 3px 3px 0 0; }
+    .lok::after { content: ""; position: absolute; right: 8px; top: 10px; width: 24px; height: 20px; background: #bbdefb; border-radius: 4px; }
+    .lok, .waggon { margin-bottom: 18px; }
+    .rad { position: absolute; bottom: -14px; width: 22px; height: 22px; border-radius: 50%; background: #37474f; border: 4px solid #90a4ae; }
+    .rad.l { left: 8px; } .rad.r { right: 8px; }
+    .waggon {
+      position: relative; font: inherit; font-size: 1.25rem; font-weight: 700; color: var(--text); cursor: pointer;
+      background: #fff; border: 3px solid #5d4037; border-radius: 8px; padding: 14px 16px; margin: 0 4px 18px 10px; min-height: 64px;
+    }
+    .waggon::before { content: ""; position: absolute; left: -17px; top: 50%; width: 12px; height: 4px; background: #5d4037; }
+    .waggon:hover { border-color: var(--akzent); background: #f3f8ff; }
+    .waggon:focus-visible { outline: 3px solid var(--akzent); outline-offset: 2px; }
+    .waggon.richtig { background: #e6f4ea; border-color: var(--gut); }
+    .waggon.falsch { background: #fdecea; border-color: var(--fehler); animation: r-wackeln 0.4s; }
+    .waggon:disabled { cursor: default; }
+    .waggon .schild { position: absolute; top: -14px; left: 8px; font-size: 0.75rem; background: var(--gut); color: #fff; border-radius: 6px; padding: 1px 6px; }
+    .r-option { text-align: left; }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="zug.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      K.starteSpiel({
+        spielId: "satzglieder-zug",
+        titel: "Satzglieder-Zug",
+        datei: "satzglieder-zug.json",
+        vorlesen: true,
+        anleitung: "Jeder Satz ist ein Zug. Jeder Waggon ist ein Satzglied. Finde den richtigen Waggon! Wähle eine Strecke:",
+        stufenWort: "Strecke",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) { return window.Zug.aufgaben(stufe, d, anzahl); },
+        typen: {
+          // Satz als Zug: Lok + ein Waggon pro Satzglied
+          waggon: function (a, el, api, ctx) {
+            const rolle = ctx.daten.rollen[a.rolle];
+            let html = '<p class="r-frage">' + api.format(rolle.frage) + '</p><div class="zug" data-test-antwort><div class="lok" aria-hidden="true"><span class="rad l"></span><span class="rad r"></span></div>';
+            a.satz.forEach(function (g, i) {
+              const text = i === 0 ? window.Zug.gross(g.text) : g.text;
+              html += '<button type="button" class="waggon" data-i="' + i + '">' + api.escape(text) + (i === a.satz.length - 1 ? "." : "") +
+                '<span class="rad l"></span><span class="rad r"></span></button>';
+            });
+            el.innerHTML = html + "</div>";
+            const waggons = el.querySelectorAll(".waggon");
+            function sperren() {
+              waggons.forEach(function (b) {
+                b.disabled = true;
+                if (a.satz[b.dataset.i].rolle === a.rolle) {
+                  b.classList.add("richtig");
+                  b.insertAdjacentHTML("beforeend", '<span class="schild">' + api.escape(rolle.name) + "</span>");
+                }
+              });
+            }
+            waggons.forEach(function (b) {
+              b.addEventListener("click", function () {
+                if (a.satz[b.dataset.i].rolle === a.rolle) { sperren(); api.richtig("Richtig! „" + a.loesung + "“ ist das " + rolle.name + "."); return; }
+                b.classList.add("falsch");
+                b.disabled = true;
+                if (api.falsch(rolle.tipp, "Das " + rolle.name + " ist „" + a.loesung + "“. " + rolle.tipp)) sperren();
+              });
+            });
+            // Nur für automatische Tests
+            window.__testRichtig = function () { el.querySelector('.waggon:not(:disabled)') && [].find.call(waggons, function (b) { return a.satz[b.dataset.i].rolle === a.rolle; }).click(); };
+            window.__testFalsch = function () { const f = [].find.call(waggons, function (b) { return a.satz[b.dataset.i].rolle !== a.rolle; }); if (f) f.click(); };
+            waggons[0].focus({ preventScroll: true });
+          }
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
