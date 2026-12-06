@@ -14,6 +14,7 @@ Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Deutsch 
 | Zeitmaschine | Deutsch | Sprache untersuchen (Zeitformen) | 4 | ja, mit Lösungsblatt |
 | Satzglieder-Zug | Deutsch | Sprache untersuchen (Satzglieder) | 4 | ja, mit Lösungsblatt |
 | Wortfamilien-Garten | Deutsch | Schreiben (Wortbausteine) | 4 | ja, mit Lösungsblatt |
+| Hör-Rallye | Deutsch | Sprechen und Zuhören | 4 | ja, Partnerblatt mit Lösungsblatt |
 
 ## So ist das Projekt aufgebaut
 
@@ -66,6 +67,9 @@ In `frage` wird `**so**` fett und `[so]` farbig markiert. `tipp` erscheint nach 
   (S Subjekt, P Prädikat, A Akkusativobjekt, D Dativobjekt, Z Zeit oder Ort). Das erste Satzglied klein schreiben
   (außer Namen), das Spiel macht es selbst groß. Die Umstellprobe entsteht automatisch aus diesen Sätzen.
 - Wortfamilien-Garten (`wortfamilien-garten.json`): nur Auswahl-Aufgaben.
+- Hör-Rallye (`hoer-rallye.json`): Farben, Formen (mit `geschlecht` m oder n für den richtigen Artikel) und Etappen.
+  Die Aufträge baut das Spiel selbst. Es liest sie mit der Vorlesestimme des Browsers vor. Gibt es keine deutsche
+  Stimme, steht der Auftrag als Text da. Das Arbeitsblatt ist für zwei Kinder: eins liest die Ansagekarte vor, eins malt.
 
 Neue Dateien bitte in `sw.js` bei `DATEIEN` eintragen und die Zahl bei `VERSION` um eins erhöhen. Änderungen erscheinen online sofort beim nächsten Laden; der Offline-Speicher wird nur genutzt, wenn das WLAN weg ist.
 

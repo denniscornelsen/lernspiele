@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Hör-Rallye · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+  <style>
+    .h-reihe { display: grid; gap: 6px; margin: 8px 0 14px; }
+    .h-reihe .zelle { text-align: center; font-size: 0.8rem; font-weight: 700; }
+    .h-reihe svg { width: 100%; max-width: 62px; display: block; margin: 0 auto 2px; }
+    .karte { border: 2px dashed #555; border-radius: 8px; padding: 10px 14px; margin-top: 18px; }
+    .karte h3 { margin: 0 0 6px; font-size: 1rem; }
+    .karte ol { margin: 0; padding-left: 1.4em; columns: 2; column-gap: 24px; }
+    .karte li { margin-bottom: 4px; break-inside: avoid; }
+  </style>
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="hoer.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      const H = window.Hoer;
+
+      function reihe(feld, spalten, farbe, loesung, d, start) {
+        let html = '<div class="h-reihe" style="grid-template-columns: repeat(' + spalten + ', 1fr)">';
+        feld.forEach(function (x, j) {
+          const i = j + (start || 0);
+          const f = loesung && farbe[i] ? d.farben[farbe[i]] : "#fff";
+          html += '<div class="zelle">' + H.svg(x.form, f, "#333") + (start == null ? i + 1 : j + 1) + "</div>";
+        });
+        return html + "</div>";
+      }
+
+      K.starteBlatt({
+        titel: "Hör-Rallye",
+        datei: "hoer-rallye.json",
+        auswahl: function () {
+          return [{ wert: "zaehlen", text: "Ausmalen nach Ansage" }, { wert: "lage", text: "Wo liegt es?" }];
+        },
+        zeichnen: function (d, wert, zufall, loesung) {
+          const farben = Object.keys(d.farben);
+          const formen = Object.keys(d.formen);
+          const auftraege = [];
+          const farbe = {};
+          let feld, spalten;
+          if (wert === "zaehlen") {
+            spalten = 10;
+            feld = [];
+            // jede Form zweimal, dazu nochmal zwei → mehrfach vorhanden, damit gezählt werden muss
+            K.mischen(formen.concat(formen), zufall).forEach(function (f) { feld.push({ form: f }); });
+            const ziele = K.mischen(feld.map(function (x, i) { return i; }), zufall).slice(0, 6);
+            ziele.forEach(function (i, n) {
+              const gleiche = feld.map(function (x, j) { return x.form === feld[i].form ? j : -1; }).filter(function (j) { return j >= 0; });
+              farbe[i] = farben[n % farben.length];
+              auftraege.push("Male " + H.benennen(d, feld[i].form, null, "akk", gleiche.indexOf(i)) + " von links " + d.farbWoerter[farbe[i]] + " an.");
+            });
+          } else {
+            spalten = 5;
+            // zwei Reihen, die Bezugsformen kommen nur einmal vor
+            feld = [];
+            K.mischen(formen.concat(formen), zufall).forEach(function (f) { feld.push({ form: f }); });
+            const benutzt = {};
+            K.mischen(feld.map(function (x, i) { return i; }), zufall).forEach(function (ref) {
+              if (auftraege.length >= 5) return;
+              const zeile = Math.floor(ref / spalten), spalte = ref % spalten;
+              const wege = [];
+              if (zeile === 1) wege.push(["über", ref - spalten]);
+              if (zeile === 0) wege.push(["unter", ref + spalten]);
+              if (spalte > 0) wege.push(["links neben", ref - 1]);
+              if (spalte < spalten - 1) wege.push(["rechts neben", ref + 1]);
+              const w = K.mischen(wege, zufall)[0];
+              const inReihe = feld.slice(zeile * spalten, zeile * spalten + spalten).filter(function (x) { return x.form === feld[ref].form; }).length;
+              if (benutzt[w[1]] || inReihe > 1) return;
+              // Bezug über Form + Platz in der Reihe ("dem Kreis in Reihe 1"), weil jede Form zweimal vorkommt
+              benutzt[w[1]] = true;
+              farbe[w[1]] = farben[auftraege.length % farben.length];
+              auftraege.push("Male die Form " + w[0] + " " + H.benennen(d, feld[ref].form, null, "dativ") + " in Reihe " + (zeile + 1) + " " + d.farbWoerter[farbe[w[1]]] + " an.");
+            });
+          }
+          const karte = '<div class="karte"><h3>' + (loesung ? "Ansagen" : "Ansagekarte: abschneiden, dem Partner geben und langsam vorlesen") + "</h3><ol>" +
+            auftraege.map(function (t) { return "<li>" + K.escape(t) + "</li>"; }).join("") + "</ol></div>";
+          return '<p class="regel">Arbeitet zu zweit. Ein Kind liest die Ansagen vor, das andere hört genau zu und malt aus. ' +
+            "Jede Ansage wird nur zweimal vorgelesen. Danach tauscht ihr mit einem neuen Blatt.</p>" +
+            '<section class="aufgabe"><h2><span class="nr">1</span>Hör genau zu und male die richtige Form aus.</h2>' +
+            (spalten === 5 ? "<p><strong>Reihe 1</strong></p>" + reihe(feld.slice(0, 5), 5, farbe, loesung, d, 0) + "<p><strong>Reihe 2</strong></p>" + reihe(feld.slice(5), 5, farbe, loesung, d, 5)
+              : reihe(feld, spalten, farbe, loesung, d)) +
+            "</section>" +
+            '<section class="aufgabe"><h2><span class="nr">2</span>Jetzt du: Denke dir selbst zwei Ansagen für deinen Partner aus.</h2>' +
+            (loesung ? '<p class="loesung-text">Eigene Lösung, z. B.: Male das zweite Herz gelb an.</p>' : '<div class="schreib-linien"><div></div><div></div></div>') +
+            "</section>" + karte;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
