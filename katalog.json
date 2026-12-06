@@ -255,6 +255,7 @@
       "bereich": "natur-leben",
       "ordner": "spiele/forscher-station/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -267,6 +268,7 @@
       "bereich": "technik-arbeit",
       "ordner": "spiele/strom-werkstatt/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -279,6 +281,7 @@
       "bereich": "raum-umwelt",
       "ordner": "spiele/karten-kompass/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -291,6 +294,7 @@
       "bereich": "mensch-gemeinschaft",
       "ordner": "spiele/kinder-rat/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -303,6 +307,7 @@
       "bereich": "zeit-kultur",
       "ordner": "spiele/zeitleiste/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -315,6 +320,7 @@
       "bereich": "hoeren",
       "ordner": "spiele/listen-and-click/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -327,6 +333,7 @@
       "bereich": "wortschatz",
       "ordner": "spiele/word-wizard/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -339,6 +346,7 @@
       "bereich": "saetze",
       "ordner": "spiele/sentence-builder/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true

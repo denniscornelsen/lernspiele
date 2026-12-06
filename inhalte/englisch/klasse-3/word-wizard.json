@@ -1,0 +1,72 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Animals",
+      "themen": [
+        "animals"
+      ],
+      "art": "waehlen",
+      "beschreibung": "Tiere",
+      "beispiel": "dog = der Hund"
+    },
+    {
+      "nummer": 2,
+      "name": "Food",
+      "themen": [
+        "food"
+      ],
+      "art": "waehlen",
+      "beschreibung": "Essen und Trinken",
+      "beispiel": "apple = der Apfel"
+    },
+    {
+      "nummer": 3,
+      "name": "School",
+      "themen": [
+        "school"
+      ],
+      "art": "waehlen",
+      "beschreibung": "In der Schule",
+      "beispiel": "pencil = der Bleistift"
+    },
+    {
+      "nummer": 4,
+      "name": "Family and toys",
+      "themen": [
+        "family",
+        "toys"
+      ],
+      "art": "waehlen",
+      "beschreibung": "Familie und Spielsachen",
+      "beispiel": "sister = die Schwester"
+    },
+    {
+      "nummer": 5,
+      "name": "Body and clothes",
+      "themen": [
+        "body",
+        "clothes"
+      ],
+      "art": "waehlen",
+      "beschreibung": "Körper und Kleidung",
+      "beispiel": "nose = die Nase"
+    },
+    {
+      "nummer": 6,
+      "name": "Spelling",
+      "themen": [
+        "animals",
+        "food",
+        "toys",
+        "body"
+      ],
+      "art": "schreiben",
+      "beschreibung": "Schreibe das englische Wort",
+      "beispiel": "der Hund → dog",
+      "tipp": "Sprich das Wort leise auf Englisch. Englische Wörter schreibt man oft anders, als man sie spricht."
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Tiere im Winter",
+      "beschreibung": "Winterschlaf, Winterruhe, Winterstarre",
+      "beispiel": "Der Igel hält Winterschlaf.",
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "regel": "Winterschlaf: Igel, Fledermaus, Siebenschläfer schlafen tief durch. Winterruhe: Eichhörnchen und Dachs wachen oft auf und fressen. Winterstarre: Frösche, Eidechsen und Insekten werden ganz starr.",
+      "blattAufgabe": "Wie kannst du Tieren im Winter helfen? Schreibe zwei Ideen auf.",
+      "aufgaben": [
+        {
+          "frage": "Welches Tier hält Winterschlaf?",
+          "optionen": [
+            "der Igel",
+            "das Reh",
+            "der Fuchs"
+          ],
+          "loesung": "der Igel"
+        },
+        {
+          "frage": "Welches Tier hält Winterruhe und wacht ab und zu auf, um zu fressen?",
+          "optionen": [
+            "das Eichhörnchen",
+            "der Igel",
+            "der Frosch"
+          ],
+          "loesung": "das Eichhörnchen"
+        },
+        {
+          "frage": "Was passiert mit einem Frosch im Winter?",
+          "optionen": [
+            "Er fällt in Winterstarre.",
+            "Er fliegt in den Süden.",
+            "Er bekommt ein dickes Fell."
+          ],
+          "loesung": "Er fällt in Winterstarre."
+        },
+        {
+          "frage": "Warum fressen sich Igel im Herbst dick?",
+          "optionen": [
+            "Sie zehren im Winterschlaf von ihrem Fett.",
+            "Sie wollen schneller laufen.",
+            "Im Herbst gibt es kein Futter."
+          ],
+          "loesung": "Sie zehren im Winterschlaf von ihrem Fett."
+        },
+        {
+          "frage": "Was machen viele Zugvögel im Herbst?",
+          "optionen": [
+            "Sie fliegen in wärmere Länder.",
+            "Sie halten Winterschlaf.",
+            "Sie bauen ein Nest im Schnee."
+          ],
+          "loesung": "Sie fliegen in wärmere Länder."
+        },
+        {
+          "frage": "Welcher Vogel fliegt im Herbst in den Süden?",
+          "optionen": [
+            "der Storch",
+            "die Amsel",
+            "der Spatz"
+          ],
+          "loesung": "der Storch"
+        },
+        {
+          "frage": "Wie schützen sich Rehe und Füchse vor der Kälte?",
+          "optionen": [
+            "Sie bekommen ein dichtes Winterfell.",
+            "Sie schlafen den ganzen Winter.",
+            "Sie graben sich im Teich ein."
+          ],
+          "loesung": "Sie bekommen ein dichtes Winterfell."
+        },
+        {
+          "frage": "Wo überwintert ein Igel gern?",
+          "optionen": [
+            "in einem Laubhaufen",
+            "auf einem Baum",
+            "im Teich"
+          ],
+          "loesung": "in einem Laubhaufen"
+        },
+        {
+          "frage": "Wie schlägt das Herz eines Igels im Winterschlaf?",
+          "optionen": [
+            "ganz langsam",
+            "besonders schnell",
+            "gar nicht mehr"
+          ],
+          "loesung": "ganz langsam"
+        },
+        {
+          "frage": "Was sammelt das Eichhörnchen im Herbst als Vorrat?",
+          "optionen": [
+            "Nüsse und Samen",
+            "Steine",
+            "Schnecken"
+          ],
+          "loesung": "Nüsse und Samen"
+        },
+        {
+          "frage": "Wann sollte man Vögel füttern?",
+          "optionen": [
+            "bei Frost und Schnee im Winter",
+            "nur im Sommer",
+            "nie"
+          ],
+          "loesung": "bei Frost und Schnee im Winter"
+        },
+        {
+          "frage": "Was ist Winterstarre?",
+          "optionen": [
+            "Der Körper wird so kalt wie die Umgebung und das Tier bewegt sich nicht.",
+            "Das Tier schläft in einer warmen Höhle und schnarcht.",
+            "Das Tier wandert in ein anderes Land."
+          ],
+          "loesung": "Der Körper wird so kalt wie die Umgebung und das Tier bewegt sich nicht."
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Frühblüher",
+      "beschreibung": "Blumen, die zuerst blühen",
+      "beispiel": "Schneeglöckchen, Krokus, Tulpe",
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "regel": "Frühblüher blühen schon im Frühling, bevor die Bäume Blätter haben. Sie haben einen Vorrat in der Zwiebel oder Knolle. Teile einer Pflanze: Wurzel, Stängel, Blätter, Blüte.",
+      "blattAufgabe": "Zeichne einen Frühblüher und beschrifte Blüte, Blätter, Stängel und Zwiebel.",
+      "aufgaben": [
+        {
+          "frage": "Welche Blume ist ein Frühblüher?",
+          "optionen": [
+            "das Schneeglöckchen",
+            "die Sonnenblume",
+            "die Rose"
+          ],
+          "loesung": "das Schneeglöckchen"
+        },
+        {
+          "frage": "Welche Blume ist ein Frühblüher?",
+          "optionen": [
+            "der Krokus",
+            "die Sonnenblume",
+            "der Löwenzahn im Herbst"
+          ],
+          "loesung": "der Krokus"
+        },
+        {
+          "frage": "Warum können Frühblüher so früh blühen?",
+          "optionen": [
+            "Sie haben einen Vorrat in der Zwiebel.",
+            "Sie brauchen kein Wasser.",
+            "Sie wachsen nur im Haus."
+          ],
+          "loesung": "Sie haben einen Vorrat in der Zwiebel."
+        },
+        {
+          "frage": "Warum blühen Frühblüher, bevor die Bäume Blätter haben?",
+          "optionen": [
+            "Dann bekommen sie genug Sonnenlicht.",
+            "Weil sie Angst vor Blättern haben.",
+            "Weil es dann wärmer ist als im Sommer."
+          ],
+          "loesung": "Dann bekommen sie genug Sonnenlicht."
+        },
+        {
+          "frage": "Welcher Teil der Pflanze nimmt Wasser aus dem Boden auf?",
+          "optionen": [
+            "die Wurzel",
+            "die Blüte",
+            "das Blatt"
+          ],
+          "loesung": "die Wurzel"
+        },
+        {
+          "frage": "Was trägt die Blätter und die Blüte?",
+          "optionen": [
+            "der Stängel",
+            "die Wurzel",
+            "die Zwiebel"
+          ],
+          "loesung": "der Stängel"
+        },
+        {
+          "frage": "Welcher Frühblüher hat eine Zwiebel?",
+          "optionen": [
+            "die Tulpe",
+            "die Eiche",
+            "das Gras"
+          ],
+          "loesung": "die Tulpe"
+        },
+        {
+          "frage": "Was brauchen Pflanzen zum Wachsen?",
+          "optionen": [
+            "Licht, Wasser, Luft und Erde",
+            "nur Wasser",
+            "Dunkelheit und Kälte"
+          ],
+          "loesung": "Licht, Wasser, Luft und Erde"
+        },
+        {
+          "frage": "Welche Farbe hat die Blüte eines Schneeglöckchens?",
+          "optionen": [
+            "weiß",
+            "rot",
+            "blau"
+          ],
+          "loesung": "weiß"
+        },
+        {
+          "frage": "Wann blühen Frühblüher?",
+          "optionen": [
+            "im Frühling",
+            "im Hochsommer",
+            "im Herbst"
+          ],
+          "loesung": "im Frühling"
+        },
+        {
+          "frage": "Darf man Frühblüher im Wald einfach ausgraben?",
+          "optionen": [
+            "Nein, viele stehen unter Naturschutz.",
+            "Ja, so viele man will.",
+            "Ja, aber nur mit der Schaufel."
+          ],
+          "loesung": "Nein, viele stehen unter Naturschutz."
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Gesund essen",
+      "beschreibung": "Ernährungspyramide und Zähne",
+      "beispiel": "Viel Obst und Gemüse, wenig Süßes",
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "regel": "Ernährungspyramide: Viel trinken (Wasser), viel Obst und Gemüse, Brot und Nudeln, etwas Milch, Fleisch und Fisch, wenig Fett und Süßes. Zähne zweimal am Tag putzen!",
+      "blattAufgabe": "Plane ein gesundes Frühstück. Schreibe auf, was dazu gehört.",
+      "aufgaben": [
+        {
+          "frage": "Was solltest du am meisten trinken?",
+          "optionen": [
+            "Wasser",
+            "Limonade",
+            "Cola"
+          ],
+          "loesung": "Wasser"
+        },
+        {
+          "frage": "Wovon solltest du am wenigsten essen?",
+          "optionen": [
+            "Süßigkeiten",
+            "Gemüse",
+            "Obst"
+          ],
+          "loesung": "Süßigkeiten"
+        },
+        {
+          "frage": "Wie oft am Tag solltest du dir die Zähne putzen?",
+          "optionen": [
+            "mindestens zweimal",
+            "einmal in der Woche",
+            "nur am Wochenende"
+          ],
+          "loesung": "mindestens zweimal"
+        },
+        {
+          "frage": "Was steht ganz unten in der Ernährungspyramide (davon am meisten)?",
+          "optionen": [
+            "Getränke wie Wasser",
+            "Schokolade",
+            "Pommes"
+          ],
+          "loesung": "Getränke wie Wasser"
+        },
+        {
+          "frage": "Welches Frühstück ist gesund?",
+          "optionen": [
+            "Vollkornbrot, Käse und ein Apfel",
+            "Chips und Cola",
+            "nur Kekse"
+          ],
+          "loesung": "Vollkornbrot, Käse und ein Apfel"
+        },
+        {
+          "frage": "Warum ist Obst gesund?",
+          "optionen": [
+            "Es hat viele Vitamine.",
+            "Es macht die Zähne kaputt.",
+            "Es hat keine Nährstoffe."
+          ],
+          "loesung": "Es hat viele Vitamine."
+        },
+        {
+          "frage": "Was schadet den Zähnen besonders?",
+          "optionen": [
+            "viel Zucker",
+            "Wasser",
+            "Möhren"
+          ],
+          "loesung": "viel Zucker"
+        },
+        {
+          "frage": "Wie viele Portionen Obst und Gemüse sollte man am Tag essen?",
+          "optionen": [
+            "etwa 5",
+            "keine",
+            "etwa 20"
+          ],
+          "loesung": "etwa 5"
+        },
+        {
+          "frage": "Welches Lebensmittel gehört zu Milch und Milchprodukten?",
+          "optionen": [
+            "Joghurt",
+            "Apfel",
+            "Brot"
+          ],
+          "loesung": "Joghurt"
+        },
+        {
+          "frage": "Wie lange solltest du deine Zähne putzen?",
+          "optionen": [
+            "etwa 2 bis 3 Minuten",
+            "10 Sekunden",
+            "eine Stunde"
+          ],
+          "loesung": "etwa 2 bis 3 Minuten"
+        },
+        {
+          "frage": "Was gibt dir viel Energie für den Schultag?",
+          "optionen": [
+            "Vollkornbrot und Müsli",
+            "Gummibärchen",
+            "Limonade"
+          ],
+          "loesung": "Vollkornbrot und Müsli"
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Meine Sinne",
+      "beschreibung": "Sehen, hören, riechen, schmecken, tasten",
+      "beispiel": "Mit der Nase riechen wir.",
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "regel": "Fünf Sinne: sehen (Augen), hören (Ohren), riechen (Nase), schmecken (Zunge), tasten (Haut). Schütze deine Augen vor greller Sonne und deine Ohren vor lautem Lärm.",
+      "blattAufgabe": "Male eine Tabelle mit den fünf Sinnen und schreibe zu jedem Sinn ein Beispiel.",
+      "aufgaben": [
+        {
+          "frage": "Mit welchem Sinnesorgan hörst du?",
+          "optionen": [
+            "mit den Ohren",
+            "mit der Nase",
+            "mit der Zunge"
+          ],
+          "loesung": "mit den Ohren"
+        },
+        {
+          "frage": "Wie viele Sinne hat der Mensch?",
+          "optionen": [
+            "5",
+            "3",
+            "10"
+          ],
+          "loesung": "5"
+        },
+        {
+          "frage": "Mit welchem Sinnesorgan schmeckst du, ob etwas süß oder sauer ist?",
+          "optionen": [
+            "mit der Zunge",
+            "mit den Ohren",
+            "mit den Augen"
+          ],
+          "loesung": "mit der Zunge"
+        },
+        {
+          "frage": "Mit welchem Sinnesorgan fühlst du, ob etwas weich oder hart ist?",
+          "optionen": [
+            "mit der Haut",
+            "mit der Nase",
+            "mit den Ohren"
+          ],
+          "loesung": "mit der Haut"
+        },
+        {
+          "frage": "Womit riechst du einen Kuchen?",
+          "optionen": [
+            "mit der Nase",
+            "mit der Haut",
+            "mit den Augen"
+          ],
+          "loesung": "mit der Nase"
+        },
+        {
+          "frage": "Was schützt deine Ohren bei großem Lärm?",
+          "optionen": [
+            "Ohrenschützer",
+            "eine Sonnenbrille",
+            "Handschuhe"
+          ],
+          "loesung": "Ohrenschützer"
+        },
+        {
+          "frage": "Was schützt deine Augen vor greller Sonne?",
+          "optionen": [
+            "eine Sonnenbrille",
+            "eine Mütze aus Wolle",
+            "Ohrstöpsel"
+          ],
+          "loesung": "eine Sonnenbrille"
+        },
+        {
+          "frage": "Welcher Sinn hilft dir, ein Auto zu hören, das du noch nicht siehst?",
+          "optionen": [
+            "das Hören",
+            "das Schmecken",
+            "das Riechen"
+          ],
+          "loesung": "das Hören"
+        },
+        {
+          "frage": "Blinde Menschen lesen mit den Fingern. Welchen Sinn nutzen sie?",
+          "optionen": [
+            "den Tastsinn",
+            "den Geruchssinn",
+            "den Geschmackssinn"
+          ],
+          "loesung": "den Tastsinn"
+        },
+        {
+          "frage": "Warum schmeckt Essen bei Schnupfen oft nach nichts?",
+          "optionen": [
+            "Riechen und Schmecken arbeiten zusammen.",
+            "Die Zunge schläft.",
+            "Die Ohren sind zu."
+          ],
+          "loesung": "Riechen und Schmecken arbeiten zusammen."
+        },
+        {
+          "frage": "Wozu brauchst du die Augen?",
+          "optionen": [
+            "zum Sehen",
+            "zum Hören",
+            "zum Riechen"
+          ],
+          "loesung": "zum Sehen"
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Gemischt",
+      "beschreibung": "Alles aus der Forscher-Station",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 10,
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz."
+    }
+  ]
+}

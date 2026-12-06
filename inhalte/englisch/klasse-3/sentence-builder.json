@@ -1,0 +1,152 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "namen": [
+    "Tom",
+    "Lisa",
+    "Ben",
+    "Mia",
+    "Emma",
+    "Sam"
+  ],
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "About me",
+      "art": "satzbau",
+      "beschreibung": "Kurze Sätze über dich",
+      "beispiel": "My name is Tom.",
+      "tipp": "Ein englischer Satz beginnt meist mit I, My oder This. Am Ende steht ein Punkt.",
+      "saetze": [
+        "My name is Tom.",
+        "I am eight years old.",
+        "I like apples.",
+        "I have got a cat.",
+        "My favourite colour is blue.",
+        "This is my mum.",
+        "I can swim.",
+        "I don't like spiders.",
+        "I live in Bielefeld.",
+        "My dog is brown."
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Questions",
+      "art": "satzbau",
+      "beschreibung": "Fragen bauen",
+      "beispiel": "What is your name?",
+      "tipp": "Fragen beginnen oft mit What, How, Do oder Can. Am Ende steht ein Fragezeichen.",
+      "saetze": [
+        "What is your name?",
+        "How old are you?",
+        "How are you?",
+        "Do you like pizza?",
+        "Can you swim?",
+        "What colour is it?",
+        "Have you got a pet?",
+        "Where is my bag?"
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Dialogues",
+      "art": "dialog",
+      "beschreibung": "Die passende Antwort finden",
+      "beispiel": "How are you? – I'm fine, thank you.",
+      "tipp": "Lies die Frage genau. Die Antwort benutzt oft die gleichen Wörter: Can you …? – Yes, I can.",
+      "aufgaben": [
+        {
+          "frage": "What's your name?",
+          "optionen": [
+            "My name is Mia.",
+            "I'm fine.",
+            "It's red."
+          ],
+          "loesung": "My name is Mia."
+        },
+        {
+          "frage": "How old are you?",
+          "optionen": [
+            "I'm eight.",
+            "I'm fine.",
+            "It's eight o'clock."
+          ],
+          "loesung": "I'm eight."
+        },
+        {
+          "frage": "How are you?",
+          "optionen": [
+            "I'm fine, thank you.",
+            "I'm eight.",
+            "My name is Ben."
+          ],
+          "loesung": "I'm fine, thank you."
+        },
+        {
+          "frage": "Can you swim?",
+          "optionen": [
+            "Yes, I can.",
+            "Yes, I am.",
+            "Yes, I have."
+          ],
+          "loesung": "Yes, I can."
+        },
+        {
+          "frage": "Do you like bananas?",
+          "optionen": [
+            "Yes, I do.",
+            "Yes, I can.",
+            "Yes, it is."
+          ],
+          "loesung": "Yes, I do."
+        },
+        {
+          "frage": "What colour is the apple?",
+          "optionen": [
+            "It's red.",
+            "It's an apple.",
+            "It's Monday."
+          ],
+          "loesung": "It's red."
+        },
+        {
+          "frage": "Have you got a pet?",
+          "optionen": [
+            "Yes, I have got a dog.",
+            "Yes, I can.",
+            "I like pizza."
+          ],
+          "loesung": "Yes, I have got a dog."
+        },
+        {
+          "frage": "Good morning!",
+          "optionen": [
+            "Good morning!",
+            "Good night!",
+            "Goodbye!"
+          ],
+          "loesung": "Good morning!"
+        },
+        {
+          "frage": "Where is the cat?",
+          "optionen": [
+            "It's under the table.",
+            "It's black.",
+            "It's a cat."
+          ],
+          "loesung": "It's under the table."
+        },
+        {
+          "frage": "What's your favourite colour?",
+          "optionen": [
+            "My favourite colour is green.",
+            "I like football.",
+            "I'm nine."
+          ],
+          "loesung": "My favourite colour is green."
+        }
+      ]
+    }
+  ]
+}
