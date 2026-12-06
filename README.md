@@ -51,7 +51,7 @@ Die Fälle der Rechtschreib-Detektive stehen in `inhalte/deutsch/klasse-4/rechts
 "probe": "die Hun▢e", "beweis": "die Hunde" }`. `probe` sieht das Kind im Spiel als Hilfe, `beweis` steht auf dem Lösungsblatt.
 Die Akte „gemischt“ nimmt automatisch Fälle aus allen anderen Akten.
 
-Nach einer Änderung bitte in `sw.js` die Zahl bei `VERSION` um eins erhöhen, damit die Laptops die neue Version laden.
+Neue Dateien bitte in `sw.js` bei `DATEIEN` eintragen und die Zahl bei `VERSION` um eins erhöhen. Änderungen erscheinen online sofort beim nächsten Laden; der Offline-Speicher wird nur genutzt, wenn das WLAN weg ist.
 
 ## Arbeitsblätter
 
