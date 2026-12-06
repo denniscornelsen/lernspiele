@@ -1,0 +1,110 @@
+{
+  "klasse": 3,
+  "proRunde": 10,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Kernaufgaben",
+      "art": "mal",
+      "reihen": [
+        1,
+        2,
+        5,
+        10
+      ],
+      "beschreibung": "Die leichten Reihen: 1, 2, 5 und 10",
+      "beispiel": "5 · 6 = 30",
+      "tipp": "Mal 2 ist das Doppelte. Mal 5 ist die Hälfte von mal 10.",
+      "regel": "Kernaufgaben: 1 · 7 = 7 · 2 · 7 = 14 · 5 · 7 = 35 · 10 · 7 = 70",
+      "blattText": "Rechne.",
+      "blattAufgabe": "Schreibe die Fünferreihe auf: 5, 10, …",
+      "blattLoesung": "5, 10, 15, 20, 25, 30, 35, 40, 45, 50"
+    },
+    {
+      "nummer": 2,
+      "name": "Alle Reihen",
+      "art": "mal",
+      "reihen": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "beschreibung": "Das ganze Einmaleins",
+      "beispiel": "7 · 8 = 56",
+      "tipp": "Nimm eine Kernaufgabe zu Hilfe: 7 · 8 ist 5 · 8 plus 2 · 8.",
+      "regel": "Schwere Aufgaben aus leichten ableiten: 6 · 7 = 5 · 7 + 1 · 7 = 35 + 7 = 42",
+      "blattText": "Rechne.",
+      "blattAufgabe": "Schreibe die Siebenerreihe auf: 7, 14, …",
+      "blattLoesung": "7, 14, 21, 28, 35, 42, 49, 56, 63, 70"
+    },
+    {
+      "nummer": 3,
+      "name": "Teilen",
+      "art": "geteilt",
+      "beschreibung": "Geteilt ist die Umkehrung von mal",
+      "beispiel": "56 : 8 = 7",
+      "tipp": "Denke an die Malaufgabe: Wie viel mal 8 ergibt 56?",
+      "regel": "Teilen ist die Umkehraufgabe: 56 : 8 = 7, denn 7 · 8 = 56.",
+      "blattText": "Rechne.",
+      "blattAufgabe": "Schreibe zu 6 · 4 = 24 die beiden Geteiltaufgaben.",
+      "blattLoesung": "24 : 4 = 6 und 24 : 6 = 4"
+    },
+    {
+      "nummer": 4,
+      "name": "Lücken",
+      "art": "luecke",
+      "beschreibung": "Welche Zahl fehlt?",
+      "beispiel": "6 · ? = 42",
+      "tipp": "Gehe die Reihe durch: 6, 12, 18, … Wie oft brauchst du die 6?",
+      "regel": "Lückenaufgabe: 6 · ☐ = 42. Rechne 42 : 6 = 7.",
+      "blattText": "Welche Zahl fehlt?"
+    },
+    {
+      "nummer": 5,
+      "name": "Teilen mit Rest",
+      "art": "rest",
+      "beschreibung": "Was bleibt übrig?",
+      "beispiel": "23 : 4 = 5 R 3",
+      "tipp": "Suche die größte Zahl aus der Reihe, die noch hineinpasst. Der Rest muss kleiner sein als die Zahl, durch die du teilst.",
+      "regel": "23 : 4 = 5 R 3, denn 5 · 4 = 20, und 3 bleiben übrig. Der Rest ist immer kleiner als der Teiler.",
+      "blattText": "Rechne mit Rest. Schreibe so: 5 R 3.",
+      "blattAufgabe": "23 Kinder sollen Vierergruppen bilden. Wie viele Gruppen gibt es? Wie viele Kinder bleiben übrig?",
+      "blattLoesung": "23 : 4 = 5 R 3. Es gibt 5 Gruppen, 3 Kinder bleiben übrig."
+    },
+    {
+      "nummer": 6,
+      "name": "Mit Zehnern",
+      "art": "zehner",
+      "beschreibung": "Einmaleins mit großen Zahlen",
+      "beispiel": "4 · 30 = 120, 240 : 6 = 40",
+      "tipp": "Rechne erst ohne die Null: 4 · 3 = 12. Dann hänge die Null an: 4 · 30 = 120.",
+      "regel": "4 · 3 = 12, also 4 · 30 = 120 · 24 : 6 = 4, also 240 : 6 = 40",
+      "blattText": "Rechne.",
+      "blattAufgabe": "Ein Heft kostet 60 ct. Wie viel kosten 4 Hefte?",
+      "blattLoesung": "4 · 60 ct = 240 ct = 2,40 €"
+    },
+    {
+      "nummer": 7,
+      "name": "Zerlegen",
+      "art": "halbschriftlich",
+      "beschreibung": "Malnehmen mit zweistelligen Zahlen",
+      "beispiel": "23 · 4 = 80 + 12 = 92",
+      "tipp": "Zerlege die große Zahl in Zehner und Einer und rechne in zwei Schritten.",
+      "regel": "23 · 4 = 20 · 4 + 3 · 4 = 80 + 12 = 92",
+      "blattText": "Rechne. Zerlege, wenn es dir hilft.",
+      "blattAnzahl": 12,
+      "blattSpalten": 2
+    },
+    {
+      "nummer": 8,
+      "name": "Große Mission: gemischt",
+      "art": "gemischt",
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "blattText": "Rechne."
+    }
+  ]
+}

@@ -54,7 +54,7 @@
       return x;
     }
     const start = zz(r, 7 * 60, 16 * 60, 5);
-    const dauer = zz(r, 25, 150, 5);
+    const dauer = zz(r, st.dauer ? st.dauer[0] : 25, st.dauer ? st.dauer[1] : 150, 5); // Klasse 3: kürzere Zeitspannen
     return { typ: "eingabe", frage: "Von " + uhr(start) + " bis " + uhr(start + dauer) + ". Wie viele Minuten sind das?",
       blattFrage: "Von " + uhr(start) + " bis " + uhr(start + dauer) + " sind es ☐ min.", loesung: String(dauer), einheit: "min" };
   }

@@ -43,24 +43,28 @@
     nachbarn: function (d, r) {
       const st = stellenAnzahl(d);
       const art = zufallsZahl(r, 0, 3);
+      // Nachbarzahlen: Klasse 4 Tausender/Zehntausender, kleinere Klassen z. B. Zehner/Hunderter (d.nachbarn)
+      const stufen = d.nachbarn || [1000, 10000];
+      const uebergang = stufen[0];
       let n = zufallsZahl(r, Math.pow(10, st - 2), d.max - 2);
-      if (r() < 0.4) n = Math.round(n / 1000) * 1000 + (r() < 0.5 ? 0 : -1); // Übergänge üben
+      if (r() < 0.4) n = Math.round(n / uebergang) * uebergang + (r() < 0.5 ? 0 : -1); // Übergänge üben
       if (n < 1) n = 1;
+      if (n > d.max - 2) n = d.max - 2;
       if (art === 0) return { typ: "eingabe", frage: "Wie heißt der **Vorgänger** von " + Z(n) + "?", loesung: String(n - 1) };
       if (art === 1) return { typ: "eingabe", frage: "Wie heißt der **Nachfolger** von " + Z(n) + "?", loesung: String(n + 1) };
-      const schritt = art === 2 ? 1000 : 10000;
+      const schritt = art === 2 ? stufen[0] : stufen[1];
       let m = n;
       while (m % schritt === 0) m += zufallsZahl(r, 1, schritt - 1);
       if (m >= d.max) m -= schritt;
       const unten = Math.floor(m / schritt) * schritt;
-      const wort = schritt === 1000 ? "Tausender" : "Zehntausender";
+      const wort = d.stellen[Math.round(Math.log10(schritt))];
       return { typ: "eingabe", frage: "Nachbar" + wort.toLowerCase() + " von " + Z(m) + ": " + Z(unten) + " und …?", loesung: String(unten + schritt),
         blattFrage: "Nachbar" + wort.toLowerCase() + " von " + Z(m) + ": " + Z(unten) + " und" };
     },
     runden: function (d, r) {
       const st = stellenAnzahl(d);
       const n = zufallsZahl(r, Math.pow(10, st - 1), d.max - 1);
-      const pos = zufallsZahl(r, 1, st - 2);
+      const pos = zufallsZahl(r, 1, d.rundenBis || st - 2); // höchste Rundungsstelle (Klasse 3: Hunderter)
       const p = Math.pow(10, pos);
       return { typ: "eingabe", frage: "Runde **" + Z(n) + "** auf " + d.stellen[pos] + ".", loesung: String(Math.round(n / p) * p),
         erklaerung: "Die Ziffer rechts neben der " + d.stellen[pos] + "stelle ist " + (Math.floor(n / (p / 10)) % 10) + ". Gerundet: " + Z(Math.round(n / p) * p) + "." };
@@ -85,7 +89,8 @@
         blattFrage: Z(a) + " ☐ " + Z(b) };
     },
     zahlenstrahl: function (d, r) {
-      const schritte = [1000, 10000, 100000].filter(function (s) { return s * 10 <= d.max; });
+      // Schrittweiten: in Klasse 4 1 000 bis 100 000, bis 1 000 dann 1, 10 und 100
+      const schritte = [1, 10, 100, 1000, 10000, 100000].filter(function (s) { return s * 10 <= d.max && s * 1000 >= d.max; });
       const schritt = schritte[zufallsZahl(r, 0, schritte.length - 1)];
       const start = schritt * 10 === d.max ? 0 : zufallsZahl(r, 0, d.max / schritt / 10 - 1) * schritt * 10;
       let k;

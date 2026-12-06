@@ -1,0 +1,73 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "koerper": {
+    "wuerfel": {
+      "name": "Würfel",
+      "ecken": 8,
+      "kanten": 12,
+      "flaechen": 6
+    },
+    "quader": {
+      "name": "Quader",
+      "ecken": 8,
+      "kanten": 12,
+      "flaechen": 6
+    },
+    "pyramide": {
+      "name": "Pyramide",
+      "ecken": 5,
+      "kanten": 8,
+      "flaechen": 5
+    },
+    "zylinder": {
+      "name": "Zylinder",
+      "kanten": 2,
+      "flaechen": 3
+    },
+    "kegel": {
+      "name": "Kegel"
+    },
+    "kugel": {
+      "name": "Kugel"
+    }
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Körper",
+      "art": "koerper",
+      "beschreibung": "Würfel, Quader, Kugel und mehr",
+      "beispiel": "Ein Würfel hat 8 Ecken.",
+      "tipp": "Zähle in Ruhe. Bei Ecken und Kanten helfen auch die versteckten (gestrichelten) Linien.",
+      "regel": "Würfel und Quader: 8 Ecken, 12 Kanten, 6 Flächen · Kugel: keine Ecken und Kanten · Zylinder: 2 Kanten, 3 Flächen"
+    },
+    {
+      "nummer": 2,
+      "name": "Flächen",
+      "art": "flaeche",
+      "beschreibung": "Kästchen zählen",
+      "beispiel": "4 Reihen mit 3 Kästchen = 12 Kästchen",
+      "tipp": "Zähle die Kästchen in einer Reihe und dann, wie viele Reihen es gibt. Bei einer L-Form: in zwei Teile zerlegen.",
+      "regel": "Die Größe einer Fläche misst du mit Kästchen. Zähle Reihe für Reihe."
+    },
+    {
+      "nummer": 3,
+      "name": "Symmetrie",
+      "art": "symmetrie",
+      "beschreibung": "Ist die Figur achsensymmetrisch?",
+      "beispiel": "",
+      "tipp": "Vergleiche jedes Kästchen links mit seinem Spiegelbild rechts. Der Abstand zur Achse muss gleich sein.",
+      "regel": "Achsensymmetrisch: Faltet man an der Achse, liegen beide Hälften genau aufeinander."
+    },
+    {
+      "nummer": 4,
+      "name": "Würfelnetze",
+      "art": "netz",
+      "beschreibung": "Kann man einen Würfel falten?",
+      "beispiel": "",
+      "tipp": "Stell dir vor, ein Quadrat ist der Boden. Klappe die anderen hoch. Liegen zwei Flächen übereinander, klappt es nicht.",
+      "regel": "Ein Würfelnetz hat 6 Quadrate. Beim Falten darf keine Fläche doppelt belegt sein."
+    }
+  ]
+}

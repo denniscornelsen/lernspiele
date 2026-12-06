@@ -1,0 +1,233 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "sachaufgaben": [
+    {
+      "text": "Ein Heft kostet {a} ct. Lena kauft {b} Hefte. Wie viel Cent bezahlt sie?",
+      "a": [
+        20,
+        90,
+        10
+      ],
+      "b": [
+        2,
+        5,
+        1
+      ],
+      "rechnung": "a*b",
+      "einheit": "ct"
+    },
+    {
+      "text": "Tim hat {a} €. Er kauft ein Buch für {b} €. Wie viel Geld hat er noch?",
+      "a": [
+        10,
+        30,
+        5
+      ],
+      "b": [
+        3,
+        9,
+        1
+      ],
+      "rechnung": "a-b",
+      "einheit": "€"
+    },
+    {
+      "text": "Ein Brötchen kostet {a} ct. Wie viel Cent kosten 4 Brötchen?",
+      "a": [
+        30,
+        60,
+        5
+      ],
+      "rechnung": "a*4",
+      "einheit": "ct"
+    },
+    {
+      "text": "Mia läuft {a} m zur Schule und den gleichen Weg wieder zurück. Wie viele Meter läuft sie insgesamt?",
+      "a": [
+        200,
+        450,
+        50
+      ],
+      "rechnung": "a*2",
+      "einheit": "m"
+    },
+    {
+      "text": "Ein Band ist {a} cm lang. Ali schneidet {b} cm ab. Wie lang ist das Band jetzt?",
+      "a": [
+        50,
+        100,
+        10
+      ],
+      "b": [
+        15,
+        35,
+        5
+      ],
+      "rechnung": "a-b",
+      "einheit": "cm"
+    },
+    {
+      "text": "Eine Packung Mehl wiegt 1 kg. Mama braucht {a} g für einen Kuchen. Wie viel Gramm bleiben übrig?",
+      "a": [
+        200,
+        800,
+        100
+      ],
+      "rechnung": "1000-a",
+      "einheit": "g"
+    },
+    {
+      "text": "Ben macht {a} Minuten Hausaufgaben. Danach übt er noch 20 Minuten Flöte. Wie viele Minuten sind das zusammen?",
+      "a": [
+        25,
+        45,
+        5
+      ],
+      "rechnung": "a+20",
+      "einheit": "min"
+    },
+    {
+      "text": "Die Pause dauert {a} Minuten. Es gibt jeden Tag 2 Pausen. Wie viele Minuten Pause sind das an einem Tag?",
+      "a": [
+        10,
+        20,
+        5
+      ],
+      "rechnung": "a*2",
+      "einheit": "min"
+    },
+    {
+      "text": "{b} Kinder teilen sich {a} € gerecht. Wie viel Euro bekommt jedes Kind?",
+      "a": [
+        2,
+        5,
+        1
+      ],
+      "b": [
+        2,
+        5,
+        1
+      ],
+      "rechnung": "a*b/b",
+      "vorher": "a*b",
+      "einheit": "€"
+    },
+    {
+      "text": "Ein Apfel wiegt etwa {a} g. Wie viel Gramm wiegen 5 Äpfel?",
+      "a": [
+        100,
+        200,
+        20
+      ],
+      "rechnung": "a*5",
+      "einheit": "g"
+    }
+  ],
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Geld",
+      "art": "umrechnen",
+      "einheiten": [
+        [
+          "€",
+          "ct",
+          100,
+          true
+        ]
+      ],
+      "komma": true,
+      "beschreibung": "Euro und Cent",
+      "beispiel": "3,45 € = 345 ct",
+      "tipp": "1 € = 100 ct. Beim Komma: Die zwei Ziffern nach dem Komma sind die Cent.",
+      "regel": "1 € = 100 ct · 3,45 € = 3 € 45 ct = 345 ct"
+    },
+    {
+      "nummer": 2,
+      "name": "Längen",
+      "art": "umrechnen",
+      "einheiten": [
+        [
+          "m",
+          "cm",
+          100,
+          false
+        ],
+        [
+          "cm",
+          "mm",
+          10,
+          false
+        ],
+        [
+          "km",
+          "m",
+          1000,
+          false
+        ]
+      ],
+      "komma": false,
+      "beschreibung": "km, m, cm, mm",
+      "beispiel": "2 m 30 cm = 230 cm",
+      "tipp": "1 km = 1 000 m · 1 m = 100 cm · 1 cm = 10 mm",
+      "regel": "1 km = 1 000 m · 1 m = 100 cm · 1 cm = 10 mm · 2 m 30 cm = 230 cm"
+    },
+    {
+      "nummer": 3,
+      "name": "Gewichte",
+      "art": "umrechnen",
+      "einheiten": [
+        [
+          "kg",
+          "g",
+          1000,
+          false
+        ]
+      ],
+      "komma": false,
+      "beschreibung": "kg und g",
+      "beispiel": "3 kg 500 g = 3 500 g",
+      "tipp": "1 kg = 1 000 g. Ein halbes Kilogramm sind 500 g.",
+      "regel": "1 kg = 1 000 g · ½ kg = 500 g · 3 kg 500 g = 3 500 g"
+    },
+    {
+      "nummer": 4,
+      "name": "Zeit",
+      "art": "zeit",
+      "einheiten": [
+        [
+          "h",
+          "min",
+          60,
+          false
+        ],
+        [
+          "min",
+          "s",
+          60,
+          false
+        ]
+      ],
+      "beschreibung": "Stunden, Minuten, Zeitspannen",
+      "beispiel": "Von 8:45 Uhr bis 9:15 Uhr sind es 30 min.",
+      "tipp": "1 h = 60 min · 1 min = 60 s. Bei Zeitspannen: Erst bis zur vollen Stunde rechnen.",
+      "regel": "1 h = 60 min · 1 min = 60 s · ½ h = 30 min · Zeitspanne: erst bis zur vollen Stunde, dann weiter.",
+      "dauer": [
+        10,
+        90
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Sachaufgaben",
+      "art": "sachaufgabe",
+      "beschreibung": "Rechnen im Alltag",
+      "beispiel": "Ein Heft kostet 40 ct. Lena kauft 3 Hefte.",
+      "tipp": "Lies genau: Was weißt du? Was ist gesucht? Schreibe eine Rechnung auf.",
+      "regel": "Lies genau. Was weißt du? Was ist gesucht? Rechnung aufschreiben, Antwort mit Einheit.",
+      "blattSpalten": 1,
+      "blattAnzahl": 6
+    }
+  ]
+}

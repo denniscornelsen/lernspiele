@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Einmaleins-Rakete · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="mal.js"></script>
+  <script>
+    (function () {
+      const K = window.Knobelkiste;
+      K.starteStufenBlatt({
+        titel: "Einmaleins-Rakete",
+        fach: "mathe",
+        datei: "einmaleins-rakete.json",
+        spalten: 2,
+        // Auf dem Blatt wird überall die Lösung eingetragen (auch beim Teilen mit Rest)
+        erzeugen: function (stufe, d, anzahl, zufall) {
+          return window.Einmaleins.aufgaben(stufe, d, stufe.blattAnzahl || 20, zufall).map(function (a) {
+            return Object.assign({}, a, { typ: "eingabe", optionen: null });
+          });
+        },
+        ueberschrift: function (stufe) { return stufe.blattText || "Rechne."; },
+        zusatz: function (stufe, loesung) {
+          if (!stufe.blattAufgabe) return "";
+          return '<section class="aufgabe"><h2><span class="nr">2</span>' + K.escape(stufe.blattAufgabe) + "</h2>" +
+            (loesung ? '<p class="loesung-text">' + K.escape(stufe.blattLoesung || "Eigene Lösung") + "</p>" : '<div class="schreib-linien"><div></div><div></div></div>') + "</section>";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

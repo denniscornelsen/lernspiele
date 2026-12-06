@@ -17,11 +17,12 @@ Klasse 3 kommt Fach für Fach dazu, mit denselben Spielen und einfacheren Inhalt
 | Wortfamilien-Garten | Deutsch | Schreiben (Wortbausteine) | 3, 4 | ja, mit Lösungsblatt |
 | Hör-Rallye | Deutsch | Sprechen und Zuhören | 3, 4 | ja, Partnerblatt mit Lösungsblatt |
 | ABC-Bücherei | Deutsch | Lesen (Nachschlagen im Wörterbuch) | 3 | ja, mit Lösungsblatt |
-| Zahlen-Tresor | Mathe | Zahlen und Operationen (bis 1 Million) | 4 | ja, mit Lösungsblatt |
-| Rechen-Labor | Mathe | Zahlen und Operationen (schriftlich rechnen) | 4 | ja, Rechenkästchen mit Lösungsblatt |
-| Formen-Baustelle | Mathe | Raum und Form | 4 | ja, mit Lösungsblatt |
-| Größen-Markt | Mathe | Größen und Messen | 4 | ja, mit Lösungsblatt |
-| Daten-Zoo | Mathe | Daten, Häufigkeiten und Wahrscheinlichkeiten | 4 | ja, mit Lösungsblatt |
+| Zahlen-Tresor | Mathe | Zahlen und Operationen (bis 1 000 / bis 1 Million) | 3, 4 | ja, mit Lösungsblatt |
+| Rechen-Labor | Mathe | Zahlen und Operationen (schriftlich rechnen) | 3, 4 | ja, Rechenkästchen mit Lösungsblatt |
+| Einmaleins-Rakete | Mathe | Zahlen und Operationen (Einmaleins, Teilen mit Rest) | 3 | ja, mit Lösungsblatt |
+| Formen-Baustelle | Mathe | Raum und Form | 3, 4 | ja, mit Lösungsblatt |
+| Größen-Markt | Mathe | Größen und Messen | 3, 4 | ja, mit Lösungsblatt |
+| Daten-Zoo | Mathe | Daten, Häufigkeiten und Wahrscheinlichkeiten | 3, 4 | ja, mit Lösungsblatt |
 | Forscher-Station | Sachunterricht | Natur und Leben | 4 | ja, mit Lösungsblatt |
 | Strom-Werkstatt | Sachunterricht | Technik und Arbeit | 4 | ja, mit Lösungsblatt |
 | Karten-Kompass | Sachunterricht | Raum, Umwelt und Mobilität | 4 | ja, mit Lösungsblatt |
@@ -110,6 +111,11 @@ Stufen mit Tipps und Merksätzen und, wo nötig, die Einstellungen: zum Beispiel
 Rechen-Labor, `max` im Zahlen-Tresor, Einheiten im Größen-Markt. Für Klasse 3 reicht oft eine Kopie mit kleineren Zahlen.
 Sachaufgaben (Größen-Markt) und Kombinieraufgaben (Daten-Zoo) sind Vorlagen: `{a}` und `{b}` werden durch Zufallszahlen
 aus dem Bereich `[von, bis, Schritt]` ersetzt, `rechnung` ist die Rechnung dazu, zum Beispiel `"a*b+c"`.
+
+Klasse 3 (`inhalte/mathe/klasse-3/`): Zahlen-Tresor mit `max` 1000, `nachbarn` (Nachbarzehner und -hunderter) und
+`rundenBis` (höchste Rundungsstelle). Rechen-Labor mit `max` je Stufe (alle Zahlen bis 1 000) und `arten` beim Überschlagen.
+Größen-Markt mit `dauer` (Länge der Zeitspannen in Minuten). Neu ist die Einmaleins-Rakete (`einmaleins-rakete.json`):
+Arten `mal`, `geteilt`, `luecke` (mit den Reihen aus `reihen`), `rest`, `zehner`, `halbschriftlich` und `gemischt`.
 
 ### Sachunterricht
 
