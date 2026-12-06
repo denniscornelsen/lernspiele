@@ -5,7 +5,7 @@
  * Hintergrund die neueste (beim nächsten Öffnen sichtbar).
  * Bei neuen Dateien: VERSION erhöhen und Datei in DATEIEN eintragen.
  */
-const VERSION = "knobelkiste-v3";
+const VERSION = "knobelkiste-v4";
 const DATEIEN = [
   "./",
   "index.html",
@@ -34,6 +34,14 @@ const DATEIEN = [
   "spiele/geschichten-werkstatt/arbeitsblatt.html",
   "spiele/geschichten-werkstatt/arbeitsblatt.css",
   "spiele/geschichten-werkstatt/arbeitsblatt.js",
+  "spiele/rechtschreib-detektive/index.html",
+  "spiele/rechtschreib-detektive/spiel.css",
+  "spiele/rechtschreib-detektive/spiel.js",
+  "spiele/rechtschreib-detektive/faelle.js",
+  "spiele/rechtschreib-detektive/arbeitsblatt.html",
+  "spiele/rechtschreib-detektive/arbeitsblatt.css",
+  "spiele/rechtschreib-detektive/arbeitsblatt.js",
+  "inhalte/deutsch/klasse-4/rechtschreib-detektive.json",
   "inhalte/deutsch/klasse-4/wortarten.json",
   "inhalte/deutsch/klasse-4/geschichten-werkstatt.json",
   "inhalte/deutsch/klasse-4/lese-expedition.json"

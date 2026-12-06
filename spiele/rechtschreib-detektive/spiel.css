@@ -1,0 +1,85 @@
+.anleitung { font-size: 1.1rem; }
+.akten-kachel { display: flex; flex-direction: column; align-items: flex-start; }
+.akten-kachel .symbol { font-weight: 700; color: var(--akzent-dunkel); margin: 6px 0; }
+
+.leiste { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; font-weight: 700; justify-content: space-between; }
+
+/* Die Akte: Papier mit Büroklammer-Optik */
+.akte {
+  position: relative;
+  background: #fffaf0;
+  border: 3px solid #d9c8a8;
+  border-radius: 6px 18px 18px 18px;
+  padding: 22px 24px 24px;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.08);
+}
+.akte::before {
+  content: "AKTE";
+  position: absolute; top: -16px; left: -3px;
+  background: #d9c8a8; color: #5d4a2a; font-size: 0.75rem; font-weight: 700; letter-spacing: 2px;
+  padding: 2px 14px; border-radius: 8px 8px 0 0;
+}
+.fall-nr { margin: 0; color: var(--text-leise); font-weight: 700; }
+.fall-text { font-size: 2.4rem; font-weight: 700; margin: 8px 0 18px; line-height: 1.3; }
+.fall-text.satz { font-size: 1.6rem; }
+.luecke {
+  display: inline-block; min-width: 1.4em; padding: 0 6px; text-align: center;
+  border: 3px dashed var(--akzent); border-radius: 8px; color: var(--akzent-dunkel); background: #fff;
+}
+.luecke.voll { border-style: solid; border-color: var(--gut); color: var(--gut); background: #e6f4ea; }
+
+.frage { font-weight: 700; margin: 0 0 10px; }
+.werkzeuge { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+.werkzeug {
+  font: inherit; text-align: left; background: #fff; color: var(--text); cursor: pointer;
+  border: 3px solid var(--rand); border-radius: 14px; padding: 12px 14px; box-shadow: var(--schatten);
+}
+.werkzeug strong { display: block; font-size: 1.1rem; }
+.werkzeug span { display: block; color: var(--text-leise); font-size: 0.85rem; }
+.werkzeug:hover { border-color: var(--akzent); }
+.werkzeug.falsch { border-color: var(--fehler); background: #fdecea; }
+.werkzeug.richtig { border-color: var(--gut); background: #e6f4ea; }
+.werkzeug:disabled { cursor: default; }
+.werkzeug:focus-visible, .option:focus-visible { outline: 3px solid var(--akzent); outline-offset: 2px; }
+
+.probe {
+  background: #e8f1fd; border: 3px solid #2f6fd6; border-radius: 14px; padding: 12px 16px; margin-bottom: 14px;
+}
+.probe .werkzeug-name { font-weight: 700; color: #2f6fd6; display: block; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; }
+.probe .probe-text { font-size: 1.4rem; font-weight: 700; display: block; margin: 4px 0; }
+.probe .regel { font-size: 0.95rem; display: block; color: var(--text-leise); }
+
+.optionen { display: flex; gap: 12px; flex-wrap: wrap; }
+.option {
+  font: inherit; font-size: 2rem; font-weight: 700; min-width: 96px; padding: 10px 20px; cursor: pointer;
+  background: #fff; color: var(--text); border: 3px solid var(--rand); border-radius: 14px; box-shadow: var(--schatten);
+}
+.option:hover { border-color: var(--akzent); }
+.option.falsch { border-color: var(--fehler); background: #fdecea; animation: schuetteln 0.4s; }
+.option.richtig { border-color: var(--gut); background: #e6f4ea; }
+.option:disabled { cursor: default; }
+@keyframes schuetteln { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+
+.hinweis { margin-top: 16px; background: #fff8e1; border: 3px solid #f2b705; border-radius: 14px; padding: 12px 16px; }
+.hinweis.gut { background: #e6f4ea; border-color: var(--gut); }
+.hinweis.erklaerung { background: #e8f1fd; border-color: #2f6fd6; }
+.knoepfe { margin: 16px 0 0; }
+
+.stempel {
+  position: absolute; top: 18px; right: 22px; transform: rotate(-12deg);
+  border: 4px solid var(--gut); color: var(--gut); font-weight: 700; font-size: 1.4rem;
+  padding: 2px 14px; border-radius: 8px; text-transform: uppercase; letter-spacing: 2px; opacity: 0.85;
+  animation: stempeln 0.3s ease-out;
+}
+@keyframes stempeln { from { transform: rotate(-12deg) scale(2); opacity: 0; } }
+
+.ergebnis-karte { background: var(--flaeche); border: 3px solid var(--rand); border-radius: var(--radius); padding: 32px 16px; text-align: center; }
+.ergebnis-sterne { font-size: 4rem; line-height: 1; }
+.ergebnis-knoepfe { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.fehlermeldung { color: var(--fehler); font-weight: 700; }
+
+@media (max-width: 600px) {
+  .fall-text { font-size: 1.8rem; }
+  .fall-text.satz { font-size: 1.25rem; }
+  .stempel { font-size: 1rem; top: 10px; right: 10px; }
+}

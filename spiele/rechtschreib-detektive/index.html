@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rechtschreib-Detektive · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="spiel.css">
+</head>
+<body>
+  <main class="seite">
+    <header class="kopf">
+      <a class="logo" href="../../index.html" id="start-link">← Knobelkiste</a>
+      <h1>Rechtschreib-Detektive</h1>
+      <a class="knopf klein" id="arbeitsblatt-link" href="arbeitsblatt.html">Arbeitsblatt</a>
+    </header>
+
+    <section id="aktenwahl">
+      <p class="anleitung">Im Detektivbüro warten knifflige Fälle. Jedes Wort hat eine Lücke. Finde mit dem richtigen Werkzeug heraus, welcher Buchstabe fehlt. Wähle eine Akte:</p>
+      <div class="kacheln" id="akten"></div>
+    </section>
+
+    <section id="fall" class="versteckt">
+      <div class="leiste">
+        <span id="fortschritt"></span>
+        <button class="knopf klein" id="zur-wahl" type="button">Andere Akte</button>
+      </div>
+      <div class="akte">
+        <span class="stempel versteckt" id="stempel">Gelöst</span>
+        <p class="fall-nr" id="fall-nr"></p>
+        <p class="fall-text" id="fall-text" aria-live="polite"></p>
+
+        <div id="schritt-werkzeug">
+          <p class="frage">Welches Werkzeug hilft dir hier?</p>
+          <div class="werkzeuge" id="werkzeuge"></div>
+        </div>
+
+        <div id="schritt-probe" class="versteckt">
+          <div class="probe" id="probe"></div>
+          <p class="frage">Welcher Buchstabe fehlt?</p>
+          <div class="optionen" id="optionen"></div>
+        </div>
+
+        <div class="hinweis versteckt" id="hinweis" role="status"></div>
+        <p class="knoepfe"><button class="knopf haupt versteckt" id="weiter" type="button">Nächster Fall</button></p>
+      </div>
+    </section>
+
+    <section id="ergebnis" class="versteckt">
+      <div class="ergebnis-karte">
+        <div class="ergebnis-sterne" id="ergebnis-sterne"></div>
+        <h2 id="ergebnis-titel"></h2>
+        <p id="ergebnis-text"></p>
+        <p class="ergebnis-knoepfe">
+          <button class="knopf haupt" id="nochmal" type="button">Nochmal</button>
+          <button class="knopf" id="andere" type="button">Andere Akte</button>
+        </p>
+      </div>
+    </section>
+
+    <p class="fehlermeldung versteckt" id="fehlermeldung"></p>
+  </main>
+
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="faelle.js"></script>
+  <script src="spiel.js"></script>
+</body>
+</html>
