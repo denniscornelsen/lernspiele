@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hör-Rallye · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .h-leiste { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+    .h-auftrag { font-size: 1.3rem; font-weight: 700; margin: 0 0 14px; }
+    .h-ohr { display: inline-flex; align-items: center; gap: 8px; }
+    .h-feld { display: grid; gap: 10px; max-width: 720px; }
+    .h-form {
+      background: #fff; border: 3px solid var(--rand); border-radius: 14px; padding: 8px; cursor: pointer; aspect-ratio: 1;
+      display: flex; align-items: center; justify-content: center; position: relative;
+    }
+    .h-form svg { width: 100%; height: 100%; max-width: 90px; }
+    .h-form:hover { border-color: var(--akzent); }
+    .h-form:focus-visible { outline: 3px solid var(--akzent); outline-offset: 2px; }
+    .h-form.richtig { border-color: var(--gut); background: #e6f4ea; }
+    .h-form.falsch { border-color: var(--fehler); background: #fdecea; animation: r-wackeln 0.4s; }
+    .h-form.referenz { border-style: dashed; border-color: #2f6fd6; }
+    .h-form .nr { position: absolute; top: 2px; left: 6px; font-size: 0.8rem; font-weight: 700; color: var(--gut); }
+    .h-form:disabled { cursor: default; }
+    .h-hinweis { color: #6d4c00; font-size: 0.95rem; margin: 0 0 10px; }
+    @media (max-width: 600px) { .h-feld.sieben { grid-template-columns: repeat(4, 1fr) !important; } }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="hoer.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      let stimme = null; // null = noch unbekannt, true/false
+      K.vorlesenPruefen(function (ok) {
+        stimme = ok;
+        // Keine Stimme gefunden, während schon ein Auftrag zu sehen ist: Text zeigen
+        const t = document.getElementById("h-auftrag");
+        if (!ok && t) {
+          t.classList.remove("versteckt");
+          ["h-hoeren", "h-text"].forEach(function (id) { document.getElementById(id).classList.add("versteckt"); });
+        }
+      });
+
+      K.starteSpiel({
+        spielId: "hoer-rallye",
+        titel: "Hör-Rallye",
+        datei: "hoer-rallye.json",
+        anleitung: "Setz deine Kopfhörer auf! Du hörst einen Auftrag. Hör genau hin und klicke auf die richtige Form. Wähle eine Etappe:",
+        stufenWort: "Etappe",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) { return window.Hoer.aufgaben(stufe, d, anzahl); },
+        typen: {
+          hoeren: function (a, el, api, ctx) {
+            const d = ctx.daten;
+            const ohneStimme = stimme === false;
+            let html = '<div class="h-leiste"><button type="button" class="knopf haupt" id="h-hoeren">Auftrag anhören</button>' +
+              '<button type="button" class="knopf klein" id="h-text">Text zeigen</button></div>' +
+              (ohneStimme ? '<p class="h-hinweis">Auf diesem Computer gibt es keine Vorlesestimme. Lies den Auftrag selbst oder lass ihn dir von jemandem vorlesen.</p>' : "") +
+              '<p class="h-auftrag r-frage' + (ohneStimme ? "" : " versteckt") + '" id="h-auftrag">' + api.escape(a.text) + "</p>" +
+              '<div class="h-feld' + (a.spalten === 7 ? " sieben" : "") + '" data-test-antwort style="grid-template-columns: repeat(' + a.spalten + ', 1fr)">';
+            a.feld.forEach(function (x, i) {
+              html += '<button type="button" class="h-form" data-i="' + i + '" aria-label="' + api.escape(d.farbWoerter[x.farbe] + " " + d.formen[x.form].name) + '">' +
+                window.Hoer.svg(x.form, d.farben[x.farbe]) + "</button>";
+            });
+            el.innerHTML = html + "</div>";
+            if (ohneStimme) el.querySelector("#h-hoeren").classList.add("versteckt");
+            el.querySelector("#h-text").classList.toggle("versteckt", ohneStimme);
+
+            function hoeren() { K.vorlesen(a.text); }
+            el.querySelector("#h-hoeren").addEventListener("click", hoeren);
+            el.querySelector("#h-text").addEventListener("click", function () {
+              el.querySelector("#h-auftrag").classList.remove("versteckt");
+              this.classList.add("versteckt");
+            });
+            if (!ohneStimme) setTimeout(hoeren, 300);
+
+            const knoepfe = el.querySelectorAll(".h-form");
+            let schritt = 0;
+            function aufloesen() {
+              el.querySelector("#h-auftrag").classList.remove("versteckt");
+              knoepfe.forEach(function (b) { b.disabled = true; });
+              a.loesung.forEach(function (i, n) {
+                knoepfe[i].classList.add("richtig");
+                if (a.loesung.length > 1) knoepfe[i].insertAdjacentHTML("beforeend", '<span class="nr">' + (n + 1) + "</span>");
+              });
+              if (a.referenz != null) knoepfe[a.referenz].classList.add("referenz");
+            }
+            knoepfe.forEach(function (b) {
+              b.addEventListener("click", function () {
+                const i = Number(b.dataset.i);
+                if (i === a.loesung[schritt]) {
+                  b.classList.add("richtig");
+                  b.disabled = true;
+                  schritt++;
+                  if (schritt === a.loesung.length) { aufloesen(); api.richtig(); }
+                  return;
+                }
+                b.classList.add("falsch");
+                setTimeout(function () { b.classList.remove("falsch"); }, 600);
+                const tipp = a.loesung.length > 1 && a.loesung.indexOf(i) >= 0
+                  ? "Achte auf die Reihenfolge: Was sollst du zuerst anklicken?"
+                  : "Hör dir den Auftrag noch einmal genau an.";
+                if (api.falsch(tipp, "Der Auftrag war: " + a.text)) aufloesen();
+                else if (!ohneStimme) setTimeout(hoeren, 700);
+              });
+            });
+            // Nur für automatische Tests
+            window.__testRichtig = function () { a.loesung.slice(schritt).forEach(function (i) { knoepfe[i].click(); }); };
+            window.__testFalsch = function () {
+              for (let i = 0; i < knoepfe.length; i++) if (a.loesung.indexOf(i) < 0) { knoepfe[i].click(); return; }
+            };
+          }
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
