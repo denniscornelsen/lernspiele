@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Zahlen-Tresor · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="tresor.js"></script>
+  <script>
+    window.Knobelkiste.starteStufenBlatt({
+      titel: "Zahlen-Tresor",
+      fach: "mathe",
+      datei: "zahlen-tresor.json",
+      anzahl: 12,
+      erzeugen: function (stufe, d, anzahl, zufall) {
+        return window.Tresor.aufgaben(stufe, d, stufe.art === "zahlenstrahl" ? 5 : anzahl, zufall);
+      },
+      spalten: 2
+    });
+  </script>
+</body>
+</html>

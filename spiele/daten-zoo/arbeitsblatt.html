@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Daten-Zoo · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+  <style>
+    .b-bild svg { max-height: 32mm; }
+    .gross svg { max-width: 100%; height: auto; max-height: 80mm; display: block; margin: 0 auto 4mm; }
+    .b-liste > li { margin-bottom: 4mm; }
+  </style>
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="daten.js"></script>
+  <script>
+    (function () {
+      const K = window.Knobelkiste;
+      K.starteStufenBlatt({
+        titel: "Daten-Zoo",
+        fach: "mathe",
+        datei: "daten-zoo.json",
+        erzeugen: function (stufe, d, anzahl, zufall) {
+          const n = { diagramm: 6, strichliste: 8, wahrscheinlichkeit: 6, kombinieren: 5 }[stufe.art];
+          return window.Daten.aufgaben(stufe, d, n, zufall, true);
+        },
+        ueberschrift: function (stufe) {
+          return { diagramm: "Kinder einer Schule wurden nach ihrem Lieblingstier gefragt. Beantworte die Fragen.",
+            strichliste: "Welche Zahl zeigt die Strichliste?", wahrscheinlichkeit: "Schau ins Säckchen und kreuze an.",
+            kombinieren: "Wie viele Möglichkeiten gibt es? Zeichne oder rechne." }[stufe.art];
+        },
+        darstellen: function (aufgaben, loesung, stufe) {
+          if (stufe.art !== "diagramm") return "";
+          const ohneBild = aufgaben.map(function (a) { return Object.assign({}, a, { blattBild: false }); });
+          return '<div class="gross">' + aufgaben[0].bild + "</div>" +
+            K.blattAufgaben(ohneBild, loesung, "Kinder einer Schule wurden nach ihrem Lieblingstier gefragt. Beantworte die Fragen.", 1, 1);
+        },
+        zusatz: function (stufe, loesung) {
+          if (stufe.art === "strichliste") {
+            return '<section class="aufgabe"><h2><span class="nr">2</span>Zähle in deiner Klasse: Wer hat welches Lieblingstier? Mache eine Strichliste.</h2>' +
+              '<div class="schreib-linien"><div></div><div></div><div></div></div></section>';
+          }
+          return "";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

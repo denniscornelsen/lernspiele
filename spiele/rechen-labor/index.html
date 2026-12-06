@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rechen-Labor · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .sr { display: inline-grid; gap: 0; background: #fff; border: 2px solid #b0bec5; padding: 6px; border-radius: 8px;
+      background-image: linear-gradient(#cfd8dc 1px, transparent 1px), linear-gradient(90deg, #cfd8dc 1px, transparent 1px);
+      background-size: 44px 44px; background-position: 6px 6px; }
+    .sr > * { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; font-size: 1.7rem; font-weight: 700; }
+    .sr input { font: inherit; font-size: 1.6rem; font-weight: 700; width: 40px; height: 40px; margin: 2px; padding: 0; text-align: center;
+      border: 2px solid #90a4ae; border-radius: 6px; background: #fffef5; color: #1565c0; }
+    .sr input:focus { outline: 3px solid var(--akzent); outline-offset: 0; }
+    .sr input.klein { width: 26px; height: 22px; font-size: 0.95rem; margin: 20px 9px 2px; border-width: 1px; color: #6d4c41; }
+    .sr .strich { border-top: 4px solid #263238; }
+    .sr input.falsch { border-color: var(--fehler); background: #fdecea; }
+    .sr input.richtig { border-color: var(--gut); background: #e6f4ea; color: var(--gut); }
+    .sr-hilfe { font-size: 0.9rem; color: var(--text-leise); margin: 8px 0 0; }
+    .labor { display: flex; gap: 6px; align-items: flex-end; margin: 8px 0 12px; }
+    .labor span { width: 26px; border-radius: 0 0 10px 10px; border: 3px solid #78909c; border-top: none; height: 46px; position: relative; overflow: hidden; background: #fff; }
+    .labor span i { position: absolute; left: 0; right: 0; bottom: 0; background: #26a69a; transition: height 0.5s; }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="rechnen.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+
+      // Rechenkästchen mit Eingabefeldern. Das Ergebnis wird von rechts nach links eingetippt.
+      function schriftlich(a, el, api) {
+        const e = String(a.ergebnis);
+        const mal = a.op === "mal1" || a.op === "mal2";
+        const kopf = mal ? a.a + "·" + a.b : null;
+        const breite = mal ? Math.max(kopf.length, e.length) + 1 : Math.max(String(a.a).length, String(a.b).length + 1, e.length) + 1;
+        let html = '<p class="r-frage">' + api.escape(K.zahlText(a.a) + " " + window.Rechnen.ZEICHEN[a.op] + " " + K.zahlText(a.b)) +
+          '</p><div class="sr" style="grid-template-columns: repeat(' + breite + ', 44px)" data-test-antwort>';
+        function textZeile(t) {
+          t = String(t);
+          let h = "";
+          for (let i = 0; i < breite; i++) { const z = t[i - (breite - t.length)]; h += "<span>" + (z && z !== " " ? api.escape(z) : "") + "</span>"; }
+          return h;
+        }
+        function feldZeile(klasse, strich, beschriftung) {
+          let h = "";
+          for (let i = 0; i < breite; i++) {
+            h += '<span class="' + (strich ? "strich" : "") + '"><input class="' + klasse + '" maxlength="1" inputmode="numeric" autocomplete="off" aria-label="' + beschriftung + " Stelle " + (breite - i) + '"></span>';
+          }
+          return h;
+        }
+        if (mal) html += textZeile(kopf);
+        else html += textZeile(a.a) + textZeile(window.Rechnen.ZEICHEN[a.op] + " ".repeat(breite - String(a.b).length - 1) + a.b);
+        if (a.op === "mal2") html += feldZeile("teil1", true, "Zeile 1") + feldZeile("teil2", false, "Zeile 2");
+        html += feldZeile("klein", false, "Übertrag") + feldZeile("erg", true, "Ergebnis");
+        html += '</div><p class="sr-hilfe">Tippe das Ergebnis von rechts nach links ein. Kleine Kästchen: Platz für den Übertrag.</p>' +
+          '<p class="r-knoepfe"><button type="button" class="knopf haupt" id="sr-pruefen">Prüfen</button></p>';
+        el.innerHTML = html;
+
+        // Weiterspringen nach links, Rücktaste nach rechts
+        ["teil1", "teil2", "erg"].forEach(function (k) {
+          const felder = el.querySelectorAll("input." + k);
+          felder.forEach(function (f, i) {
+            f.addEventListener("input", function () {
+              f.value = f.value.replace(/\D/g, "").slice(-1);
+              f.classList.remove("falsch");
+              if (f.value && i > 0) felder[i - 1].focus();
+            });
+            f.addEventListener("keydown", function (ev) {
+              if (ev.key === "Backspace" && !f.value && i < felder.length - 1) { felder[i + 1].focus(); ev.preventDefault(); }
+              if (ev.key === "Enter") pruefen();
+              if (ev.key === "ArrowLeft" && i > 0) felder[i - 1].focus();
+              if (ev.key === "ArrowRight" && i < felder.length - 1) felder[i + 1].focus();
+            });
+          });
+        });
+        el.querySelectorAll("input.klein").forEach(function (f) {
+          f.addEventListener("input", function () { f.value = f.value.replace(/\D/g, "").slice(-1); });
+        });
+        const erg = el.querySelectorAll("input.erg");
+
+        function eintragen(klasse, text) {
+          const felder = el.querySelectorAll("input." + klasse);
+          text = String(text);
+          felder.forEach(function (f, i) { f.value = text[i - (felder.length - text.length)] || ""; });
+        }
+        function fertig() {
+          eintragen("erg", e);
+          if (a.op === "mal2") { eintragen("teil1", a.teile[0] + " "); eintragen("teil2", a.teile[1]); }
+          el.querySelectorAll("input").forEach(function (f) { f.disabled = true; f.classList.remove("falsch"); });
+          erg.forEach(function (f) { if (f.value) f.classList.add("richtig"); });
+          el.querySelector("#sr-pruefen").classList.add("versteckt");
+        }
+        function pruefen() {
+          const werte = [].map.call(erg, function (f) { return f.value; });
+          if (!werte.join("")) return;
+          const eingabe = werte.join("|").replace(/^\|+/, "").split("|");
+          const stimmt = eingabe.join("") === e && eingabe.length === e.length && eingabe.every(function (x) { return x !== ""; });
+          if (stimmt) { fertig(); api.richtig("Richtig gerechnet! " + K.zahlText(a.a) + " " + window.Rechnen.ZEICHEN[a.op] + " " + K.zahlText(a.b) + " = " + K.zahlText(a.ergebnis)); return; }
+          // falsche Ziffern markieren (rechtsbündig verglichen)
+          erg.forEach(function (f, i) {
+            const soll = e[i - (erg.length - e.length)] || "";
+            if (f.value !== soll) f.classList.add("falsch");
+          });
+          if (api.falsch(null, "Das Ergebnis ist " + K.zahlText(a.ergebnis) + ". Rechne es auf einem Blatt noch einmal nach.")) fertig();
+        }
+        el.querySelector("#sr-pruefen").addEventListener("click", pruefen);
+        erg[erg.length - 1].focus({ preventScroll: true });
+
+        // Nur für automatische Tests
+        window.__testRichtig = function () { eintragen("erg", e); pruefen(); };
+        window.__testFalsch = function () { eintragen("erg", String(a.ergebnis + 1)); pruefen(); };
+      }
+
+      K.starteSpiel({
+        spielId: "rechen-labor",
+        titel: "Rechen-Labor",
+        fach: "mathe",
+        datei: "rechen-labor.json",
+        anleitung: "Willkommen im Labor! Rechne schriftlich wie im Heft. Jede richtige Rechnung füllt ein Reagenzglas. Wähle ein Experiment:",
+        stufenWort: "Experiment",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) { return window.Rechnen.aufgaben(stufe, d, anzahl); },
+        typen: { schriftlich: schriftlich },
+        deko: function (el) {
+          return function (z) {
+            if (!z) { el.innerHTML = ""; return; }
+            let h = '<div class="labor" aria-label="' + z.geloest + ' von ' + z.aufgaben.length + ' Reagenzgläsern gefüllt">';
+            for (let i = 0; i < z.aufgaben.length; i++) h += '<span><i style="height:' + (i < z.geloest ? 80 : 0) + '%"></i></span>';
+            el.innerHTML = h + "</div>";
+          };
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+{
+  "klasse": 4,
+  "proRunde": 8,
+  "tiere": [
+    "Affen",
+    "Löwen",
+    "Elefanten",
+    "Giraffen",
+    "Pinguine",
+    "Zebras",
+    "Robben"
+  ],
+  "farben": {
+    "rot": "#e53935",
+    "blau": "#1e88e5",
+    "grün": "#43a047",
+    "gelb": "#fdd835"
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Diagramme lesen",
+      "art": "diagramm",
+      "beschreibung": "Lieblingstiere im Zoo",
+      "beispiel": "",
+      "tipp": "Fahre mit dem Finger von der Säule waagerecht nach links zur Zahl. Eine Linie ohne Zahl liegt genau in der Mitte.",
+      "regel": "Säulendiagramm: Lies die Höhe jeder Säule an der Achse links ab."
+    },
+    {
+      "nummer": 2,
+      "name": "Strichlisten",
+      "art": "strichliste",
+      "beschreibung": "Zählen in Fünferbündeln",
+      "beispiel": "13: zwei Fünferbündel und 3 Striche",
+      "tipp": "Ein Bündel mit Querstrich sind 5. Zähle erst die Bündel in Fünferschritten, dann die einzelnen Striche.",
+      "regel": "Bei einer Strichliste ist jedes Bündel mit Querstrich 5. Zähle in Fünferschritten."
+    },
+    {
+      "nummer": 3,
+      "name": "Wahrscheinlich?",
+      "art": "wahrscheinlichkeit",
+      "beschreibung": "sicher, möglich oder unmöglich",
+      "beispiel": "",
+      "tipp": "Welche Kugeln liegen im Säckchen? Gibt es die Farbe gar nicht: unmöglich. Gibt es nur diese Farbe: sicher.",
+      "regel": "sicher: Es passiert auf jeden Fall · möglich: Es kann passieren · unmöglich: Es kann nicht passieren"
+    },
+    {
+      "nummer": 4,
+      "name": "Kombinieren",
+      "art": "kombinieren",
+      "beschreibung": "Wie viele Möglichkeiten gibt es?",
+      "beispiel": "3 T-Shirts und 2 Hosen: 6 Möglichkeiten",
+      "tipp": "Lege eine Tabelle an oder male ein Baumdiagramm. Oft hilft: Anzahl mal Anzahl.",
+      "regel": "Systematisch probieren: Tabelle oder Baumdiagramm. Oft hilft: Anzahl · Anzahl.",
+      "blattSpalten": 1
+    }
+  ],
+  "kombinieren": [
+    {
+      "text": "Mia hat {a} T-Shirts und {b} Hosen. Wie viele verschiedene Kombinationen kann sie anziehen?",
+      "a": [
+        2,
+        5
+      ],
+      "b": [
+        2,
+        4
+      ],
+      "rechnung": "a*b"
+    },
+    {
+      "text": "In der Eisdiele gibt es {a} Sorten. Man kann eine Waffel oder einen Becher nehmen. Wie viele Möglichkeiten gibt es für eine Kugel Eis?",
+      "a": [
+        3,
+        8
+      ],
+      "rechnung": "a*2"
+    },
+    {
+      "text": "Zum Frühstück gibt es {a} Brotsorten und {b} Aufstriche. Wie viele verschiedene Brote kann man machen (eine Brotsorte, ein Aufstrich)?",
+      "a": [
+        2,
+        4
+      ],
+      "b": [
+        3,
+        5
+      ],
+      "rechnung": "a*b"
+    },
+    {
+      "text": "Aus den Ziffern 1, 2 und 3 sollen zweistellige Zahlen gelegt werden. Jede Ziffer darf in einer Zahl nur einmal vorkommen. Wie viele Zahlen gibt es?",
+      "rechnung": "3*2"
+    },
+    {
+      "text": "{a} Kinder spielen Tischtennis. Jedes Kind spielt einmal gegen jedes andere. Wie viele Spiele gibt es?",
+      "a": [
+        3,
+        5
+      ],
+      "rechnung": "a*(a-1)/2"
+    },
+    {
+      "text": "Ein Würfel wird zweimal geworfen. Wie viele verschiedene Ergebnisse gibt es (z. B. erst 3, dann 5)?",
+      "rechnung": "6*6"
+    },
+    {
+      "text": "Ein Menü hat {a} Vorspeisen, {b} Hauptgerichte und 2 Nachtische. Wie viele verschiedene Menüs gibt es?",
+      "a": [
+        2,
+        3
+      ],
+      "b": [
+        2,
+        3
+      ],
+      "rechnung": "a*b*2"
+    }
+  ]
+}

@@ -5,7 +5,7 @@
  * wird die gespeicherte Version gezeigt.
  * Bei neuen Dateien: VERSION erhöhen und Datei in DATEIEN eintragen.
  */
-const VERSION = "knobelkiste-v7";
+const VERSION = "knobelkiste-v8";
 const DATEIEN = [
   "./",
   "index.html",
@@ -61,7 +61,27 @@ const DATEIEN = [
   "spiele/hoer-rallye/index.html",
   "spiele/hoer-rallye/hoer.js",
   "spiele/hoer-rallye/arbeitsblatt.html",
-  "inhalte/deutsch/klasse-4/hoer-rallye.json"
+  "inhalte/deutsch/klasse-4/hoer-rallye.json",
+  "spiele/zahlen-tresor/arbeitsblatt.html",
+  "spiele/zahlen-tresor/index.html",
+  "spiele/zahlen-tresor/tresor.js",
+  "inhalte/mathe/klasse-4/zahlen-tresor.json",
+  "spiele/rechen-labor/arbeitsblatt.html",
+  "spiele/rechen-labor/index.html",
+  "spiele/rechen-labor/rechnen.js",
+  "inhalte/mathe/klasse-4/rechen-labor.json",
+  "spiele/formen-baustelle/arbeitsblatt.html",
+  "spiele/formen-baustelle/formen.js",
+  "spiele/formen-baustelle/index.html",
+  "inhalte/mathe/klasse-4/formen-baustelle.json",
+  "spiele/groessen-markt/arbeitsblatt.html",
+  "spiele/groessen-markt/groessen.js",
+  "spiele/groessen-markt/index.html",
+  "inhalte/mathe/klasse-4/groessen-markt.json",
+  "spiele/daten-zoo/arbeitsblatt.html",
+  "spiele/daten-zoo/daten.js",
+  "spiele/daten-zoo/index.html",
+  "inhalte/mathe/klasse-4/daten-zoo.json"
 ];
 
 self.addEventListener("install", function (event) {

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Größen-Markt · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+  <style>
+    .sach li { margin-bottom: 5mm; }
+    .sach .zeile { display: flex; gap: 8px; margin-top: 3mm; }
+    .sach .zeile b { width: 5.5em; font-weight: 700; }
+    .sach .zeile span { flex: 1; border-bottom: 1px solid #000; min-height: 1.3em; }
+  </style>
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="groessen.js"></script>
+  <script>
+    (function () {
+      const K = window.Knobelkiste;
+      K.starteStufenBlatt({
+        titel: "Größen-Markt",
+        fach: "mathe",
+        datei: "groessen-markt.json",
+        anzahl: 14,
+        erzeugen: function (stufe, d, anzahl, zufall) { return window.Groessen.aufgaben(stufe, d, anzahl, zufall); },
+        ueberschrift: function () { return "Rechne um und schreibe das Ergebnis ins Kästchen."; },
+        darstellen: function (aufgaben, loesung, stufe) {
+          if (stufe.art !== "sachaufgabe") return "";
+          let html = '<section class="aufgabe"><h2><span class="nr">1</span>Löse die Sachaufgaben. Schreibe die Rechnung und einen Antwortsatz.</h2><ol class="b-liste sach">';
+          aufgaben.forEach(function (a) {
+            html += "<li>" + K.escape(a.frage) + '<div class="zeile"><b>Rechnung:</b><span></span></div><div class="zeile"><b>Antwort:</b><span>' +
+              (loesung ? '<span class="loesung-text">' + K.escape(K.zahlText(Number(a.loesung)) + " " + a.einheit) + "</span>" : "") + "</span></div></li>";
+          });
+          return html + "</ol></section>";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

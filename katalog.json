@@ -16,6 +16,15 @@
         "sprechen-zuhoeren": "Sprechen und Zuhören",
         "sprache-untersuchen": "Sprache untersuchen"
       }
+    },
+    "mathe": {
+      "name": "Mathe",
+      "bereiche": {
+        "zahlen-operationen": "Zahlen und Operationen",
+        "raum-form": "Raum und Form",
+        "groessen-messen": "Größen und Messen",
+        "daten": "Daten, Häufigkeiten und Wahrscheinlichkeiten"
+      }
     }
   },
   "spiele": [
@@ -110,6 +119,66 @@
       "fach": "deutsch",
       "bereich": "sprechen-zuhoeren",
       "ordner": "spiele/hoer-rallye/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "zahlen-tresor",
+      "titel": "Zahlen-Tresor",
+      "beschreibung": "Knacke den Tresor: Stellenwerte, Runden und Zahlen bis eine Million.",
+      "fach": "mathe",
+      "bereich": "zahlen-operationen",
+      "ordner": "spiele/zahlen-tresor/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "rechen-labor",
+      "titel": "Rechen-Labor",
+      "beschreibung": "Schriftlich addieren, subtrahieren, multiplizieren und dividieren wie im Heft.",
+      "fach": "mathe",
+      "bereich": "zahlen-operationen",
+      "ordner": "spiele/rechen-labor/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "formen-baustelle",
+      "titel": "Formen-Baustelle",
+      "beschreibung": "Körper, Flächeninhalt, Umfang, Symmetrie und Würfelnetze.",
+      "fach": "mathe",
+      "bereich": "raum-form",
+      "ordner": "spiele/formen-baustelle/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "groessen-markt",
+      "titel": "Größen-Markt",
+      "beschreibung": "Geld, Längen, Gewichte, Zeit und Hohlmaße umrechnen. Mit Sachaufgaben.",
+      "fach": "mathe",
+      "bereich": "groessen-messen",
+      "ordner": "spiele/groessen-markt/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "daten-zoo",
+      "titel": "Daten-Zoo",
+      "beschreibung": "Diagramme lesen, Strichlisten zählen, Wahrscheinlichkeiten und Kombinieren.",
+      "fach": "mathe",
+      "bereich": "daten",
+      "ordner": "spiele/daten-zoo/",
       "klassen": [
         4
       ],
