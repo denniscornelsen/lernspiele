@@ -15,6 +15,26 @@
     h3 { margin: 20px 0 10px; color: var(--text-leise); font-size: 1rem; text-transform: uppercase; letter-spacing: 1px; }
     .spiel-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
     .zurueck { margin-bottom: 8px; }
+    .fach-kacheln { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+    .fach-kachel { text-align: center; border-color: var(--fachfarbe); }
+    .fach-kachel:hover { border-color: var(--fachfarbe); background: color-mix(in srgb, var(--fachfarbe) 8%, #fff); }
+    .fach-symbol {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 76px; height: 76px; border-radius: 50%; margin-bottom: 8px;
+      background: var(--fachfarbe); color: #fff; font-size: 1.7rem; font-weight: 700;
+    }
+    .fach-reiter { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 8px; }
+    .fach-reiter .knopf { border-color: var(--fachfarbe); }
+    .fach-reiter .knopf[aria-current="page"] { background: var(--fachfarbe); color: #fff; }
+    .reiter-symbol { font-size: 0.85rem; opacity: 0.85; }
+    .anleitung {
+      background: var(--flaeche); border: 3px dashed var(--rand); border-radius: var(--radius);
+      padding: 14px 20px; margin-top: 28px;
+    }
+    .anleitung h2 { margin: 0 0 6px; font-size: 1.2rem; }
+    .anleitung ol { margin: 0; padding-left: 1.4em; }
+    .anleitung li { margin: 4px 0; }
+    .anleitung .erwachsene { margin: 10px 0 0; color: var(--text-leise); font-size: 0.85rem; }
     .fusszeile { margin-top: 48px; color: var(--text-leise); font-size: 0.8rem; text-align: center; }
   </style>
 </head>
@@ -34,6 +54,21 @@
     <section id="spielwahl" class="versteckt">
       <button class="knopf klein zurueck" id="zurueck" type="button">← Andere Klasse</button>
       <h2 id="klassen-titel"></h2>
+      <nav class="fach-reiter versteckt" id="fach-reiter" aria-label="Fächer"></nav>
+      <div id="faecher-uebersicht">
+        <p>Welches Fach möchtest du üben? Tippe darauf.</p>
+        <div class="kacheln fach-kacheln" id="faecher"></div>
+        <section class="anleitung" aria-labelledby="anleitung-titel">
+          <h2 id="anleitung-titel">So geht's</h2>
+          <ol>
+            <li>Wähle oben ein <b>Fach</b> aus, zum Beispiel Mathe.</li>
+            <li>Such dir ein <b>Spiel</b> aus und drücke auf <b>Spielen</b>.</li>
+            <li>Jedes Spiel hat mehrere <b>Stufen</b>. Fang mit Stufe 1 an. Für jede Runde bekommst du <span class="sterne">★</span> Sterne.</li>
+            <li>Mit den Knöpfen oben kannst du das Fach wechseln. <b>← Alle Fächer</b> bringt dich hierher zurück.</li>
+          </ol>
+          <p class="erwachsene">Für Erwachsene: Zu jedem Spiel gibt es ein Arbeitsblatt zum Ausdrucken, mit Lösungsblatt. Bei jedem Ausdruck kommen neue Aufgaben.</p>
+        </section>
+      </div>
       <div id="spiele"></div>
     </section>
 
@@ -66,44 +101,94 @@
         klassenEl.appendChild(kachel);
       });
 
-      function zeigeKlasse(k) {
+      function faecherFuer(k) {
+        return Object.keys(katalog.faecher).filter(function (fachId) {
+          return katalog.spiele.some(function (s) { return s.fach === fachId && s.klassen.indexOf(k) >= 0; });
+        });
+      }
+
+      function escape(text) {
+        return String(text).replace(/[&<>"]/g, function (z) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[z]; });
+      }
+
+      function fachSymbol(fach, klasse) {
+        return '<span class="' + klasse + '" aria-hidden="true">' + escape(fach.symbol || fach.name.charAt(0)) + "</span>";
+      }
+
+      function zeigeKlasse(k, fachId) {
         document.getElementById("klassenwahl").classList.add("versteckt");
         document.getElementById("spielwahl").classList.remove("versteckt");
-        document.getElementById("klassen-titel").textContent = "Klasse " + k;
+        const faecher = faecherFuer(k);
+        if (fachId && faecher.indexOf(fachId) < 0) fachId = null;
+        if (!fachId && faecher.length === 1) fachId = faecher[0];
+        document.getElementById("klassen-titel").textContent = "Klasse " + k + (fachId ? " · " + katalog.faecher[fachId].name : "");
+        document.title = (fachId ? katalog.faecher[fachId].name + " · " : "") + "Klasse " + k + " · " + katalog.name;
+
+        // Übersicht mit großen Fach-Kacheln und Anleitung
+        const uebersicht = document.getElementById("faecher-uebersicht");
+        const reiter = document.getElementById("fach-reiter");
+        uebersicht.classList.toggle("versteckt", !!fachId);
+        reiter.classList.toggle("versteckt", !fachId || faecher.length < 2);
+
+        const faecherEl = document.getElementById("faecher");
+        faecherEl.innerHTML = "";
+        reiter.innerHTML = "";
+        faecher.forEach(function (id) {
+          const fach = katalog.faecher[id];
+          const anzahl = katalog.spiele.filter(function (s) { return s.fach === id && s.klassen.indexOf(k) >= 0; }).length;
+          const ziel = "#klasse-" + k + "-" + id;
+
+          const kachel = document.createElement("a");
+          kachel.className = "kachel fach-kachel";
+          kachel.href = ziel;
+          kachel.style.setProperty("--fachfarbe", fach.farbe || "var(--akzent)");
+          kachel.innerHTML = fachSymbol(fach, "fach-symbol") +
+            '<span class="titel">' + escape(fach.name) + "</span>" +
+            '<span class="info">' + anzahl + (anzahl === 1 ? " Spiel" : " Spiele") + "</span>";
+          faecherEl.appendChild(kachel);
+
+          const knopf = document.createElement("a");
+          knopf.className = "knopf";
+          knopf.href = ziel;
+          knopf.style.setProperty("--fachfarbe", fach.farbe || "var(--akzent)");
+          if (id === fachId) knopf.setAttribute("aria-current", "page");
+          knopf.innerHTML = fachSymbol(fach, "reiter-symbol") + escape(fach.name);
+          reiter.appendChild(knopf);
+        });
+
+        const zurueck = document.getElementById("zurueck");
+        zurueck.textContent = fachId && faecher.length > 1 ? "← Alle Fächer" : "← Andere Klasse";
+        zurueck.dataset.ziel = fachId && faecher.length > 1 ? "klasse-" + k : "";
+
         const ziel = document.getElementById("spiele");
         ziel.innerHTML = "";
+        if (!fachId) return;
+        try { sessionStorage.setItem("knobelkiste.fach.k" + k, fachId); } catch (e) { /* egal */ }
+        const fach = katalog.faecher[fachId];
+        const spieleImFach = katalog.spiele.filter(function (s) {
+          return s.fach === fachId && s.klassen.indexOf(k) >= 0;
+        });
 
-        Object.keys(katalog.faecher).forEach(function (fachId) {
-          const fach = katalog.faecher[fachId];
-          const spieleImFach = katalog.spiele.filter(function (s) {
-            return s.fach === fachId && s.klassen.indexOf(k) >= 0;
+        Object.keys(fach.bereiche).forEach(function (bereichId) {
+          const spiele = spieleImFach.filter(function (s) { return s.bereich === bereichId; });
+          if (!spiele.length) return;
+          const h3 = document.createElement("h3");
+          h3.textContent = fach.bereiche[bereichId];
+          ziel.appendChild(h3);
+          const kacheln = document.createElement("div");
+          kacheln.className = "kacheln";
+          spiele.forEach(function (s) {
+            const karte = document.createElement("div");
+            karte.className = "kachel";
+            const adresse = s.ordner + "?klasse=" + k;
+            karte.innerHTML = '<span class="titel">' + s.titel + "</span>" +
+              '<span class="info">' + s.beschreibung + "</span>" +
+              '<span class="spiel-links"><a class="knopf haupt" href="' + adresse + '">Spielen</a>' +
+              (s.arbeitsblatt ? '<a class="knopf klein" href="' + s.ordner + "arbeitsblatt.html?klasse=" + k + '">Arbeitsblatt</a>' : "") +
+              "</span>";
+            kacheln.appendChild(karte);
           });
-          if (!spieleImFach.length) return;
-          const h2 = document.createElement("h2");
-          h2.textContent = fach.name;
-          ziel.appendChild(h2);
-
-          Object.keys(fach.bereiche).forEach(function (bereichId) {
-            const spiele = spieleImFach.filter(function (s) { return s.bereich === bereichId; });
-            if (!spiele.length) return;
-            const h3 = document.createElement("h3");
-            h3.textContent = fach.bereiche[bereichId];
-            ziel.appendChild(h3);
-            const kacheln = document.createElement("div");
-            kacheln.className = "kacheln";
-            spiele.forEach(function (s) {
-              const karte = document.createElement("div");
-              karte.className = "kachel";
-              const adresse = s.ordner + "?klasse=" + k;
-              karte.innerHTML = '<span class="titel">' + s.titel + "</span>" +
-                '<span class="info">' + s.beschreibung + "</span>" +
-                '<span class="spiel-links"><a class="knopf haupt" href="' + adresse + '">Spielen</a>' +
-                (s.arbeitsblatt ? '<a class="knopf klein" href="' + s.ordner + "arbeitsblatt.html?klasse=" + k + '">Arbeitsblatt</a>' : "") +
-                "</span>";
-              kacheln.appendChild(karte);
-            });
-            ziel.appendChild(kacheln);
-          });
+          ziel.appendChild(kacheln);
         });
       }
 
@@ -113,11 +198,21 @@
       }
 
       function route() {
-        const treffer = location.hash.match(/^#klasse-(\d)$/);
-        if (treffer) zeigeKlasse(Number(treffer[1])); else zeigeKlassenwahl();
+        const treffer = location.hash.match(/^#klasse-(\d)(?:-([a-z]+))?$/);
+        if (treffer) zeigeKlasse(Number(treffer[1]), treffer[2] || null); else zeigeKlassenwahl();
+        window.scrollTo(0, 0);
       }
 
-      document.getElementById("zurueck").addEventListener("click", function () { location.hash = ""; });
+      document.getElementById("zurueck").addEventListener("click", function () { location.hash = this.dataset.ziel || ""; });
+
+      // Kommt man aus einem Spiel zurück, wieder das Fach von vorher zeigen.
+      const start = location.hash.match(/^#klasse-(\d)$/);
+      if (start && /\/spiele\//.test(document.referrer)) {
+        try {
+          const fach = sessionStorage.getItem("knobelkiste.fach.k" + start[1]);
+          if (fach) history.replaceState(null, "", "#klasse-" + start[1] + "-" + fach);
+        } catch (e) { /* egal */ }
+      }
       window.addEventListener("hashchange", route);
       route();
     })();
