@@ -39,6 +39,8 @@ gemeinsam/                 Design, Schrift (Andika), Sterne, Vorlesen, Farbeinst
   runde.js                 gemeinsamer Spielablauf und Arbeitsblatt-Rahmen für neue Spiele
 spiele/<spiel>/            Spielcode und Arbeitsblatt, gleich für alle Klassen
 inhalte/<fach>/klasse-N/   Wörter, Sätze und Stufen für eine Klasse
+audio/                     Sprachaufnahmen zum Vorlesen (automatisch erzeugt)
+werkzeuge/stimmen/         Werkzeuge, die die Sprachaufnahmen erzeugen
 ```
 
 Spielcode und Inhalte sind getrennt. Für eine neue Klasse reicht meist eine neue Datei unter
@@ -108,6 +110,28 @@ des Browsers. Gibt es keine, erscheint der Text.
 
 Neue Dateien bitte in `sw.js` bei `DATEIEN` eintragen und die Zahl bei `VERSION` um eins erhöhen. Änderungen erscheinen online sofort beim nächsten Laden; der Offline-Speicher wird nur genutzt, wenn das WLAN weg ist.
 
+## Vorlesen und Stimmen
+
+Alles, was die Spiele vorlesen, ist als Aufnahme mitgeliefert (`audio/de/`, `audio/en/`), damit es auf
+jedem Computer gleich klingt und auch offline geht. Die Aufnahmen sind mit den freien Piper-Stimmen
+erzeugt: Deutsch „Thorsten“ (Datensatz CC0), Englisch „Cori“ (LibriVox-Aufnahmen, gemeinfrei).
+Fehlt für einen Text eine Aufnahme, spricht die Stimme des Browsers. Das ist bei Aufgaben mit
+Zufallszahlen so (Zahlen-Tresor, Teile vom Größen-Markt), weil es davon zu viele gibt.
+
+**Nach dem Ändern von Wörtern, Fragen oder Sätzen** die Aufnahmen neu erzeugen:
+
+```
+pip install piper-tts                                       # einmalig, dazu ffmpeg
+python3 -m http.server 8765 --directory ..                  # im Ordner lernspiele, eigenes Fenster
+node werkzeuge/stimmen/texte-sammeln.js http://localhost:8765/lernspiele/
+python3 werkzeuge/stimmen/erzeugen.py
+```
+
+`texte-sammeln.js` (Node.js mit Playwright) schreibt alle vorgelesenen Texte nach
+`werkzeuge/stimmen/texte.json`. `erzeugen.py` lädt beim ersten Mal die Stimmen herunter, erzeugt nur
+fehlende Aufnahmen, löscht nicht mehr gebrauchte und schreibt `audio/index.json`. Ohne neue Aufnahmen
+funktioniert alles weiter, neue Texte werden dann von der Browser-Stimme gesprochen.
+
 ## Arbeitsblätter
 
 Jedes Spiel hat ein Arbeitsblatt (Knopf „Arbeitsblatt“). Jedes Blatt hat eine Blatt-Nr.
@@ -133,3 +157,5 @@ Dann im Browser http://localhost:8000 öffnen.
 ## Lizenzen
 
 Die Schrift Andika steht unter der SIL Open Font License (siehe `gemeinsam/schrift/OFL.txt`).
+Die Sprachaufnahmen sind mit Piper erzeugt: Stimme „Thorsten“ (Thorsten-Voice, CC0) und
+Stimme „Cori“ (Aufnahmen von LibriVox, gemeinfrei).

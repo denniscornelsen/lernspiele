@@ -4,12 +4,18 @@
  * Nur wenn das WLAN weg ist oder zu langsam antwortet (4 Sekunden),
  * wird die gespeicherte Version gezeigt.
  * Bei neuen Dateien: VERSION erhöhen und Datei in DATEIEN eintragen.
+ *
+ * Sprachaufnahmen (audio/<sprache>/<prüfsumme>.ogg) ändern sich nie, ihr Name hängt am Text.
+ * Sie liegen in einem eigenen Speicher, der bei neuen Versionen erhalten bleibt
+ * (gemeinsam/app.js lädt sie im Hintergrund vor), und kommen zuerst aus dem Speicher.
  */
-const VERSION = "knobelkiste-v12";
+const VERSION = "knobelkiste-v13";
+const AUDIO = "knobelkiste-audio";
 const DATEIEN = [
   "./",
   "index.html",
   "katalog.json",
+  "audio/index.json",
   "gemeinsam/stil.css",
   "gemeinsam/app.js",
   "gemeinsam/icon.svg",
@@ -126,13 +132,26 @@ self.addEventListener("install", function (event) {
 self.addEventListener("activate", function (event) {
   event.waitUntil(
     caches.keys().then(function (namen) {
-      return Promise.all(namen.filter(function (n) { return n !== VERSION; }).map(function (n) { return caches.delete(n); }));
+      return Promise.all(namen.filter(function (n) { return n !== VERSION && n !== AUDIO; }).map(function (n) { return caches.delete(n); }));
     }).then(function () { return self.clients.claim(); })
   );
 });
 
 self.addEventListener("fetch", function (event) {
   if (event.request.method !== "GET" || new URL(event.request.url).origin !== location.origin) return;
+  if (/\/audio\/[a-z]+\/[0-9a-z]+\.ogg$/.test(new URL(event.request.url).pathname)) {
+    event.respondWith(
+      caches.open(AUDIO).then(function (cache) {
+        return cache.match(event.request, { ignoreSearch: true }).then(function (gespeichert) {
+          return gespeichert || fetch(event.request).then(function (antwort) {
+            if (antwort.ok && antwort.status === 200) cache.put(event.request, antwort.clone());
+            return antwort;
+          });
+        });
+      })
+    );
+    return;
+  }
   event.respondWith(
     caches.open(VERSION).then(function (cache) {
       const ausDemSpeicher = function () {

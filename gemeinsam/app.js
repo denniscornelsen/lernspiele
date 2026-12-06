@@ -178,9 +178,69 @@
     return ergebnis;
   }
 
-  // ---------- Vorlesen (Sprachausgabe des Browsers) ----------
+  // ---------- Vorlesen ----------
+  // Zuerst mitgelieferte Aufnahmen (audio/, natürliche Piper-Stimmen, überall gleich).
+  // Gibt es für einen Text keine Aufnahme (z. B. Zufallszahlen), spricht die Stimme des Browsers.
 
-  // Stimmen je Sprache ("de" oder "en"), werden beim ersten Bedarf gesucht
+  // Prüfsumme cyrb53 über "sprache|text" – gleiche Rechnung wie werkzeuge/stimmen/erzeugen.py
+  function kennung(sprache, text) {
+    const s = sprache + "|" + text;
+    let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
+    for (let i = 0; i < s.length; i++) {
+      const ch = s.charCodeAt(i);
+      h1 = Math.imul(h1 ^ ch, 2654435761);
+      h2 = Math.imul(h2 ^ ch, 1597334677);
+    }
+    h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507);
+    h1 ^= Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+    h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507);
+    h2 ^= Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+    return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
+  }
+
+  function textNormal(text) { return String(text == null ? "" : text).replace(/\s+/g, " ").trim(); }
+
+  // Verzeichnis der Aufnahmen: { de: Set, en: Set }
+  let aufnahmen = null;
+  const aufnahmenBereit = fetch(BASE + "audio/index.json").then(function (r) {
+    return r.ok ? r.json() : null;
+  }).then(function (j) {
+    if (!j) return null;
+    aufnahmen = { de: new Set(j.de || []), en: new Set(j.en || []) };
+    setTimeout(function () { aufnahmenVorladen(j); }, 4000);
+    return aufnahmen;
+  }).catch(function () { return null; });
+
+  function aufnahmeAdresse(sprache, text) {
+    const id = kennung(sprache, textNormal(text));
+    return aufnahmen && aufnahmen[sprache] && aufnahmen[sprache].has(id) ? BASE + "audio/" + sprache + "/" + id + ".ogg" : null;
+  }
+
+  // Alle Aufnahmen im Hintergrund für den Offline-Betrieb speichern (nur einmal pro Sitzung)
+  function aufnahmenVorladen(j) {
+    if (!("caches" in window) || !navigator.onLine) return;
+    try { if (sessionStorage.getItem(SPEICHER_PREFIX + "audioGeladen")) return; } catch (e) { /* weiter */ }
+    const adressen = [];
+    ["de", "en"].forEach(function (sp) { (j[sp] || []).forEach(function (id) { adressen.push(BASE + "audio/" + sp + "/" + id + ".ogg"); }); });
+    caches.open("knobelkiste-audio").then(function (cache) {
+      return cache.keys().then(function (vorhanden) {
+        const da = new Set(vorhanden.map(function (r) { return r.url; }));
+        const gewollt = new Set(adressen);
+        vorhanden.forEach(function (r) { if (!gewollt.has(r.url)) cache.delete(r); });
+        const fehlt = adressen.filter(function (a) { return !da.has(a); });
+        function naechste() {
+          const a = fehlt.shift();
+          if (!a) return Promise.resolve();
+          return fetch(a).then(function (r) { if (r.ok) return cache.put(a, r); }).catch(function () {}).then(naechste);
+        }
+        return Promise.all([naechste(), naechste(), naechste()]);
+      });
+    }).then(function () {
+      try { sessionStorage.setItem(SPEICHER_PREFIX + "audioGeladen", "1"); } catch (e) { /* egal */ }
+    }).catch(function () {});
+  }
+
+  // Stimmen des Browsers je Sprache ("de" oder "en"), werden beim ersten Bedarf gesucht
   const stimmenCache = {};
 
   function stimmeSuchen(sprache) {
@@ -195,8 +255,7 @@
     return stimme;
   }
 
-  // Ruft beiVerfuegbar(true/false) auf, sobald klar ist, ob eine Stimme für die Sprache da ist (Standard: Deutsch).
-  function vorlesenPruefen(beiVerfuegbar, sprache) {
+  function browserStimmeVorhanden(beiVerfuegbar, sprache) {
     if (!("speechSynthesis" in window)) { beiVerfuegbar(false); return; }
     if (stimmeSuchen(sprache)) { beiVerfuegbar(true); return; }
     let erledigt = false;
@@ -209,16 +268,42 @@
     }, 1500);
   }
 
-  function vorlesen(text, sprache) {
+  // Ruft beiVerfuegbar(true/false) auf, sobald klar ist, ob vorgelesen werden kann (Standard: Deutsch).
+  // Mit Aufnahmen geht das auch auf Computern ohne eigene Stimme.
+  function vorlesenPruefen(beiVerfuegbar, sprache) {
     sprache = sprache || "de";
+    aufnahmenBereit.then(function (a) {
+      if (a && a[sprache] && a[sprache].size) beiVerfuegbar(true);
+      else browserStimmeVorhanden(beiVerfuegbar, sprache);
+    });
+  }
+
+  let laufendeAufnahme = null;
+
+  function anhalten() {
+    if (laufendeAufnahme) { laufendeAufnahme.pause(); laufendeAufnahme = null; }
+    if ("speechSynthesis" in window) speechSynthesis.cancel();
+  }
+
+  function browserVorlesen(text, sprache) {
     if (!("speechSynthesis" in window)) return;
-    speechSynthesis.cancel();
     const aeusserung = new SpeechSynthesisUtterance(text);
     aeusserung.lang = sprache === "en" ? "en-GB" : "de-DE";
     const stimme = stimmenCache[sprache] || stimmeSuchen(sprache);
     if (stimme) aeusserung.voice = stimme;
     aeusserung.rate = sprache === "en" ? 0.85 : 0.9;
     speechSynthesis.speak(aeusserung);
+  }
+
+  function vorlesen(text, sprache) {
+    sprache = sprache || "de";
+    text = textNormal(text);
+    anhalten();
+    const adresse = aufnahmeAdresse(sprache, text);
+    if (!adresse) { browserVorlesen(text, sprache); return; }
+    const ton = new Audio(adresse);
+    laufendeAufnahme = ton;
+    ton.play().catch(function () { if (laufendeAufnahme === ton) { laufendeAufnahme = null; browserVorlesen(text, sprache); } });
   }
 
   // ---------- Offline-Betrieb ----------
@@ -241,6 +326,7 @@
     standardFarben: standardFarben,
     farbDialog: farbDialog,
     vorlesenPruefen: vorlesenPruefen,
-    vorlesen: vorlesen
+    vorlesen: vorlesen,
+    aufnahmeAdresse: aufnahmeAdresse
   };
 })();

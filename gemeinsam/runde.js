@@ -270,6 +270,28 @@
       daten = d;
       if (o.deko) deko = o.deko($("r-deko"), daten);
       wahlZeigen();
+      // Nur für Werkzeuge (?test=1): alle Fragen einer Stufe erzeugen, z. B. um Sprachaufnahmen zu erstellen
+      if (K.parameter("test", "") === "1") {
+        window.__rundeFragen = function (stufeNr, runden) {
+          const stufe = o.stufen(daten)[stufeNr];
+          const texte = {}, felder = { text: {}, sagen: {}, englisch: {}, satz: {} };
+          for (let i = 0; i < runden; i++) {
+            zustand = { stufe: stufe, aufgaben: o.aufgabenFuer(stufe, daten, 8), index: 0, fehlerGesamt: 0, geloest: 0 };
+            zustand.aufgaben.forEach(function (a, j) {
+              zustand.index = j;
+              const typ = typen[a.typ || o.standardTyp || "auswahl"];
+              typ(a, $("r-inhalt"), api, { daten: daten, stufe: stufe, klasse: klasse });
+              const f = document.querySelector("#r-inhalt .r-frage");
+              if (f) texte[f.textContent] = true;
+              Object.keys(felder).forEach(function (k) { if (typeof a[k] === "string") felder[k][a[k]] = true; });
+            });
+          }
+          const ergebnis = { fragen: Object.keys(texte) };
+          Object.keys(felder).forEach(function (k) { ergebnis[k] = Object.keys(felder[k]); });
+          return ergebnis;
+        };
+        window.__rundeStufen = function () { return o.stufen(daten).length; };
+      }
     }).catch(function () {
       $("r-wahl").classList.add("versteckt");
       $("r-fehler").textContent = "Für Klasse " + klasse + " gibt es dieses Spiel noch nicht.";
