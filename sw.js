@@ -1,11 +1,11 @@
 /*
  * Knobelkiste – Offline-Speicher.
- * Merkt sich alle Dateien nach dem ersten Besuch, damit die Spiele auch bei
- * schwachem WLAN laufen. Zeigt sofort die gespeicherte Version und holt im
- * Hintergrund die neueste (beim nächsten Öffnen sichtbar).
+ * Holt immer zuerst die neueste Version aus dem Netz und merkt sie sich.
+ * Nur wenn das WLAN weg ist oder zu langsam antwortet (4 Sekunden),
+ * wird die gespeicherte Version gezeigt.
  * Bei neuen Dateien: VERSION erhöhen und Datei in DATEIEN eintragen.
  */
-const VERSION = "knobelkiste-v4";
+const VERSION = "knobelkiste-v5";
 const DATEIEN = [
   "./",
   "index.html",
@@ -49,7 +49,10 @@ const DATEIEN = [
 
 self.addEventListener("install", function (event) {
   event.waitUntil(
-    caches.open(VERSION).then(function (cache) { return cache.addAll(DATEIEN); }).then(function () { return self.skipWaiting(); })
+    caches.open(VERSION).then(function (cache) {
+      // cache: "reload" umgeht den Browser-Cache, damit wirklich die neuen Dateien gespeichert werden
+      return cache.addAll(DATEIEN.map(function (d) { return new Request(d, { cache: "reload" }); }));
+    }).then(function () { return self.skipWaiting(); })
   );
 });
 
@@ -65,13 +68,20 @@ self.addEventListener("fetch", function (event) {
   if (event.request.method !== "GET" || new URL(event.request.url).origin !== location.origin) return;
   event.respondWith(
     caches.open(VERSION).then(function (cache) {
-      return cache.match(event.request, { ignoreSearch: true }).then(function (gespeichert) {
-        const netz = fetch(event.request).then(function (antwort) {
-          if (antwort.ok) cache.put(event.request, antwort.clone());
-          return antwort;
-        }).catch(function () { return gespeichert; });
-        return gespeichert || netz;
+      const ausDemSpeicher = function () {
+        // Ordner-Adressen (".../wortarten-fabrik/") sind als ".../index.html" gespeichert
+        const url = new URL(event.request.url);
+        const schluessel = url.pathname.endsWith("/") ? url.origin + url.pathname + "index.html" : event.request;
+        return cache.match(schluessel, { ignoreSearch: true }).then(function (gespeichert) {
+          return gespeichert || Response.error();
+        });
+      };
+      const netz = fetch(event.request, { cache: "no-cache" }).then(function (antwort) {
+        if (antwort.ok) cache.put(event.request, antwort.clone());
+        return antwort;
       });
+      const zuLangsam = new Promise(function (_, abbruch) { setTimeout(abbruch, 4000); });
+      return Promise.race([netz, zuLangsam]).catch(ausDemSpeicher);
     })
   );
 });
