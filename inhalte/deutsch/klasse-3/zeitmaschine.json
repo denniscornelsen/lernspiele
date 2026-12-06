@@ -1,0 +1,552 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "zeiten": [
+    "Präteritum",
+    "Perfekt",
+    "Präsens"
+  ],
+  "blatt": {
+    "regel": "Präsens: ich spiele (jetzt) · Präteritum: ich spielte, ich ging (vorbei) · Perfekt: ich habe gespielt, ich bin gegangen (vorbei)",
+    "schreibaufgabe": "Was hast du gestern gemacht? Schreibe drei Sätze im Perfekt.",
+    "schreibLoesung": "Eigene Lösung, z. B.: Ich habe mit meinem Bruder gespielt."
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Zeitform erkennen",
+      "beschreibung": "In welcher Zeit spielt der Satz?",
+      "beispiel": "Wir spielten im Garten. → Präteritum",
+      "aufgaben": [
+        {
+          "frage": "Der Hund [bellt] laut. In welcher Zeitform steht der Satz?",
+          "optionen": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt"
+          ],
+          "festeReihenfolge": true,
+          "loesung": "Präsens",
+          "ziel": "Präsens",
+          "tipp": "Präsens: jetzt (ich spiele). Präteritum: ein Wort, vorbei (ich spielte). Perfekt: haben oder sein + ge... (ich habe gespielt)."
+        },
+        {
+          "frage": "Wir [spielten] im Garten. In welcher Zeitform steht der Satz?",
+          "optionen": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt"
+          ],
+          "festeReihenfolge": true,
+          "loesung": "Präteritum",
+          "ziel": "Präteritum",
+          "tipp": "Präsens: jetzt (ich spiele). Präteritum: ein Wort, vorbei (ich spielte). Perfekt: haben oder sein + ge... (ich habe gespielt)."
+        },
+        {
+          "frage": "Ich [habe] ein Eis [gegessen]. In welcher Zeitform steht der Satz?",
+          "optionen": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt"
+          ],
+          "festeReihenfolge": true,
+          "loesung": "Perfekt",
+          "ziel": "Perfekt",
+          "tipp": "Präsens: jetzt (ich spiele). Präteritum: ein Wort, vorbei (ich spielte). Perfekt: haben oder sein + ge... (ich habe gespielt)."
+        },
+        {
+          "frage": "Mama [liest] die Zeitung. In welcher Zeitform steht der Satz?",
+          "optionen": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt"
+          ],
+          "festeReihenfolge": true,
+          "loesung": "Präsens",
+          "ziel": "Präsens",
+          "tipp": "Präsens: jetzt (ich spiele). Präteritum: ein Wort, vorbei (ich spielte). Perfekt: haben oder sein + ge... (ich habe gespielt)."
+        },
+        {
+          "frage": "Tim [lief] schnell nach Hause. In welcher Zeitform steht der Satz?",
+          "optionen": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt"
+          ],
+          "festeReihenfolge": true,
+          "loesung": "Präteritum",
+          "ziel": "Präteritum",
+          "tipp": "Präsens: jetzt (ich spiele). Präteritum: ein Wort, vorbei (ich spielte). Perfekt: haben oder sein + ge... (ich habe gespielt)."
+        },
+        {
+          "frage": "Lea [ist] mit dem Bus [gefahren]. In welcher Zeitform steht der Satz?",
+          "optionen": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt"
+          ],
+          "festeReihenfolge": true,
+          "loesung": "Perfekt",
+          "ziel": "Perfekt",
+          "tipp": "Präsens: jetzt (ich spiele). Präteritum: ein Wort, vorbei (ich spielte). Perfekt: haben oder sein + ge... (ich habe gespielt)."
+        },
+        {
+          "frage": "Die Sonne [scheint] hell. In welcher Zeitform steht der Satz?",
+          "optionen": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt"
+          ],
+          "festeReihenfolge": true,
+          "loesung": "Präsens",
+          "ziel": "Präsens",
+          "tipp": "Präsens: jetzt (ich spiele). Präteritum: ein Wort, vorbei (ich spielte). Perfekt: haben oder sein + ge... (ich habe gespielt)."
+        },
+        {
+          "frage": "Der Vogel [sang] ein Lied. In welcher Zeitform steht der Satz?",
+          "optionen": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt"
+          ],
+          "festeReihenfolge": true,
+          "loesung": "Präteritum",
+          "ziel": "Präteritum",
+          "tipp": "Präsens: jetzt (ich spiele). Präteritum: ein Wort, vorbei (ich spielte). Perfekt: haben oder sein + ge... (ich habe gespielt)."
+        },
+        {
+          "frage": "Wir [haben] einen Kuchen [gebacken]. In welcher Zeitform steht der Satz?",
+          "optionen": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt"
+          ],
+          "festeReihenfolge": true,
+          "loesung": "Perfekt",
+          "ziel": "Perfekt",
+          "tipp": "Präsens: jetzt (ich spiele). Präteritum: ein Wort, vorbei (ich spielte). Perfekt: haben oder sein + ge... (ich habe gespielt)."
+        },
+        {
+          "frage": "Ich [male] ein Bild. In welcher Zeitform steht der Satz?",
+          "optionen": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt"
+          ],
+          "festeReihenfolge": true,
+          "loesung": "Präsens",
+          "ziel": "Präsens",
+          "tipp": "Präsens: jetzt (ich spiele). Präteritum: ein Wort, vorbei (ich spielte). Perfekt: haben oder sein + ge... (ich habe gespielt)."
+        },
+        {
+          "frage": "Opa [erzählte] eine Geschichte. In welcher Zeitform steht der Satz?",
+          "optionen": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt"
+          ],
+          "festeReihenfolge": true,
+          "loesung": "Präteritum",
+          "ziel": "Präteritum",
+          "tipp": "Präsens: jetzt (ich spiele). Präteritum: ein Wort, vorbei (ich spielte). Perfekt: haben oder sein + ge... (ich habe gespielt)."
+        },
+        {
+          "frage": "Die Kinder [sind] nach Hause [gegangen]. In welcher Zeitform steht der Satz?",
+          "optionen": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt"
+          ],
+          "festeReihenfolge": true,
+          "loesung": "Perfekt",
+          "ziel": "Perfekt",
+          "tipp": "Präsens: jetzt (ich spiele). Präteritum: ein Wort, vorbei (ich spielte). Perfekt: haben oder sein + ge... (ich habe gespielt)."
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Ab ins Präteritum",
+      "beschreibung": "Reise in die Vergangenheit",
+      "beispiel": "spielen → spielte, gehen → ging",
+      "aufgaben": [
+        {
+          "frage": "Heute spiele ich Fußball. **Gestern ___ ich Fußball.**",
+          "optionen": [
+            "spielte",
+            "spiele",
+            "spielen"
+          ],
+          "loesung": "spielte",
+          "ziel": "Präteritum",
+          "tipp": "Viele Verben bekommen im Präteritum ein -te: spielen → spielte. Manche verändern sich ganz: gehen → ging."
+        },
+        {
+          "frage": "Heute malt Lea ein Bild. **Gestern ___ Lea ein Bild.**",
+          "optionen": [
+            "malte",
+            "malt",
+            "malen"
+          ],
+          "loesung": "malte",
+          "ziel": "Präteritum",
+          "tipp": "Viele Verben bekommen im Präteritum ein -te: spielen → spielte. Manche verändern sich ganz: gehen → ging."
+        },
+        {
+          "frage": "Heute kocht Papa Nudeln. **Gestern ___ Papa Nudeln.**",
+          "optionen": [
+            "kochte",
+            "kocht",
+            "kochen"
+          ],
+          "loesung": "kochte",
+          "ziel": "Präteritum",
+          "tipp": "Viele Verben bekommen im Präteritum ein -te: spielen → spielte. Manche verändern sich ganz: gehen → ging."
+        },
+        {
+          "frage": "Heute lachen wir viel. **Gestern ___ wir viel.**",
+          "optionen": [
+            "lachten",
+            "lachen",
+            "lachte"
+          ],
+          "loesung": "lachten",
+          "ziel": "Präteritum",
+          "tipp": "Viele Verben bekommen im Präteritum ein -te: spielen → spielte. Manche verändern sich ganz: gehen → ging."
+        },
+        {
+          "frage": "Heute baue ich eine Burg. **Gestern ___ ich eine Burg.**",
+          "optionen": [
+            "baute",
+            "baue",
+            "bauen"
+          ],
+          "loesung": "baute",
+          "ziel": "Präteritum",
+          "tipp": "Viele Verben bekommen im Präteritum ein -te: spielen → spielte. Manche verändern sich ganz: gehen → ging."
+        },
+        {
+          "frage": "Heute gehe ich zur Schule. **Gestern ___ ich zur Schule.**",
+          "optionen": [
+            "ging",
+            "gehte",
+            "gehe"
+          ],
+          "loesung": "ging",
+          "ziel": "Präteritum",
+          "tipp": "Viele Verben bekommen im Präteritum ein -te: spielen → spielte. Manche verändern sich ganz: gehen → ging."
+        },
+        {
+          "frage": "Heute läuft Tim schnell. **Gestern ___ Tim schnell.**",
+          "optionen": [
+            "lief",
+            "laufte",
+            "läuft"
+          ],
+          "loesung": "lief",
+          "ziel": "Präteritum",
+          "tipp": "Viele Verben bekommen im Präteritum ein -te: spielen → spielte. Manche verändern sich ganz: gehen → ging."
+        },
+        {
+          "frage": "Heute singen die Kinder. **Gestern ___ die Kinder.**",
+          "optionen": [
+            "sangen",
+            "singten",
+            "singen"
+          ],
+          "loesung": "sangen",
+          "ziel": "Präteritum",
+          "tipp": "Viele Verben bekommen im Präteritum ein -te: spielen → spielte. Manche verändern sich ganz: gehen → ging."
+        },
+        {
+          "frage": "Heute esse ich einen Apfel. **Gestern ___ ich einen Apfel.**",
+          "optionen": [
+            "aß",
+            "esste",
+            "esse"
+          ],
+          "loesung": "aß",
+          "ziel": "Präteritum",
+          "tipp": "Viele Verben bekommen im Präteritum ein -te: spielen → spielte. Manche verändern sich ganz: gehen → ging."
+        },
+        {
+          "frage": "Heute schläft die Katze lange. **Gestern ___ die Katze lange.**",
+          "optionen": [
+            "schlief",
+            "schlafte",
+            "schläft"
+          ],
+          "loesung": "schlief",
+          "ziel": "Präteritum",
+          "tipp": "Viele Verben bekommen im Präteritum ein -te: spielen → spielte. Manche verändern sich ganz: gehen → ging."
+        },
+        {
+          "frage": "Heute fahren wir Rad. **Gestern ___ wir Rad.**",
+          "optionen": [
+            "fuhren",
+            "fahrten",
+            "fahren"
+          ],
+          "loesung": "fuhren",
+          "ziel": "Präteritum",
+          "tipp": "Viele Verben bekommen im Präteritum ein -te: spielen → spielte. Manche verändern sich ganz: gehen → ging."
+        },
+        {
+          "frage": "Heute trinkt Ali Saft. **Gestern ___ Ali Saft.**",
+          "optionen": [
+            "trank",
+            "trinkte",
+            "trinkt"
+          ],
+          "loesung": "trank",
+          "ziel": "Präteritum",
+          "tipp": "Viele Verben bekommen im Präteritum ein -te: spielen → spielte. Manche verändern sich ganz: gehen → ging."
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Ab ins Perfekt",
+      "beschreibung": "haben oder sein?",
+      "beispiel": "ich habe gespielt, ich bin gegangen",
+      "aufgaben": [
+        {
+          "frage": "Ich spiele Fußball. Im Perfekt: **Ich ___ Fußball ___.**",
+          "optionen": [
+            "habe … gespielt",
+            "bin … gespielt",
+            "habe … spielte"
+          ],
+          "loesung": "habe … gespielt",
+          "ziel": "Perfekt",
+          "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, laufen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+        },
+        {
+          "frage": "Wir gehen ins Kino. Im Perfekt: **Wir ___ ins Kino ___.**",
+          "optionen": [
+            "sind … gegangen",
+            "haben … gegangen",
+            "sind … gegeht"
+          ],
+          "loesung": "sind … gegangen",
+          "ziel": "Perfekt",
+          "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, laufen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+        },
+        {
+          "frage": "Lea malt ein Bild. Im Perfekt: **Lea ___ ein Bild ___.**",
+          "optionen": [
+            "hat … gemalt",
+            "ist … gemalt",
+            "hat … malte"
+          ],
+          "loesung": "hat … gemalt",
+          "ziel": "Perfekt",
+          "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, laufen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+        },
+        {
+          "frage": "Tim fährt mit dem Rad. Im Perfekt: **Tim ___ mit dem Rad ___.**",
+          "optionen": [
+            "ist … gefahren",
+            "hat … gefahren",
+            "ist … gefahrt"
+          ],
+          "loesung": "ist … gefahren",
+          "ziel": "Perfekt",
+          "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, laufen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+        },
+        {
+          "frage": "Ich esse eine Pizza. Im Perfekt: **Ich ___ eine Pizza ___.**",
+          "optionen": [
+            "habe … gegessen",
+            "bin … gegessen",
+            "habe … geesst"
+          ],
+          "loesung": "habe … gegessen",
+          "ziel": "Perfekt",
+          "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, laufen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+        },
+        {
+          "frage": "Die Kinder laufen zum Spielplatz. Im Perfekt: **Die Kinder ___ zum Spielplatz ___.**",
+          "optionen": [
+            "sind … gelaufen",
+            "haben … gelaufen",
+            "sind … gelauft"
+          ],
+          "loesung": "sind … gelaufen",
+          "ziel": "Perfekt",
+          "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, laufen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+        },
+        {
+          "frage": "Mama kauft Brot. Im Perfekt: **Mama ___ Brot ___.**",
+          "optionen": [
+            "hat … gekauft",
+            "ist … gekauft",
+            "hat … kaufte"
+          ],
+          "loesung": "hat … gekauft",
+          "ziel": "Perfekt",
+          "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, laufen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+        },
+        {
+          "frage": "Wir singen ein Lied. Im Perfekt: **Wir ___ ein Lied ___.**",
+          "optionen": [
+            "haben … gesungen",
+            "sind … gesungen",
+            "haben … gesingt"
+          ],
+          "loesung": "haben … gesungen",
+          "ziel": "Perfekt",
+          "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, laufen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+        },
+        {
+          "frage": "Der Vogel fliegt weg. Im Perfekt: **Der Vogel ___ weg___.**",
+          "optionen": [
+            "ist … geflogen",
+            "hat … geflogen",
+            "ist … gefliegt"
+          ],
+          "loesung": "ist … geflogen",
+          "ziel": "Perfekt",
+          "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, laufen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+        },
+        {
+          "frage": "Ich lese ein Buch. Im Perfekt: **Ich ___ ein Buch ___.**",
+          "optionen": [
+            "habe … gelesen",
+            "bin … gelesen",
+            "habe … gelest"
+          ],
+          "loesung": "habe … gelesen",
+          "ziel": "Perfekt",
+          "tipp": "Bei Bewegung von einem Ort zum anderen (gehen, fahren, laufen) nimmst du meist sein: ich bin gegangen. Sonst haben."
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Zurück ins Präsens",
+      "beschreibung": "Die richtige Form für jetzt",
+      "beispiel": "ich spiele, du spielst, er spielt",
+      "aufgaben": [
+        {
+          "frage": "Gestern spielte ich. **Heute ___ ich.**",
+          "optionen": [
+            "spiele",
+            "spielst",
+            "spielt"
+          ],
+          "loesung": "spiele",
+          "ziel": "Präsens",
+          "tipp": "Im Präsens verändert sich das Verb je nach Person: ich spiele, du spielst, er spielt, wir spielen."
+        },
+        {
+          "frage": "Gestern spieltest du. **Heute ___ du.**",
+          "optionen": [
+            "spielst",
+            "spiele",
+            "spielen"
+          ],
+          "loesung": "spielst",
+          "ziel": "Präsens",
+          "tipp": "Im Präsens verändert sich das Verb je nach Person: ich spiele, du spielst, er spielt, wir spielen."
+        },
+        {
+          "frage": "Gestern lachte Mia. **Heute ___ Mia.**",
+          "optionen": [
+            "lacht",
+            "lache",
+            "lachen"
+          ],
+          "loesung": "lacht",
+          "ziel": "Präsens",
+          "tipp": "Im Präsens verändert sich das Verb je nach Person: ich spiele, du spielst, er spielt, wir spielen."
+        },
+        {
+          "frage": "Gestern rannten wir. **Heute ___ wir.**",
+          "optionen": [
+            "rennen",
+            "rennt",
+            "renne"
+          ],
+          "loesung": "rennen",
+          "ziel": "Präsens",
+          "tipp": "Im Präsens verändert sich das Verb je nach Person: ich spiele, du spielst, er spielt, wir spielen."
+        },
+        {
+          "frage": "Gestern sang Ben. **Heute ___ Ben.**",
+          "optionen": [
+            "singt",
+            "singe",
+            "singst"
+          ],
+          "loesung": "singt",
+          "ziel": "Präsens",
+          "tipp": "Im Präsens verändert sich das Verb je nach Person: ich spiele, du spielst, er spielt, wir spielen."
+        },
+        {
+          "frage": "Gestern schwammt ihr. **Heute ___ ihr.**",
+          "optionen": [
+            "schwimmt",
+            "schwimmen",
+            "schwimme"
+          ],
+          "loesung": "schwimmt",
+          "ziel": "Präsens",
+          "tipp": "Im Präsens verändert sich das Verb je nach Person: ich spiele, du spielst, er spielt, wir spielen."
+        },
+        {
+          "frage": "Gestern las ich. **Heute ___ ich.**",
+          "optionen": [
+            "lese",
+            "liest",
+            "lesen"
+          ],
+          "loesung": "lese",
+          "ziel": "Präsens",
+          "tipp": "Im Präsens verändert sich das Verb je nach Person: ich spiele, du spielst, er spielt, wir spielen."
+        },
+        {
+          "frage": "Gestern half Oma. **Heute ___ Oma.**",
+          "optionen": [
+            "hilft",
+            "helft",
+            "helfe"
+          ],
+          "loesung": "hilft",
+          "ziel": "Präsens",
+          "tipp": "Im Präsens verändert sich das Verb je nach Person: ich spiele, du spielst, er spielt, wir spielen."
+        },
+        {
+          "frage": "Gestern schliefen die Katzen. **Heute ___ die Katzen.**",
+          "optionen": [
+            "schlafen",
+            "schläft",
+            "schlafe"
+          ],
+          "loesung": "schlafen",
+          "ziel": "Präsens",
+          "tipp": "Im Präsens verändert sich das Verb je nach Person: ich spiele, du spielst, er spielt, wir spielen."
+        },
+        {
+          "frage": "Gestern aßt ihr. **Heute ___ ihr.**",
+          "optionen": [
+            "esst",
+            "isst",
+            "essen"
+          ],
+          "loesung": "esst",
+          "ziel": "Präsens",
+          "tipp": "Im Präsens verändert sich das Verb je nach Person: ich spiele, du spielst, er spielt, wir spielen."
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Zeitreise gemischt",
+      "beschreibung": "Alle Zeitformen durcheinander",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 10
+    }
+  ]
+}

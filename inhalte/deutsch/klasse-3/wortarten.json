@@ -1,0 +1,355 @@
+{
+  "klasse": 3,
+  "wortarten": {
+    "nomen": {
+      "name": "Nomen",
+      "farbe": "#2f6fd6",
+      "tipp": "Tipp: Kannst du der, die oder das davor setzen? Kannst du es anfassen oder sehen?",
+      "erklaerung": "Das ist ein Nomen. Du kannst der, die oder das davor setzen. Nomen schreibt man groß."
+    },
+    "verb": {
+      "name": "Verb",
+      "farbe": "#d33a2c",
+      "tipp": "Tipp: Kannst du ich oder wir davor setzen? Sagt das Wort, was jemand tut?",
+      "erklaerung": "Das ist ein Verb. Es sagt, was jemand tut: ich laufe, wir laufen."
+    },
+    "adjektiv": {
+      "name": "Adjektiv",
+      "farbe": "#2e8b3e",
+      "tipp": "Tipp: Sagt das Wort, wie etwas ist? Passt es zwischen der und ein Nomen (der ... Hund)?",
+      "erklaerung": "Das ist ein Adjektiv. Es sagt, wie etwas ist: groß, rot, lustig."
+    },
+    "artikel": {
+      "name": "Artikel",
+      "farbe": "#e0a800",
+      "tipp": "Tipp: Ist das Wort ein kleiner Begleiter vor einem Nomen?",
+      "erklaerung": "Das ist ein Artikel. Er begleitet ein Nomen: der Baum, die Blume, ein Ball."
+    }
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Nomen und Verben",
+      "beschreibung": "Zwei Kisten zum Start",
+      "beispiel": "Hund, laufen",
+      "kisten": [
+        "nomen",
+        "verb"
+      ],
+      "woerter": {
+        "nomen": [
+          "Hund",
+          "Katze",
+          "Ball",
+          "Haus",
+          "Baum",
+          "Auto",
+          "Tisch",
+          "Stuhl",
+          "Schule",
+          "Mama",
+          "Papa",
+          "Buch",
+          "Apfel",
+          "Blume",
+          "Sonne",
+          "Hose",
+          "Bett",
+          "Tür",
+          "Fisch",
+          "Vogel",
+          "Brot",
+          "Kuchen",
+          "Heft",
+          "Stift",
+          "Fenster"
+        ],
+        "verb": [
+          "laufen",
+          "lachen",
+          "spielen",
+          "malen",
+          "singen",
+          "essen",
+          "trinken",
+          "schlafen",
+          "rennen",
+          "lesen",
+          "schreiben",
+          "springen",
+          "tanzen",
+          "bauen",
+          "kochen",
+          "schwimmen",
+          "rufen",
+          "helfen",
+          "sitzen",
+          "fahren",
+          "weinen",
+          "klettern",
+          "werfen",
+          "fangen",
+          "hüpfen"
+        ]
+      }
+    },
+    {
+      "nummer": 2,
+      "name": "Drei Kisten",
+      "beschreibung": "Nomen, Verben und Adjektive",
+      "beispiel": "Ball, werfen, rund",
+      "kisten": [
+        "nomen",
+        "verb",
+        "adjektiv"
+      ],
+      "woerter": {
+        "nomen": [
+          "Hund",
+          "Katze",
+          "Ball",
+          "Haus",
+          "Baum",
+          "Schule",
+          "Buch",
+          "Apfel",
+          "Blume",
+          "Sonne",
+          "Fisch",
+          "Vogel",
+          "Kuchen",
+          "Heft",
+          "Garten",
+          "Wald",
+          "Pferd",
+          "Maus",
+          "Kerze",
+          "Wolke"
+        ],
+        "verb": [
+          "laufen",
+          "lachen",
+          "spielen",
+          "malen",
+          "singen",
+          "essen",
+          "trinken",
+          "schlafen",
+          "rennen",
+          "lesen",
+          "springen",
+          "tanzen",
+          "bauen",
+          "kochen",
+          "schwimmen",
+          "rufen",
+          "helfen",
+          "fahren",
+          "klettern",
+          "werfen"
+        ],
+        "adjektiv": [
+          "groß",
+          "klein",
+          "rot",
+          "blau",
+          "laut",
+          "leise",
+          "schnell",
+          "langsam",
+          "warm",
+          "kalt",
+          "lustig",
+          "traurig",
+          "müde",
+          "nass",
+          "weich",
+          "hart",
+          "süß",
+          "sauer",
+          "dick",
+          "dünn"
+        ]
+      }
+    },
+    {
+      "nummer": 3,
+      "name": "Wörter im Satz",
+      "beschreibung": "Welche Wortart ist markiert?",
+      "beispiel": "Der [Hund] bellt laut.",
+      "kisten": [
+        "nomen",
+        "verb",
+        "adjektiv"
+      ],
+      "saetze": [
+        {
+          "satz": "Der [Hund] bellt laut.",
+          "wortart": "nomen"
+        },
+        {
+          "satz": "Der Hund [bellt] laut.",
+          "wortart": "verb"
+        },
+        {
+          "satz": "Der Hund bellt [laut].",
+          "wortart": "adjektiv"
+        },
+        {
+          "satz": "Die [Katze] schläft auf dem Sofa.",
+          "wortart": "nomen"
+        },
+        {
+          "satz": "Die Katze [schläft] auf dem Sofa.",
+          "wortart": "verb"
+        },
+        {
+          "satz": "Lena hat einen [roten] Ball.",
+          "wortart": "adjektiv"
+        },
+        {
+          "satz": "Wir [spielen] im Garten.",
+          "wortart": "verb"
+        },
+        {
+          "satz": "Im [Garten] blühen Blumen.",
+          "wortart": "nomen"
+        },
+        {
+          "satz": "Die Suppe ist [heiß].",
+          "wortart": "adjektiv"
+        },
+        {
+          "satz": "Tim [trinkt] ein Glas Milch.",
+          "wortart": "verb"
+        },
+        {
+          "satz": "Das [Brot] schmeckt lecker.",
+          "wortart": "nomen"
+        },
+        {
+          "satz": "Das Brot schmeckt [lecker].",
+          "wortart": "adjektiv"
+        },
+        {
+          "satz": "Der Vogel [fliegt] über das Haus.",
+          "wortart": "verb"
+        },
+        {
+          "satz": "Mein [Bruder] ist schon acht.",
+          "wortart": "nomen"
+        },
+        {
+          "satz": "Die Schnecke ist [langsam].",
+          "wortart": "adjektiv"
+        },
+        {
+          "satz": "Oma [backt] einen Kuchen.",
+          "wortart": "verb"
+        },
+        {
+          "satz": "Ich lese ein [Buch].",
+          "wortart": "nomen"
+        },
+        {
+          "satz": "Der Elefant ist [groß].",
+          "wortart": "adjektiv"
+        },
+        {
+          "satz": "Die Kinder [singen] ein Lied.",
+          "wortart": "verb"
+        },
+        {
+          "satz": "Die [Sonne] scheint hell.",
+          "wortart": "nomen"
+        },
+        {
+          "satz": "Ich habe [kalte] Füße.",
+          "wortart": "adjektiv"
+        },
+        {
+          "satz": "Papa [kocht] Nudeln.",
+          "wortart": "verb"
+        },
+        {
+          "satz": "Die [Schule] beginnt um acht.",
+          "wortart": "nomen"
+        },
+        {
+          "satz": "Das Kissen ist [weich].",
+          "wortart": "adjektiv"
+        },
+        {
+          "satz": "Ali [malt] ein Bild.",
+          "wortart": "verb"
+        },
+        {
+          "satz": "Am Himmel sind viele [Wolken].",
+          "wortart": "nomen"
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Bonus: vier Kisten",
+      "beschreibung": "Dazu kommen die Artikel",
+      "beispiel": "der, die, das, ein, eine",
+      "kisten": [
+        "nomen",
+        "verb",
+        "adjektiv",
+        "artikel"
+      ],
+      "woerter": {
+        "nomen": [
+          "Hund",
+          "Schule",
+          "Garten",
+          "Blume",
+          "Fisch",
+          "Kuchen",
+          "Wald",
+          "Maus"
+        ],
+        "verb": [
+          "laufen",
+          "malen",
+          "singt",
+          "spielt",
+          "kochen",
+          "rennt",
+          "hilft",
+          "baut"
+        ],
+        "adjektiv": [
+          "groß",
+          "leise",
+          "bunt",
+          "schnell",
+          "müde",
+          "weich",
+          "süß",
+          "lustig"
+        ],
+        "artikel": [
+          "der",
+          "die",
+          "das",
+          "ein",
+          "eine",
+          "einen",
+          "dem",
+          "den"
+        ]
+      }
+    }
+  ],
+  "arbeitsblatt": {
+    "woerterJeWortart": 5,
+    "woerterAusStufen": [
+      2
+    ],
+    "saetzeAusStufe": 3,
+    "anzahlSaetze": 8
+  }
+}

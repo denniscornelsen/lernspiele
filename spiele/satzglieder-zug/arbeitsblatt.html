@@ -33,27 +33,34 @@
           return [{ wert: "bestimmen", text: "Satzglieder bestimmen" }, { wert: "umstellen", text: "Umstellprobe" }];
         },
         zeichnen: function (d, wert, zufall, loesung) {
-          const regel = '<p class="regel"><strong>S</strong> Subjekt (Wer oder was?) · <strong>P</strong> Prädikat (Was tut jemand?) · ' +
-            "<strong>A</strong> Akkusativobjekt (Wen oder was?) · <strong>D</strong> Dativobjekt (Wem?) · <strong>Z</strong> Zeit oder Ort (Wann? Wo?)</p>";
+          // Texte fürs Blatt können in den Inhalten stehen (blatt), sonst wie in Klasse 4
+          const b = Object.assign({
+            regel: "**S** Subjekt (Wer oder was?) · **P** Prädikat (Was tut jemand?) · **A** Akkusativobjekt (Wen oder was?) · " +
+              "**D** Dativobjekt (Wem?) · **Z** Zeit oder Ort (Wann? Wo?)",
+            bestimmen: "Trenne die Satzglieder mit Strichen. Schreibe darunter: S, P, A, D oder Z.",
+            umstellSatz: "Lena malt am Nachmittag ein buntes Bild.",
+            umstellLoesung: "Am Nachmittag malt Lena ein buntes Bild. Ein buntes Bild malt Lena am Nachmittag."
+          }, d.blatt || {});
+          const regel = '<p class="regel">' + K.escape(b.regel).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>") + "</p>";
           if (wert === "umstellen") {
             const aufgaben = window.Zug.aufgaben({ umstellen: true }, d, 6, zufall).map(function (a) {
               return Object.assign({}, a, { optionen: K.mischen(a.optionen, zufall) });
             });
             return '<p class="regel">Umstellprobe: Satzglieder bleiben zusammen wie ein Waggon. Das Prädikat steht immer an zweiter Stelle.</p>' +
               K.blattAufgaben(aufgaben, loesung, "Welcher Satz ist richtig umgestellt? Kreuze an.") +
-              '<section class="aufgabe"><h2><span class="nr">2</span>Stelle den Satz zweimal um: Lena malt am Nachmittag ein buntes Bild.</h2>' +
-              (loesung ? '<p class="loesung-text">Am Nachmittag malt Lena ein buntes Bild. Ein buntes Bild malt Lena am Nachmittag.</p>'
+              '<section class="aufgabe"><h2><span class="nr">2</span>Stelle den Satz zweimal um: ' + K.escape(b.umstellSatz) + "</h2>" +
+              (loesung ? '<p class="loesung-text">' + K.escape(b.umstellLoesung) + "</p>"
                 : '<div class="schreib-linien"><div></div><div></div></div>') + "</section>";
           }
           const saetze = K.auswahl(d.saetze, 8, zufall);
-          let html = regel + '<section class="aufgabe"><h2><span class="nr">1</span>Trenne die Satzglieder mit Strichen. Schreibe darunter: S, P, A, D oder Z.</h2><ol class="b-liste">';
+          let html = regel + '<section class="aufgabe"><h2><span class="nr">1</span>' + K.escape(b.bestimmen) + '</h2><ol class="b-liste">';
           saetze.forEach(function (satz) {
             if (!loesung) { html += '<li><div class="zug-satz">' + K.escape(window.Zug.satzText(satz)) + '</div><span class="b-linie"></span></li>'; return; }
             html += '<li><div class="zug-satz loesung">';
             satz.forEach(function (g, i) {
               const text = (i === 0 ? window.Zug.gross(g.text) : g.text) + (i === satz.length - 1 ? "." : "");
               html += '<span class="glied"><span class="wort">' + K.escape(text) + '</span>' +
-                (loesung ? '<span class="feld loesung-text">' + KURZ[g.rolle] + "</span>" : "") + "</span>";
+                (loesung ? '<span class="feld loesung-text">' + (KURZ[g.rolle] || "") + "</span>" : "") + "</span>";
             });
             html += "</div></li>";
           });

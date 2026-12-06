@@ -9,7 +9,7 @@
  * Sie liegen in einem eigenen Speicher, der bei neuen Versionen erhalten bleibt
  * (gemeinsam/app.js lädt sie im Hintergrund vor), und kommen zuerst aus dem Speicher.
  */
-const VERSION = "knobelkiste-v13";
+const VERSION = "knobelkiste-v14";
 const AUDIO = "knobelkiste-audio";
 const DATEIEN = [
   "./",
@@ -117,7 +117,19 @@ const DATEIEN = [
   "spiele/sentence-builder/index.html",
   "spiele/sentence-builder/saetze.js",
   "inhalte/englisch/klasse-4/sentence-builder.json",
-  "inhalte/englisch/klasse-4/woerter.json"
+  "inhalte/englisch/klasse-4/woerter.json",
+  "spiele/abc-buecherei/index.html",
+  "spiele/abc-buecherei/arbeitsblatt.html",
+  "spiele/abc-buecherei/abc.js",
+  "inhalte/deutsch/klasse-3/wortarten.json",
+  "inhalte/deutsch/klasse-3/lese-expedition.json",
+  "inhalte/deutsch/klasse-3/geschichten-werkstatt.json",
+  "inhalte/deutsch/klasse-3/rechtschreib-detektive.json",
+  "inhalte/deutsch/klasse-3/zeitmaschine.json",
+  "inhalte/deutsch/klasse-3/satzglieder-zug.json",
+  "inhalte/deutsch/klasse-3/wortfamilien-garten.json",
+  "inhalte/deutsch/klasse-3/hoer-rallye.json",
+  "inhalte/deutsch/klasse-3/abc-buecherei.json"
 ];
 
 self.addEventListener("install", function (event) {

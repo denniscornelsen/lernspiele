@@ -1,0 +1,345 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "woerter": [
+    "Affe",
+    "Ameise",
+    "Apfel",
+    "Auto",
+    "Ast",
+    "Ball",
+    "Banane",
+    "Baum",
+    "Bett",
+    "Biene",
+    "Blume",
+    "Brot",
+    "Buch",
+    "Bus",
+    "Dach",
+    "Dino",
+    "Dose",
+    "Drache",
+    "Ei",
+    "Eimer",
+    "Elefant",
+    "Ente",
+    "Erde",
+    "Esel",
+    "Eule",
+    "Fahrrad",
+    "Feder",
+    "Fenster",
+    "Fisch",
+    "Floh",
+    "Frosch",
+    "Fuchs",
+    "Gabel",
+    "Garten",
+    "Geld",
+    "Gitarre",
+    "Glas",
+    "Gras",
+    "Gurke",
+    "Hase",
+    "Heft",
+    "Hexe",
+    "Himmel",
+    "Hose",
+    "Hund",
+    "Hut",
+    "Igel",
+    "Insel",
+    "Jacke",
+    "Joghurt",
+    "Junge",
+    "Kakao",
+    "Katze",
+    "Kerze",
+    "Kind",
+    "Kiwi",
+    "Kleid",
+    "Krone",
+    "Kuchen",
+    "Kuh",
+    "Lampe",
+    "Leiter",
+    "Licht",
+    "Löwe",
+    "Luft",
+    "Maus",
+    "Messer",
+    "Milch",
+    "Mond",
+    "Mund",
+    "Mütze",
+    "Nase",
+    "Nest",
+    "Nudel",
+    "Nuss",
+    "Ofen",
+    "Oma",
+    "Opa",
+    "Osterei",
+    "Papagei",
+    "Pferd",
+    "Pilz",
+    "Pinsel",
+    "Pudel",
+    "Puppe",
+    "Quark",
+    "Rabe",
+    "Regen",
+    "Ring",
+    "Rose",
+    "Rucksack",
+    "Sack",
+    "Schaf",
+    "Sofa",
+    "Sonne",
+    "Stern",
+    "Suppe",
+    "Tasche",
+    "Teller",
+    "Tiger",
+    "Tomate",
+    "Tür",
+    "Uhr",
+    "Ufer",
+    "Unke",
+    "Vase",
+    "Vogel",
+    "Wal",
+    "Wolke",
+    "Wurm",
+    "Zahn",
+    "Zebra",
+    "Ziege",
+    "Zitrone",
+    "Zug"
+  ],
+  "grundformen": [
+    {
+      "wort": "lief",
+      "grundform": "laufen",
+      "falsch": [
+        "liefen",
+        "Lauf"
+      ]
+    },
+    {
+      "wort": "sang",
+      "grundform": "singen",
+      "falsch": [
+        "sangen",
+        "Sänger"
+      ]
+    },
+    {
+      "wort": "ging",
+      "grundform": "gehen",
+      "falsch": [
+        "Gang",
+        "gingen"
+      ]
+    },
+    {
+      "wort": "aß",
+      "grundform": "essen",
+      "falsch": [
+        "aßen",
+        "Essig"
+      ]
+    },
+    {
+      "wort": "trank",
+      "grundform": "trinken",
+      "falsch": [
+        "Trank",
+        "tranken"
+      ]
+    },
+    {
+      "wort": "schrieb",
+      "grundform": "schreiben",
+      "falsch": [
+        "schrieben",
+        "Schrift"
+      ]
+    },
+    {
+      "wort": "liest",
+      "grundform": "lesen",
+      "falsch": [
+        "liesten",
+        "Leser"
+      ]
+    },
+    {
+      "wort": "fährt",
+      "grundform": "fahren",
+      "falsch": [
+        "fährten",
+        "Fahrer"
+      ]
+    },
+    {
+      "wort": "läuft",
+      "grundform": "laufen",
+      "falsch": [
+        "läufen",
+        "Läufer"
+      ]
+    },
+    {
+      "wort": "Bäume",
+      "grundform": "Baum",
+      "falsch": [
+        "Bäumen",
+        "Bäumchen"
+      ]
+    },
+    {
+      "wort": "Häuser",
+      "grundform": "Haus",
+      "falsch": [
+        "Häusern",
+        "Häuschen"
+      ]
+    },
+    {
+      "wort": "Mäuse",
+      "grundform": "Maus",
+      "falsch": [
+        "Mäusen",
+        "mausen"
+      ]
+    },
+    {
+      "wort": "Kinder",
+      "grundform": "Kind",
+      "falsch": [
+        "Kindern",
+        "Kinderzimmer"
+      ]
+    },
+    {
+      "wort": "Bücher",
+      "grundform": "Buch",
+      "falsch": [
+        "Büchern",
+        "buchen"
+      ]
+    },
+    {
+      "wort": "Äpfel",
+      "grundform": "Apfel",
+      "falsch": [
+        "Äpfeln",
+        "Apfelsaft"
+      ]
+    },
+    {
+      "wort": "größer",
+      "grundform": "groß",
+      "falsch": [
+        "größte",
+        "Größe"
+      ]
+    },
+    {
+      "wort": "kälter",
+      "grundform": "kalt",
+      "falsch": [
+        "kälteste",
+        "Kälte"
+      ]
+    },
+    {
+      "wort": "am schnellsten",
+      "grundform": "schnell",
+      "falsch": [
+        "schneller",
+        "Schnelle"
+      ]
+    },
+    {
+      "wort": "hilft",
+      "grundform": "helfen",
+      "falsch": [
+        "hilfen",
+        "Hilfe"
+      ]
+    },
+    {
+      "wort": "schwimmst",
+      "grundform": "schwimmen",
+      "falsch": [
+        "schwimmt",
+        "Schwimmer"
+      ]
+    },
+    {
+      "wort": "schlief",
+      "grundform": "schlafen",
+      "falsch": [
+        "schliefen",
+        "Schlaf"
+      ]
+    },
+    {
+      "wort": "Hände",
+      "grundform": "Hand",
+      "falsch": [
+        "Händen",
+        "handeln"
+      ]
+    }
+  ],
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Abc-Nachbarn",
+      "art": "nachbarn",
+      "beschreibung": "Welcher Buchstabe kommt davor oder danach?",
+      "beispiel": "L · M · N",
+      "regel": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "tipp": "Sag das Abc leise auf. Halte bei dem Buchstaben an und schau, wer daneben steht."
+    },
+    {
+      "nummer": 2,
+      "name": "Erster Buchstabe",
+      "art": "erster",
+      "beschreibung": "Welches Wort steht im Wörterbuch zuerst?",
+      "beispiel": "Apfel, Hund, Zug",
+      "regel": "Im Wörterbuch stehen die Wörter nach dem Abc. Schau auf den ersten Buchstaben: Apfel kommt vor Hund.",
+      "tipp": "Schau auf den ersten Buchstaben. Welcher kommt im Abc zuerst?"
+    },
+    {
+      "nummer": 3,
+      "name": "Zweiter Buchstabe",
+      "art": "zweiter",
+      "beschreibung": "Gleicher Anfang? Dann zählt der nächste Buchstabe.",
+      "beispiel": "Baum, Biene, Bus",
+      "regel": "Fangen Wörter mit demselben Buchstaben an, entscheidet der zweite Buchstabe: Baum, Biene, Bus. Ä wie a, ö wie o, ü wie u.",
+      "tipp": "Alle Wörter fangen gleich an. Vergleiche den zweiten Buchstaben."
+    },
+    {
+      "nummer": 4,
+      "name": "Grundform finden",
+      "art": "grundform",
+      "beschreibung": "Unter welchem Wort schlägst du nach?",
+      "beispiel": "lief → laufen, Bäume → Baum",
+      "regel": "Im Wörterbuch stehen Wörter in der Grundform: Verben in der Grundform (lief → laufen), Nomen in der Einzahl (Bäume → Baum), Adjektive ohne Steigerung (größer → groß).",
+      "tipp": "Verben: Wie heißt es mit wir in der Gegenwart? Nomen: Wie heißt es in der Einzahl? Adjektive: Wie heißt es ohne -er?"
+    },
+    {
+      "nummer": 5,
+      "name": "Bücherei gemischt",
+      "art": "gemischt",
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "proRunde": 10
+    }
+  ]
+}

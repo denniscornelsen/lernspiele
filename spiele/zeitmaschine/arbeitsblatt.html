@@ -29,10 +29,16 @@
           const aufgaben = K.auswahl(liste, 10, zufall).map(function (a) {
             return Object.assign({}, a, { optionen: a.festeReihenfolge ? a.optionen : K.mischen(a.optionen, zufall) });
           });
-          const regel = '<p class="regel">Präsens: ich spiele · Präteritum: ich spielte, ich ging · Perfekt: ich habe gespielt, ich bin gegangen · Futur: ich werde spielen</p>';
-          return regel + K.blattAufgaben(aufgaben, loesung, stufe.nummer === 1 ? "Kreuze die Zeitform an." : "Kreuze die richtige Verbform an.") +
-            '<section class="aufgabe"><h2><span class="nr">2</span>Schreibe drei Sätze über dein letztes Wochenende im Perfekt.</h2>' +
-            (loesung ? '<p class="loesung-text">Eigene Lösung, z. B.: Ich habe Fußball gespielt.</p>' : '<div class="schreib-linien"><div></div><div></div><div></div></div>') + "</section>";
+          // Merksatz und Schreibaufgabe können in den Inhalten stehen (blatt), sonst wie in Klasse 4
+          const b = Object.assign({
+            regel: "Präsens: ich spiele · Präteritum: ich spielte, ich ging · Perfekt: ich habe gespielt, ich bin gegangen · Futur: ich werde spielen",
+            schreibaufgabe: "Schreibe drei Sätze über dein letztes Wochenende im Perfekt.",
+            schreibLoesung: "Eigene Lösung, z. B.: Ich habe Fußball gespielt."
+          }, d.blatt || {});
+          return '<p class="regel">' + K.escape(b.regel) + "</p>" +
+            K.blattAufgaben(aufgaben, loesung, stufe.nummer === 1 ? "Kreuze die Zeitform an." : "Kreuze die richtige Verbform an.") +
+            '<section class="aufgabe"><h2><span class="nr">2</span>' + K.escape(b.schreibaufgabe) + "</h2>" +
+            (loesung ? '<p class="loesung-text">' + K.escape(b.schreibLoesung) + "</p>" : '<div class="schreib-linien"><div></div><div></div><div></div></div>') + "</section>";
         }
       });
     })();

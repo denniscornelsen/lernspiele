@@ -1,0 +1,536 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "blattSammeln": {
+    "wort": "fahren",
+    "loesung": "z. B. Fahrer, Fahrrad, Abfahrt, Fahrkarte, losfahren, mitfahren"
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Wortfamilien",
+      "beschreibung": "Welches Wort gehört dazu?",
+      "beispiel": "backen → Bäcker",
+      "regel": "Wörter mit demselben Wortstamm gehören zu einer Wortfamilie: backen, Bäcker, Backofen, Bäckerei.",
+      "aufgaben": [
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **backen**?",
+          "optionen": [
+            "Bäckerei",
+            "Bach",
+            "Becher"
+          ],
+          "loesung": "Bäckerei",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        },
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **fahren**?",
+          "optionen": [
+            "Fahrrad",
+            "Farbe",
+            "Feder"
+          ],
+          "loesung": "Fahrrad",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        },
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **spielen**?",
+          "optionen": [
+            "Spielplatz",
+            "Spiegel",
+            "spitz"
+          ],
+          "loesung": "Spielplatz",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        },
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **lesen**?",
+          "optionen": [
+            "Leser",
+            "Löwe",
+            "leise"
+          ],
+          "loesung": "Leser",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        },
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **malen**?",
+          "optionen": [
+            "Malkasten",
+            "Mantel",
+            "Mais"
+          ],
+          "loesung": "Malkasten",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        },
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **Schule**?",
+          "optionen": [
+            "Schüler",
+            "Schuh",
+            "Schaf"
+          ],
+          "loesung": "Schüler",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        },
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **singen**?",
+          "optionen": [
+            "Sänger",
+            "Sonne",
+            "sinken"
+          ],
+          "loesung": "Sänger",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        },
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **Haus**?",
+          "optionen": [
+            "Haustür",
+            "Hase",
+            "Hose"
+          ],
+          "loesung": "Haustür",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        },
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **schreiben**?",
+          "optionen": [
+            "Schreibtisch",
+            "schreien",
+            "Schrank"
+          ],
+          "loesung": "Schreibtisch",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        },
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **Wasser**?",
+          "optionen": [
+            "Wasserfall",
+            "Wäsche",
+            "Wand"
+          ],
+          "loesung": "Wasserfall",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        },
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **fliegen**?",
+          "optionen": [
+            "Flugzeug",
+            "Fliese",
+            "Flasche"
+          ],
+          "loesung": "Flugzeug",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        },
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **kochen**?",
+          "optionen": [
+            "Kochtopf",
+            "Kuchen",
+            "Kohle"
+          ],
+          "loesung": "Kochtopf",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        },
+        {
+          "frage": "Welches Wort gehört zur Wortfamilie **Hund**?",
+          "optionen": [
+            "Hundehütte",
+            "Hunger",
+            "hundert"
+          ],
+          "loesung": "Hundehütte",
+          "tipp": "Wörter einer Familie haben denselben Wortstamm, z. B. back: backen, Bäcker, Backofen."
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Zusammengesetzte Nomen",
+      "beschreibung": "Aus zwei Wörtern wird eins",
+      "beispiel": "Haus + Tür → die Haustür",
+      "regel": "Zwei Wörter ergeben ein neues Nomen. Das letzte Wort bestimmt den Artikel: der Schnee + der Mann = der Schneemann.",
+      "aufgaben": [
+        {
+          "frage": "Haus + Tür = ?",
+          "optionen": [
+            "die Haustür",
+            "der Haustür",
+            "das Haustür"
+          ],
+          "loesung": "die Haustür",
+          "tipp": "Zusammengesetzte Nomen bestehen aus zwei Wörtern. Das letzte Wort bestimmt den Artikel: die Tür → die Haustür."
+        },
+        {
+          "frage": "Schnee + Mann = ?",
+          "optionen": [
+            "der Schneemann",
+            "die Schneemann",
+            "das Schneemann"
+          ],
+          "loesung": "der Schneemann",
+          "tipp": "Zusammengesetzte Nomen bestehen aus zwei Wörtern. Das letzte Wort bestimmt den Artikel: die Tür → die Haustür."
+        },
+        {
+          "frage": "Apfel + Baum = ?",
+          "optionen": [
+            "der Apfelbaum",
+            "die Apfelbaum",
+            "das Apfelbaum"
+          ],
+          "loesung": "der Apfelbaum",
+          "tipp": "Zusammengesetzte Nomen bestehen aus zwei Wörtern. Das letzte Wort bestimmt den Artikel: die Tür → die Haustür."
+        },
+        {
+          "frage": "Sonne + Blume = ?",
+          "optionen": [
+            "die Sonnenblume",
+            "der Sonnenblume",
+            "das Sonnenblume"
+          ],
+          "loesung": "die Sonnenblume",
+          "tipp": "Zusammengesetzte Nomen bestehen aus zwei Wörtern. Das letzte Wort bestimmt den Artikel: die Tür → die Haustür."
+        },
+        {
+          "frage": "Spiel + Platz = ?",
+          "optionen": [
+            "der Spielplatz",
+            "die Spielplatz",
+            "das Spielplatz"
+          ],
+          "loesung": "der Spielplatz",
+          "tipp": "Zusammengesetzte Nomen bestehen aus zwei Wörtern. Das letzte Wort bestimmt den Artikel: die Tür → die Haustür."
+        },
+        {
+          "frage": "Schul + Tasche = ?",
+          "optionen": [
+            "die Schultasche",
+            "der Schultasche",
+            "das Schultasche"
+          ],
+          "loesung": "die Schultasche",
+          "tipp": "Zusammengesetzte Nomen bestehen aus zwei Wörtern. Das letzte Wort bestimmt den Artikel: die Tür → die Haustür."
+        },
+        {
+          "frage": "Fuß + Ball = ?",
+          "optionen": [
+            "der Fußball",
+            "die Fußball",
+            "das Fußball"
+          ],
+          "loesung": "der Fußball",
+          "tipp": "Zusammengesetzte Nomen bestehen aus zwei Wörtern. Das letzte Wort bestimmt den Artikel: die Tür → die Haustür."
+        },
+        {
+          "frage": "Hand + Tuch = ?",
+          "optionen": [
+            "das Handtuch",
+            "die Handtuch",
+            "der Handtuch"
+          ],
+          "loesung": "das Handtuch",
+          "tipp": "Zusammengesetzte Nomen bestehen aus zwei Wörtern. Das letzte Wort bestimmt den Artikel: die Tür → die Haustür."
+        },
+        {
+          "frage": "Welche zwei Wörter stecken in **Zahnbürste**?",
+          "optionen": [
+            "Zahn + Bürste",
+            "Zahl + Bürste",
+            "Zahn + Bier"
+          ],
+          "loesung": "Zahn + Bürste",
+          "tipp": "Zusammengesetzte Nomen bestehen aus zwei Wörtern. Das letzte Wort bestimmt den Artikel: die Tür → die Haustür."
+        },
+        {
+          "frage": "Welche zwei Wörter stecken in **Regenschirm**?",
+          "optionen": [
+            "Regen + Schirm",
+            "Regel + Schirm",
+            "Rege + Schirm"
+          ],
+          "loesung": "Regen + Schirm",
+          "tipp": "Zusammengesetzte Nomen bestehen aus zwei Wörtern. Das letzte Wort bestimmt den Artikel: die Tür → die Haustür."
+        },
+        {
+          "frage": "Welche zwei Wörter stecken in **Bilderbuch**?",
+          "optionen": [
+            "Bilder + Buch",
+            "Bild + Erbuch",
+            "Bilder + Bauch"
+          ],
+          "loesung": "Bilder + Buch",
+          "tipp": "Zusammengesetzte Nomen bestehen aus zwei Wörtern. Das letzte Wort bestimmt den Artikel: die Tür → die Haustür."
+        },
+        {
+          "frage": "Welche zwei Wörter stecken in **Feuerwehr**?",
+          "optionen": [
+            "Feuer + Wehr",
+            "Feuer + Weg",
+            "Feder + Wehr"
+          ],
+          "loesung": "Feuer + Wehr",
+          "tipp": "Zusammengesetzte Nomen bestehen aus zwei Wörtern. Das letzte Wort bestimmt den Artikel: die Tür → die Haustür."
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Wortfelder",
+      "beschreibung": "Wörter mit ähnlicher Bedeutung",
+      "beispiel": "sagen → rufen, flüstern",
+      "regel": "Zu einem Wortfeld gehören Wörter mit ähnlicher Bedeutung: sagen, rufen, flüstern, fragen, antworten.",
+      "aufgaben": [
+        {
+          "frage": "Welches Wort gehört zum Wortfeld **gehen**?",
+          "optionen": [
+            "schleichen",
+            "schreiben",
+            "schlafen"
+          ],
+          "loesung": "schleichen",
+          "tipp": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für gehen: laufen, rennen, schleichen, hüpfen."
+        },
+        {
+          "frage": "Welches Wort gehört zum Wortfeld **gehen**?",
+          "optionen": [
+            "rennen",
+            "rechnen",
+            "reden"
+          ],
+          "loesung": "rennen",
+          "tipp": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für gehen: laufen, rennen, schleichen, hüpfen."
+        },
+        {
+          "frage": "Welches Wort gehört zum Wortfeld **sagen**?",
+          "optionen": [
+            "flüstern",
+            "flitzen",
+            "fliegen"
+          ],
+          "loesung": "flüstern",
+          "tipp": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für gehen: laufen, rennen, schleichen, hüpfen."
+        },
+        {
+          "frage": "Welches Wort gehört zum Wortfeld **sagen**?",
+          "optionen": [
+            "rufen",
+            "rutschen",
+            "riechen"
+          ],
+          "loesung": "rufen",
+          "tipp": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für gehen: laufen, rennen, schleichen, hüpfen."
+        },
+        {
+          "frage": "Welches Wort gehört zum Wortfeld **sagen**?",
+          "optionen": [
+            "antworten",
+            "anziehen",
+            "anmalen"
+          ],
+          "loesung": "antworten",
+          "tipp": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für gehen: laufen, rennen, schleichen, hüpfen."
+        },
+        {
+          "frage": "Welches Wort gehört zum Wortfeld **sehen**?",
+          "optionen": [
+            "beobachten",
+            "bellen",
+            "bauen"
+          ],
+          "loesung": "beobachten",
+          "tipp": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für gehen: laufen, rennen, schleichen, hüpfen."
+        },
+        {
+          "frage": "Welches Wort gehört zum Wortfeld **sehen**?",
+          "optionen": [
+            "schauen",
+            "schaukeln",
+            "schütteln"
+          ],
+          "loesung": "schauen",
+          "tipp": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für gehen: laufen, rennen, schleichen, hüpfen."
+        },
+        {
+          "frage": "Welches Wort gehört zum Wortfeld **essen**?",
+          "optionen": [
+            "knabbern",
+            "klettern",
+            "kämmen"
+          ],
+          "loesung": "knabbern",
+          "tipp": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für gehen: laufen, rennen, schleichen, hüpfen."
+        },
+        {
+          "frage": "Welches Wort gehört zum Wortfeld **lachen**?",
+          "optionen": [
+            "kichern",
+            "kochen",
+            "kicken"
+          ],
+          "loesung": "kichern",
+          "tipp": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für gehen: laufen, rennen, schleichen, hüpfen."
+        },
+        {
+          "frage": "Welches Wort gehört **nicht** zum Wortfeld **gehen**?",
+          "optionen": [
+            "malen",
+            "hüpfen",
+            "spazieren"
+          ],
+          "loesung": "malen",
+          "tipp": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für gehen: laufen, rennen, schleichen, hüpfen."
+        },
+        {
+          "frage": "Welches Wort gehört **nicht** zum Wortfeld **sagen**?",
+          "optionen": [
+            "springen",
+            "fragen",
+            "erzählen"
+          ],
+          "loesung": "springen",
+          "tipp": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für gehen: laufen, rennen, schleichen, hüpfen."
+        },
+        {
+          "frage": "Welches Wort passt am besten? Die Maus ___ leise in ihr Loch.",
+          "optionen": [
+            "huscht",
+            "stampft",
+            "brüllt"
+          ],
+          "loesung": "huscht",
+          "tipp": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für gehen: laufen, rennen, schleichen, hüpfen."
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Vorsilben",
+      "beschreibung": "ab-, an-, auf-, aus-, ein-, mit-, vor-",
+      "beispiel": "vor + lesen → vorlesen",
+      "regel": "Vorsilben stehen vor dem Verb und ändern die Bedeutung: lesen → vorlesen, ablesen.",
+      "aufgaben": [
+        {
+          "frage": "Ich muss die Aufgabe von der Tafel ___schreiben.",
+          "optionen": [
+            "ab",
+            "an",
+            "mit"
+          ],
+          "loesung": "ab",
+          "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+        },
+        {
+          "frage": "Bitte mach das Licht ___.",
+          "optionen": [
+            "aus",
+            "ab",
+            "vor"
+          ],
+          "loesung": "aus",
+          "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+        },
+        {
+          "frage": "Der Zug fährt um acht Uhr ___.",
+          "optionen": [
+            "ab",
+            "mit",
+            "vor"
+          ],
+          "loesung": "ab",
+          "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+        },
+        {
+          "frage": "Kommst du ___ in den Park?",
+          "optionen": [
+            "mit",
+            "ab",
+            "aus"
+          ],
+          "loesung": "mit",
+          "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+        },
+        {
+          "frage": "Wir dürfen die Geschenke ___packen.",
+          "optionen": [
+            "aus",
+            "ab",
+            "vor"
+          ],
+          "loesung": "aus",
+          "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+        },
+        {
+          "frage": "Papa will mir eine Geschichte ___lesen.",
+          "optionen": [
+            "vor",
+            "ab",
+            "aus"
+          ],
+          "loesung": "vor",
+          "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+        },
+        {
+          "frage": "Zieh deine Jacke ___, es ist kalt.",
+          "optionen": [
+            "an",
+            "ab",
+            "vor"
+          ],
+          "loesung": "an",
+          "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+        },
+        {
+          "frage": "Wir gehen heute Obst ___kaufen.",
+          "optionen": [
+            "ein",
+            "ab",
+            "vor"
+          ],
+          "loesung": "ein",
+          "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+        },
+        {
+          "frage": "Ich muss mein Zimmer ___räumen.",
+          "optionen": [
+            "auf",
+            "an",
+            "mit"
+          ],
+          "loesung": "auf",
+          "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+        },
+        {
+          "frage": "Am Morgen muss ich früh ___stehen.",
+          "optionen": [
+            "auf",
+            "ab",
+            "mit"
+          ],
+          "loesung": "auf",
+          "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+        },
+        {
+          "frage": "Darf ich mit dir ___spielen?",
+          "optionen": [
+            "mit",
+            "ab",
+            "aus"
+          ],
+          "loesung": "mit",
+          "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+        },
+        {
+          "frage": "Der Hund soll draußen ___passen.",
+          "optionen": [
+            "auf",
+            "ab",
+            "vor"
+          ],
+          "loesung": "auf",
+          "tipp": "Setze jede Vorsilbe ein und lies den Satz leise. Welches Wort ergibt Sinn?"
+        }
+      ]
+    }
+  ]
+}

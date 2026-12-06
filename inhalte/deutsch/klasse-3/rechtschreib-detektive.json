@@ -1,0 +1,715 @@
+{
+  "klasse": 3,
+  "werkzeuge": {
+    "verlaengern": {
+      "name": "Verlängern",
+      "symbol": "Hund → Hunde",
+      "frage": "Endet das Wort mit d oder t, b oder p, g oder k?",
+      "regel": "Verlängere das Wort, zum Beispiel mit der Mehrzahl: Hund → die Hunde. Dann hörst du den Buchstaben deutlich."
+    },
+    "ableiten": {
+      "name": "Ableiten",
+      "symbol": "Hand → Hände",
+      "frage": "Geht es um ä oder e, äu oder eu?",
+      "regel": "Suche ein verwandtes Wort mit a oder au. Gibt es eins, schreibst du ä oder äu. Gibt es keins, schreibst du e oder eu."
+    },
+    "hinhoeren": {
+      "name": "Genau hinhören",
+      "symbol": "lang · kurz",
+      "frage": "Ein Mitlaut oder zwei? ie oder i? ck oder k? tz oder z?",
+      "regel": "Sprich langsam. Klingt der Selbstlaut kurz, folgen zwei Mitlaute: Ball, Katze, Jacke. Klingt er lang, folgt nur einer, oder du schreibst ie: Hase, Biene."
+    },
+    "artikel": {
+      "name": "Artikelprobe",
+      "symbol": "der · die · das",
+      "frage": "Groß oder klein am Wortanfang?",
+      "regel": "Kannst du der, die oder das davor setzen? Dann ist es ein Nomen und wird großgeschrieben."
+    }
+  },
+  "akten": [
+    {
+      "nummer": 1,
+      "name": "Verlängern",
+      "beschreibung": "d oder t? b oder p? g oder k?",
+      "werkzeug": "verlaengern",
+      "faelle": [
+        {
+          "text": "der Hun_",
+          "optionen": [
+            "d",
+            "t"
+          ],
+          "loesung": "d",
+          "probe": "die Hun▢e",
+          "beweis": "die Hunde"
+        },
+        {
+          "text": "das Kin_",
+          "optionen": [
+            "d",
+            "t"
+          ],
+          "loesung": "d",
+          "probe": "die Kin▢er",
+          "beweis": "die Kinder"
+        },
+        {
+          "text": "das Bil_",
+          "optionen": [
+            "d",
+            "t"
+          ],
+          "loesung": "d",
+          "probe": "die Bil▢er",
+          "beweis": "die Bilder"
+        },
+        {
+          "text": "der Wal_",
+          "optionen": [
+            "d",
+            "t"
+          ],
+          "loesung": "d",
+          "probe": "die Wäl▢er",
+          "beweis": "die Wälder"
+        },
+        {
+          "text": "das Ra_",
+          "optionen": [
+            "d",
+            "t"
+          ],
+          "loesung": "d",
+          "probe": "die Rä▢er",
+          "beweis": "die Räder"
+        },
+        {
+          "text": "das Bro_",
+          "optionen": [
+            "d",
+            "t"
+          ],
+          "loesung": "t",
+          "probe": "die Bro▢e",
+          "beweis": "die Brote"
+        },
+        {
+          "text": "der Hu_",
+          "optionen": [
+            "d",
+            "t"
+          ],
+          "loesung": "t",
+          "probe": "die Hü▢e",
+          "beweis": "die Hüte"
+        },
+        {
+          "text": "das Zel_",
+          "optionen": [
+            "d",
+            "t"
+          ],
+          "loesung": "t",
+          "probe": "die Zel▢e",
+          "beweis": "die Zelte"
+        },
+        {
+          "text": "der Kor_",
+          "optionen": [
+            "b",
+            "p"
+          ],
+          "loesung": "b",
+          "probe": "die Kör▢e",
+          "beweis": "die Körbe"
+        },
+        {
+          "text": "das Sie_",
+          "optionen": [
+            "b",
+            "p"
+          ],
+          "loesung": "b",
+          "probe": "die Sie▢e",
+          "beweis": "die Siebe"
+        },
+        {
+          "text": "gel_",
+          "optionen": [
+            "b",
+            "p"
+          ],
+          "loesung": "b",
+          "probe": "die gel▢e Blume",
+          "beweis": "die gelbe Blume"
+        },
+        {
+          "text": "der Zwer_",
+          "optionen": [
+            "g",
+            "k"
+          ],
+          "loesung": "g",
+          "probe": "die Zwer▢e",
+          "beweis": "die Zwerge"
+        },
+        {
+          "text": "der Ber_",
+          "optionen": [
+            "g",
+            "k"
+          ],
+          "loesung": "g",
+          "probe": "die Ber▢e",
+          "beweis": "die Berge"
+        },
+        {
+          "text": "der Zu_",
+          "optionen": [
+            "g",
+            "k"
+          ],
+          "loesung": "g",
+          "probe": "die Zü▢e",
+          "beweis": "die Züge"
+        },
+        {
+          "text": "der We_",
+          "optionen": [
+            "g",
+            "k"
+          ],
+          "loesung": "g",
+          "probe": "die We▢e",
+          "beweis": "die Wege"
+        },
+        {
+          "text": "kran_",
+          "optionen": [
+            "g",
+            "k"
+          ],
+          "loesung": "k",
+          "probe": "das kran▢e Kind",
+          "beweis": "das kranke Kind"
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Ableiten",
+      "beschreibung": "ä oder e? äu oder eu?",
+      "werkzeug": "ableiten",
+      "faelle": [
+        {
+          "text": "die H_nde",
+          "optionen": [
+            "ä",
+            "e"
+          ],
+          "loesung": "ä",
+          "probe": "verwandt: die Hand",
+          "beweis": "die Hand"
+        },
+        {
+          "text": "die B_lle",
+          "optionen": [
+            "ä",
+            "e"
+          ],
+          "loesung": "ä",
+          "probe": "verwandt: der Ball",
+          "beweis": "der Ball"
+        },
+        {
+          "text": "die Gl_ser",
+          "optionen": [
+            "ä",
+            "e"
+          ],
+          "loesung": "ä",
+          "probe": "verwandt: das Glas",
+          "beweis": "das Glas"
+        },
+        {
+          "text": "die R_der",
+          "optionen": [
+            "ä",
+            "e"
+          ],
+          "loesung": "ä",
+          "probe": "verwandt: das Rad",
+          "beweis": "das Rad"
+        },
+        {
+          "text": "die St_dte",
+          "optionen": [
+            "ä",
+            "e"
+          ],
+          "loesung": "ä",
+          "probe": "verwandt: die Stadt",
+          "beweis": "die Stadt"
+        },
+        {
+          "text": "k_lter",
+          "optionen": [
+            "ä",
+            "e"
+          ],
+          "loesung": "ä",
+          "probe": "verwandt: kalt",
+          "beweis": "kalt"
+        },
+        {
+          "text": "die Z_hne",
+          "optionen": [
+            "ä",
+            "e"
+          ],
+          "loesung": "ä",
+          "probe": "verwandt: der Zahn",
+          "beweis": "der Zahn"
+        },
+        {
+          "text": "das B_tt",
+          "optionen": [
+            "ä",
+            "e"
+          ],
+          "loesung": "e",
+          "probe": "Gibt es ein verwandtes Wort mit a? Nein.",
+          "beweis": "kein Wort mit a"
+        },
+        {
+          "text": "die W_lt",
+          "optionen": [
+            "ä",
+            "e"
+          ],
+          "loesung": "e",
+          "probe": "Gibt es ein verwandtes Wort mit a? Nein.",
+          "beweis": "kein Wort mit a"
+        },
+        {
+          "text": "der H_lm",
+          "optionen": [
+            "ä",
+            "e"
+          ],
+          "loesung": "e",
+          "probe": "Gibt es ein verwandtes Wort mit a? Nein.",
+          "beweis": "kein Wort mit a"
+        },
+        {
+          "text": "die B_ume",
+          "optionen": [
+            "äu",
+            "eu"
+          ],
+          "loesung": "äu",
+          "probe": "verwandt: der Baum",
+          "beweis": "der Baum"
+        },
+        {
+          "text": "die M_use",
+          "optionen": [
+            "äu",
+            "eu"
+          ],
+          "loesung": "äu",
+          "probe": "verwandt: die Maus",
+          "beweis": "die Maus"
+        },
+        {
+          "text": "die H_user",
+          "optionen": [
+            "äu",
+            "eu"
+          ],
+          "loesung": "äu",
+          "probe": "verwandt: das Haus",
+          "beweis": "das Haus"
+        },
+        {
+          "text": "h_te",
+          "optionen": [
+            "äu",
+            "eu"
+          ],
+          "loesung": "eu",
+          "probe": "Gibt es ein verwandtes Wort mit au? Nein.",
+          "beweis": "kein Wort mit au"
+        },
+        {
+          "text": "das F_er",
+          "optionen": [
+            "äu",
+            "eu"
+          ],
+          "loesung": "eu",
+          "probe": "Gibt es ein verwandtes Wort mit au? Nein.",
+          "beweis": "kein Wort mit au"
+        },
+        {
+          "text": "die L_te",
+          "optionen": [
+            "äu",
+            "eu"
+          ],
+          "loesung": "eu",
+          "probe": "Gibt es ein verwandtes Wort mit au? Nein.",
+          "beweis": "kein Wort mit au"
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Genau hinhören",
+      "beschreibung": "kurz oder lang? l oder ll? ie oder i?",
+      "werkzeug": "hinhoeren",
+      "faelle": [
+        {
+          "text": "der Ba_",
+          "optionen": [
+            "l",
+            "ll"
+          ],
+          "loesung": "ll",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz.",
+          "beweis": "kurz"
+        },
+        {
+          "text": "die So_e",
+          "optionen": [
+            "n",
+            "nn"
+          ],
+          "loesung": "nn",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz.",
+          "beweis": "kurz"
+        },
+        {
+          "text": "die Ta_e",
+          "optionen": [
+            "s",
+            "ss"
+          ],
+          "loesung": "ss",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz.",
+          "beweis": "kurz"
+        },
+        {
+          "text": "die Mu_er",
+          "optionen": [
+            "t",
+            "tt"
+          ],
+          "loesung": "tt",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz.",
+          "beweis": "kurz"
+        },
+        {
+          "text": "schwi_en",
+          "optionen": [
+            "m",
+            "mm"
+          ],
+          "loesung": "mm",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz.",
+          "beweis": "kurz"
+        },
+        {
+          "text": "der Te_er",
+          "optionen": [
+            "l",
+            "ll"
+          ],
+          "loesung": "ll",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz.",
+          "beweis": "kurz"
+        },
+        {
+          "text": "die Ha_e",
+          "optionen": [
+            "s",
+            "ss"
+          ],
+          "loesung": "s",
+          "probe": "Sprich langsam: Der Selbstlaut klingt lang.",
+          "beweis": "lang"
+        },
+        {
+          "text": "der Ho_ig",
+          "optionen": [
+            "n",
+            "nn"
+          ],
+          "loesung": "n",
+          "probe": "Sprich langsam: Der Selbstlaut klingt lang.",
+          "beweis": "lang"
+        },
+        {
+          "text": "die Bri_e",
+          "optionen": [
+            "l",
+            "ll"
+          ],
+          "loesung": "ll",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz.",
+          "beweis": "kurz"
+        },
+        {
+          "text": "die B_ne",
+          "optionen": [
+            "ie",
+            "i"
+          ],
+          "loesung": "ie",
+          "probe": "Sprich langsam: Der Selbstlaut klingt lang.",
+          "beweis": "lang"
+        },
+        {
+          "text": "der Br_f",
+          "optionen": [
+            "ie",
+            "i"
+          ],
+          "loesung": "ie",
+          "probe": "Sprich langsam: Der Selbstlaut klingt lang.",
+          "beweis": "lang"
+        },
+        {
+          "text": "das K_nd",
+          "optionen": [
+            "ie",
+            "i"
+          ],
+          "loesung": "i",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz.",
+          "beweis": "kurz"
+        },
+        {
+          "text": "sp_len",
+          "optionen": [
+            "ie",
+            "i"
+          ],
+          "loesung": "ie",
+          "probe": "Sprich langsam: Der Selbstlaut klingt lang.",
+          "beweis": "lang"
+        },
+        {
+          "text": "der F_sch",
+          "optionen": [
+            "ie",
+            "i"
+          ],
+          "loesung": "i",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz.",
+          "beweis": "kurz"
+        },
+        {
+          "text": "die Ja_e",
+          "optionen": [
+            "k",
+            "ck"
+          ],
+          "loesung": "ck",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz. Dann schreibst du ck.",
+          "beweis": "kurz"
+        },
+        {
+          "text": "der Rü_en",
+          "optionen": [
+            "k",
+            "ck"
+          ],
+          "loesung": "ck",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz. Dann schreibst du ck.",
+          "beweis": "kurz"
+        },
+        {
+          "text": "die Ka_e",
+          "optionen": [
+            "z",
+            "tz"
+          ],
+          "loesung": "tz",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz. Dann schreibst du tz.",
+          "beweis": "kurz"
+        },
+        {
+          "text": "die Hi_e",
+          "optionen": [
+            "z",
+            "tz"
+          ],
+          "loesung": "tz",
+          "probe": "Sprich langsam: Der Selbstlaut klingt kurz. Dann schreibst du tz.",
+          "beweis": "kurz"
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Groß oder klein",
+      "beschreibung": "Die Artikelprobe hilft",
+      "werkzeug": "artikel",
+      "faelle": [
+        {
+          "text": "Der _und bellt.",
+          "optionen": [
+            "H",
+            "h"
+          ],
+          "loesung": "H",
+          "probe": "der Hund: Ein Artikel passt davor.",
+          "beweis": "der Hund"
+        },
+        {
+          "text": "Wir _pielen im Hof.",
+          "optionen": [
+            "S",
+            "s"
+          ],
+          "loesung": "s",
+          "probe": "der spielen? Das passt nicht.",
+          "beweis": "kein Artikel"
+        },
+        {
+          "text": "Mein _ahrrad ist neu.",
+          "optionen": [
+            "F",
+            "f"
+          ],
+          "loesung": "F",
+          "probe": "das Fahrrad: Ein Artikel passt davor.",
+          "beweis": "das Fahrrad"
+        },
+        {
+          "text": "Die Blume ist _elb.",
+          "optionen": [
+            "G",
+            "g"
+          ],
+          "loesung": "g",
+          "probe": "die gelb? Das passt nicht.",
+          "beweis": "kein Artikel"
+        },
+        {
+          "text": "Ich esse einen _pfel.",
+          "optionen": [
+            "A",
+            "a"
+          ],
+          "loesung": "A",
+          "probe": "der Apfel: Ein Artikel passt davor.",
+          "beweis": "der Apfel"
+        },
+        {
+          "text": "Lena _alt ein Bild.",
+          "optionen": [
+            "M",
+            "m"
+          ],
+          "loesung": "m",
+          "probe": "die malt? Das passt nicht.",
+          "beweis": "kein Artikel"
+        },
+        {
+          "text": "Im _arten blühen Tulpen.",
+          "optionen": [
+            "G",
+            "g"
+          ],
+          "loesung": "G",
+          "probe": "der Garten: Ein Artikel passt davor.",
+          "beweis": "der Garten"
+        },
+        {
+          "text": "Der Tee ist _eiß.",
+          "optionen": [
+            "H",
+            "h"
+          ],
+          "loesung": "h",
+          "probe": "der heiß? Das passt nicht.",
+          "beweis": "kein Artikel"
+        },
+        {
+          "text": "Die _ehrerin lacht.",
+          "optionen": [
+            "L",
+            "l"
+          ],
+          "loesung": "L",
+          "probe": "die Lehrerin: Ein Artikel passt davor.",
+          "beweis": "die Lehrerin"
+        },
+        {
+          "text": "Wir _ingen ein Lied.",
+          "optionen": [
+            "S",
+            "s"
+          ],
+          "loesung": "s",
+          "probe": "die singen? Das passt nicht.",
+          "beweis": "kein Artikel"
+        },
+        {
+          "text": "Meine _chwester ist sieben.",
+          "optionen": [
+            "S",
+            "s"
+          ],
+          "loesung": "S",
+          "probe": "die Schwester: Ein Artikel passt davor.",
+          "beweis": "die Schwester"
+        },
+        {
+          "text": "Das Eis ist _alt.",
+          "optionen": [
+            "K",
+            "k"
+          ],
+          "loesung": "k",
+          "probe": "das kalt? Das passt nicht.",
+          "beweis": "kein Artikel"
+        },
+        {
+          "text": "Oma hat einen _und.",
+          "optionen": [
+            "H",
+            "h"
+          ],
+          "loesung": "H",
+          "probe": "der Hund: Ein Artikel passt davor.",
+          "beweis": "der Hund"
+        },
+        {
+          "text": "Am Abend _esen wir.",
+          "optionen": [
+            "L",
+            "l"
+          ],
+          "loesung": "l",
+          "probe": "der lesen? Das passt hier nicht.",
+          "beweis": "kein Artikel"
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Großer Fall: gemischt",
+      "beschreibung": "Wähle selbst das richtige Werkzeug",
+      "gemischt": true,
+      "proRunde": 10,
+      "faelle": []
+    }
+  ],
+  "proRunde": 8,
+  "arbeitsblatt": {
+    "anzahl": 12
+  }
+}

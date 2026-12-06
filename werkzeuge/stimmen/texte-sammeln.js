@@ -21,7 +21,7 @@ const RUNDE_SPIELE = [
   ["daten-zoo", "fragen", "de"], ["formen-baustelle", "fragen", "de"], ["forscher-station", "fragen", "de"],
   ["groessen-markt", "fragen", "de"], ["karten-kompass", "fragen", "de"], ["kinder-rat", "fragen", "de"],
   ["satzglieder-zug", "fragen", "de"], ["strom-werkstatt", "fragen", "de"], ["wortfamilien-garten", "fragen", "de"],
-  ["zahlen-tresor", "fragen", "de"], ["zeitleiste", "fragen", "de"], ["hoer-rallye", "text", "de", "alle"],
+  ["zahlen-tresor", "fragen", "de"], ["zeitleiste", "fragen", "de"], ["abc-buecherei", "fragen", "de"], ["hoer-rallye", "text", "de", "alle"],
   ["listen-and-click", "sagen", "en"], ["word-wizard", "englisch", "en"], ["sentence-builder", "satz", "en"]
 ];
 const RUNDEN = 300;      // Runden pro Durchgang

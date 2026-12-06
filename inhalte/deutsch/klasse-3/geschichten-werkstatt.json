@@ -1,0 +1,289 @@
+{
+  "klasse": 3,
+  "raeume": [
+    {
+      "nummer": 1,
+      "typ": "reihenfolge",
+      "name": "Geschichten ordnen",
+      "beschreibung": "Bringe die Sätze in die richtige Reihenfolge.",
+      "tipp": "Am Anfang steht, wer, wann und wo. Achte auf Wörter wie zuerst, dann, danach und am Ende.",
+      "proRunde": 3,
+      "aufgaben": [
+        {
+          "titel": "Der Ausflug in den Zoo",
+          "saetze": [
+            "Am Montag fährt die Klasse 3a mit dem Bus in den Zoo.",
+            "Zuerst schauen sich die Kinder die Affen an.",
+            "Danach dürfen sie die Ziegen im Streichelzoo füttern.",
+            "Am Ende sind alle müde und fahren glücklich nach Hause."
+          ]
+        },
+        {
+          "titel": "Der Kuchen für Oma",
+          "saetze": [
+            "Heute hat Oma Geburtstag, deshalb backen Lina und Papa einen Kuchen.",
+            "Zuerst rühren sie Mehl, Zucker, Eier und Butter zusammen.",
+            "Dann kommt der Teig für eine Stunde in den Ofen.",
+            "Am Nachmittag freut sich Oma über den leckeren Kuchen."
+          ]
+        },
+        {
+          "titel": "Der kleine Hund",
+          "saetze": [
+            "Auf dem Heimweg sieht Emil einen kleinen Hund ohne Besitzer.",
+            "Der Hund sieht traurig aus und zittert.",
+            "Emil liest auf dem Halsband eine Telefonnummer und ruft mit Mama dort an.",
+            "Bald kommt eine Frau und umarmt ihren Hund ganz fest."
+          ]
+        },
+        {
+          "titel": "Der Schneetag",
+          "saetze": [
+            "Als Sara am Morgen aus dem Fenster schaut, ist alles weiß.",
+            "Schnell zieht sie ihre Jacke, Mütze und Handschuhe an.",
+            "Draußen baut sie mit ihrem Bruder eine Schneeburg.",
+            "Am Abend trinken beide einen warmen Kakao."
+          ]
+        },
+        {
+          "titel": "Das Fußballspiel",
+          "saetze": [
+            "Am Samstag spielt Tom mit seiner Mannschaft Fußball.",
+            "Kurz vor Schluss steht es noch null zu null.",
+            "Da schießt Tom den Ball genau ins Tor.",
+            "Nach dem Spiel feiern alle Kinder den Sieg."
+          ]
+        },
+        {
+          "titel": "Die Sonnenblume",
+          "saetze": [
+            "Im Frühling steckt Ela einen Sonnenblumenkern in die Erde.",
+            "Jeden Tag gießt sie die Stelle mit Wasser.",
+            "Nach einigen Wochen wächst ein grüner Stängel aus der Erde.",
+            "Im Sommer ist die Sonnenblume größer als Ela."
+          ]
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "typ": "rede",
+      "symbol": ". ? !",
+      "name": "Satzzeichen am Ende",
+      "beschreibung": "Punkt, Fragezeichen oder Ausrufezeichen?",
+      "tipp": "Erzählsatz: Punkt. Fragesatz: Fragezeichen. Ausruf, Befehl oder starkes Gefühl: Ausrufezeichen.",
+      "proRunde": 6,
+      "zeichen": [
+        ".",
+        "?",
+        "!"
+      ],
+      "aufgaben": [
+        {
+          "satz": "Heute scheint die Sonne{.}"
+        },
+        {
+          "satz": "Wie spät ist es{?}"
+        },
+        {
+          "satz": "Hilfe, ich falle{!}"
+        },
+        {
+          "satz": "Hast du einen Bleistift für mich{?}"
+        },
+        {
+          "satz": "Wir gehen in den Park{.}"
+        },
+        {
+          "satz": "Pass auf, das Auto{!}"
+        },
+        {
+          "satz": "Wo wohnst du{?}"
+        },
+        {
+          "satz": "Meine Katze heißt Mimi{.}"
+        },
+        {
+          "satz": "Komm sofort her{!}"
+        },
+        {
+          "satz": "Magst du Erdbeeren{?}"
+        },
+        {
+          "satz": "Der Bus kommt um acht Uhr{.}"
+        },
+        {
+          "satz": "Was für eine tolle Überraschung{!}"
+        },
+        {
+          "satz": "Warum ist der Himmel blau{?}"
+        },
+        {
+          "satz": "Ich lese gerne Comics{.}"
+        }
+      ],
+      "blattAufgabe": {
+        "text": "Schreibe drei eigene Sätze: einen Erzählsatz, einen Fragesatz und einen Ausrufesatz.",
+        "loesung": "Eigene Lösung, z. B.: Ich spiele Fußball. Spielst du mit? Super, ein Tor!"
+      }
+    },
+    {
+      "nummer": 3,
+      "typ": "rede",
+      "name": "Wörtliche Rede",
+      "beschreibung": "Setze Doppelpunkt und Anführungszeichen.",
+      "tipp": "Nach dem Begleitsatz kommt ein Doppelpunkt. Was jemand sagt, steht in Anführungszeichen: Tim sagt: „Hallo.“ Unten fangen sie an, oben hören sie auf.",
+      "proRunde": 6,
+      "zeichen": [
+        "„",
+        "“",
+        ":",
+        ".",
+        "!",
+        "?"
+      ],
+      "aufgaben": [
+        {
+          "satz": "Mia sagt{:} {„}Ich habe Hunger{.}{“}"
+        },
+        {
+          "satz": "Tim fragt{:} {„}Spielst du mit mir{?}{“}"
+        },
+        {
+          "satz": "Mama ruft{:} {„}Das Essen ist fertig{!}{“}"
+        },
+        {
+          "satz": "Opa erzählt{:} {„}Früher hatten wir kein Handy{.}{“}"
+        },
+        {
+          "satz": "Lena fragt{:} {„}Wo ist mein Ball{?}{“}"
+        },
+        {
+          "satz": "Der Lehrer sagt{:} {„}Schlagt eure Hefte auf{.}{“}"
+        },
+        {
+          "satz": "Ben ruft{:} {„}Ich habe gewonnen{!}{“}"
+        },
+        {
+          "satz": "Ali fragt{:} {„}Kommst du heute zu mir{?}{“}"
+        },
+        {
+          "satz": "Die Ärztin sagt{:} {„}Du bist bald wieder gesund{.}{“}"
+        },
+        {
+          "satz": "Paula ruft{:} {„}Vorsicht, der Hund{!}{“}"
+        }
+      ],
+      "blattAufgabe": {
+        "text": "Schreibe zwei eigene Sätze mit wörtlicher Rede. Der Begleitsatz steht vorne.",
+        "loesung": "Eigene Lösung, z. B.: Mama sagt: „Räum bitte dein Zimmer auf.“"
+      }
+    },
+    {
+      "nummer": 4,
+      "typ": "woerter",
+      "name": "Treffende Wörter",
+      "beschreibung": "Ersetze das langweilige Wort durch ein besseres.",
+      "tipp": "Lies den ganzen Satz. Welches Wort passt genau zu dem, was passiert?",
+      "proRunde": 6,
+      "aufgaben": [
+        {
+          "satz": "Der Hund [macht] laut: Wau, wau!",
+          "optionen": [
+            "bellt",
+            "miaut",
+            "singt"
+          ]
+        },
+        {
+          "satz": "Die Kinder [gehen] schnell zum Bus, weil er gleich abfährt.",
+          "optionen": [
+            "rennen",
+            "schleichen",
+            "kriechen"
+          ]
+        },
+        {
+          "satz": "„Psst, das Baby schläft“, [sagt] Mama leise.",
+          "optionen": [
+            "flüstert",
+            "brüllt",
+            "lacht"
+          ]
+        },
+        {
+          "satz": "Ich [mache] ein schönes Bild mit Wasserfarben.",
+          "optionen": [
+            "male",
+            "koche",
+            "rechne"
+          ]
+        },
+        {
+          "satz": "Die Schnecke [geht] ganz langsam über den Weg.",
+          "optionen": [
+            "kriecht",
+            "springt",
+            "fliegt"
+          ]
+        },
+        {
+          "satz": "Der Vogel [geht] hoch in den Himmel.",
+          "optionen": [
+            "fliegt",
+            "schwimmt",
+            "kriecht"
+          ]
+        },
+        {
+          "satz": "Papa [macht] eine Suppe für alle.",
+          "optionen": [
+            "kocht",
+            "malt",
+            "baut"
+          ]
+        },
+        {
+          "satz": "„Hurra, Ferien!“, [sagt] Tim fröhlich.",
+          "optionen": [
+            "jubelt",
+            "flüstert",
+            "weint"
+          ]
+        },
+        {
+          "satz": "Die Katze [geht] leise an die Maus heran.",
+          "optionen": [
+            "schleicht",
+            "rennt",
+            "stolpert"
+          ]
+        },
+        {
+          "satz": "Lisa [macht] einen Turm aus Bausteinen.",
+          "optionen": [
+            "baut",
+            "kocht",
+            "schreibt"
+          ]
+        },
+        {
+          "satz": "Der Frosch [geht] in den Teich.",
+          "optionen": [
+            "hüpft",
+            "kriecht",
+            "fliegt"
+          ]
+        },
+        {
+          "satz": "„Wo ist mein Buch?“, [sagt] Ben.",
+          "optionen": [
+            "fragt",
+            "antwortet",
+            "singt"
+          ]
+        }
+      ]
+    }
+  ]
+}

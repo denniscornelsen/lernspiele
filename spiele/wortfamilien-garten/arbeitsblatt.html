@@ -33,10 +33,13 @@
           const aufgaben = K.auswahl(stufe.aufgaben, 10, zufall).map(function (a) {
             return Object.assign({}, a, { optionen: K.mischen(a.optionen, zufall) });
           });
-          return '<p class="regel">' + REGELN[stufe.nummer] + "</p>" +
+          // Merksatz und Sammelaufgabe können in den Inhalten stehen, sonst wie in Klasse 4
+          const regel = stufe.regel || REGELN[stufe.nummer] || "";
+          const sammeln = Object.assign({ wort: "spielen", loesung: "z. B. Spieler, Spielplatz, Spielzeug, verspielt, Spielerin, abspielen" }, d.blattSammeln || {});
+          return '<p class="regel">' + K.escape(regel) + "</p>" +
             K.blattAufgaben(aufgaben, loesung, "Kreuze das richtige Wort oder die richtige Silbe an.") +
-            '<section class="aufgabe"><h2><span class="nr">2</span>Sammle Wörter aus der Wortfamilie <strong>spielen</strong>.</h2>' +
-            (loesung ? '<p class="loesung-text">z. B. Spieler, Spielplatz, Spielzeug, verspielt, Spielerin, abspielen</p>'
+            '<section class="aufgabe"><h2><span class="nr">2</span>Sammle Wörter aus der Wortfamilie <strong>' + K.escape(sammeln.wort) + "</strong>.</h2>" +
+            (loesung ? '<p class="loesung-text">' + K.escape(sammeln.loesung) + "</p>"
               : '<div class="schreib-linien"><div></div><div></div></div>') + "</section>";
         }
       });

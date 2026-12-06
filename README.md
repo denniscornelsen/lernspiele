@@ -1,20 +1,22 @@
 # Knobelkiste
 
 Lernspiele für die Grundschule, direkt im Browser. Ohne Installation, ohne Anmeldung, ohne Werbung.
-Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Klasse 4 (Kernlehrplan NRW): Deutsch, Mathe, Sachunterricht und Englisch.
+Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Klasse 4 (Kernlehrplan NRW) ist fertig: Deutsch, Mathe, Sachunterricht und Englisch.
+Klasse 3 kommt Fach für Fach dazu, mit denselben Spielen und einfacheren Inhalten.
 
 ## Spiele
 
 | Spiel | Fach | Bereich | Klassen | Arbeitsblatt |
 | --- | --- | --- | --- | --- |
-| Wortarten-Fabrik | Deutsch | Sprache untersuchen | 4 | ja, mit Lösungsblatt |
-| Lese-Expedition | Deutsch | Lesen | 4 | ja, mit Lösungsblatt |
-| Geschichten-Werkstatt | Deutsch | Schreiben | 4 | ja, mit Lösungsblatt |
-| Rechtschreib-Detektive | Deutsch | Schreiben (Rechtschreibung) | 4 | ja, mit Lösungsblatt |
-| Zeitmaschine | Deutsch | Sprache untersuchen (Zeitformen) | 4 | ja, mit Lösungsblatt |
-| Satzglieder-Zug | Deutsch | Sprache untersuchen (Satzglieder) | 4 | ja, mit Lösungsblatt |
-| Wortfamilien-Garten | Deutsch | Schreiben (Wortbausteine) | 4 | ja, mit Lösungsblatt |
-| Hör-Rallye | Deutsch | Sprechen und Zuhören | 4 | ja, Partnerblatt mit Lösungsblatt |
+| Wortarten-Fabrik | Deutsch | Sprache untersuchen | 3, 4 | ja, mit Lösungsblatt |
+| Lese-Expedition | Deutsch | Lesen | 3, 4 | ja, mit Lösungsblatt |
+| Geschichten-Werkstatt | Deutsch | Schreiben | 3, 4 | ja, mit Lösungsblatt |
+| Rechtschreib-Detektive | Deutsch | Schreiben (Rechtschreibung) | 3, 4 | ja, mit Lösungsblatt |
+| Zeitmaschine | Deutsch | Sprache untersuchen (Zeitformen) | 3, 4 | ja, mit Lösungsblatt |
+| Satzglieder-Zug | Deutsch | Sprache untersuchen (Satzglieder) | 3, 4 | ja, mit Lösungsblatt |
+| Wortfamilien-Garten | Deutsch | Schreiben (Wortbausteine) | 3, 4 | ja, mit Lösungsblatt |
+| Hör-Rallye | Deutsch | Sprechen und Zuhören | 3, 4 | ja, Partnerblatt mit Lösungsblatt |
+| ABC-Bücherei | Deutsch | Lesen (Nachschlagen im Wörterbuch) | 3 | ja, mit Lösungsblatt |
 | Zahlen-Tresor | Mathe | Zahlen und Operationen (bis 1 Million) | 4 | ja, mit Lösungsblatt |
 | Rechen-Labor | Mathe | Zahlen und Operationen (schriftlich rechnen) | 4 | ja, Rechenkästchen mit Lösungsblatt |
 | Formen-Baustelle | Mathe | Raum und Form | 4 | ja, mit Lösungsblatt |
@@ -85,6 +87,21 @@ In `frage` wird `**so**` fett und `[so]` farbig markiert. `tipp` erscheint nach 
 - Hör-Rallye (`hoer-rallye.json`): Farben, Formen (mit `geschlecht` m oder n für den richtigen Artikel) und Etappen.
   Die Aufträge baut das Spiel selbst. Es liest sie mit der Vorlesestimme des Browsers vor. Gibt es keine deutsche
   Stimme, steht der Auftrag als Text da. Das Arbeitsblatt ist für zwei Kinder: eins liest die Ansagekarte vor, eins malt.
+
+### Klasse 3
+
+Die Inhalte für Klasse 3 liegen in `inhalte/<fach>/klasse-3/`. Die Spiele sind dieselben wie in Klasse 4, nur mit
+leichteren Wörtern, kürzeren Texten und weniger Stufen. Einige Texte, die in Klasse 4 fest im Spiel standen, kann eine
+Klasse jetzt selbst festlegen:
+
+- Zeitmaschine: `zeiten` (welche Zeitformen oben leuchten, Klasse 3 ohne Futur) und `blatt` (`regel`, `schreibaufgabe`, `schreibLoesung`).
+- Satzglieder-Zug: `blatt` (`regel`, `bestimmen`, `umstellSatz`, `umstellLoesung`). Satzglieder, nach denen nicht gefragt
+  wird, haben die Rolle `X`.
+- Wortfamilien-Garten: `regel` je Stufe und `blattSammeln` (`wort`, `loesung`).
+- Geschichten-Werkstatt: `symbol` und `blattAufgabe` (`text`, `loesung`) je Raum. So gibt es in Klasse 3 einen Raum
+  „Satzzeichen am Ende“ (Punkt, Fragezeichen, Ausrufezeichen), der wie die wörtliche Rede funktioniert.
+- ABC-Bücherei (nur Klasse 3, `abc-buecherei.json`): `woerter` ist die Liste zum Sortieren, `grundformen` die Wörter zum
+  Nachschlagen (`wort`, `grundform`, `falsch`). Die Aufgaben zum Abc baut das Spiel selbst.
 
 ### Mathe
 

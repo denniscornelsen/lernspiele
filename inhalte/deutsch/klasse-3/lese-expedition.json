@@ -1,0 +1,293 @@
+{
+  "klasse": 3,
+  "stationen": [
+    {
+      "nummer": 1,
+      "ort": "Wald",
+      "titel": "Das Eichhörnchen",
+      "art": "Sachtext",
+      "absaetze": [
+        "Das Eichhörnchen lebt im Wald und in großen Parks. Es hat ein rotbraunes Fell und einen langen, buschigen Schwanz. Mit seinen scharfen Krallen kann es sehr gut klettern.",
+        "Eichhörnchen fressen gerne Nüsse, Samen und Beeren. Im Herbst sammeln sie Vorräte und verstecken sie in der Erde. Manche Verstecke finden sie nicht wieder. Dann wächst dort im Frühling ein neuer Baum.",
+        "Das Eichhörnchen baut sich ein rundes Nest aus Zweigen und Moos. Dieses Nest heißt Kobel. Im Winter schläft es viel, aber es hält keinen richtigen Winterschlaf."
+      ],
+      "fragen": [
+        {
+          "typ": "auswahl",
+          "frage": "Wo lebt das Eichhörnchen?",
+          "antworten": [
+            "Im Wald und in Parks",
+            "Im Wasser",
+            "In der Wüste"
+          ],
+          "richtig": 0,
+          "absatz": 0
+        },
+        {
+          "typ": "auswahl",
+          "frage": "Was sammelt das Eichhörnchen im Herbst?",
+          "antworten": [
+            "Steine",
+            "Vorräte wie Nüsse",
+            "Blätter für sein Bett"
+          ],
+          "richtig": 1,
+          "absatz": 1
+        },
+        {
+          "typ": "richtigfalsch",
+          "aussage": "Das Eichhörnchen hält einen richtigen Winterschlaf.",
+          "richtig": false,
+          "absatz": 2
+        },
+        {
+          "typ": "finden",
+          "auftrag": "Finde den Satz, der sagt, wie das Nest heißt.",
+          "loesung": "Dieses Nest heißt Kobel",
+          "absatz": 2
+        }
+      ],
+      "schreibaufgabe": "Was frisst das Eichhörnchen? Schreibe einen Satz."
+    },
+    {
+      "nummer": 2,
+      "ort": "Fluss",
+      "titel": "Das Floß",
+      "art": "Geschichte",
+      "absaetze": [
+        "Ben und Ayla spielen am Fluss. Sie haben aus Ästen und Schnur ein kleines Floß gebaut. Vorsichtig setzen sie es auf das Wasser.",
+        "Das Floß schwimmt! Doch plötzlich zieht die Strömung es weg. „Halt!“, ruft Ayla. Die beiden laufen am Ufer entlang hinterher.",
+        "An einer Biegung bleibt das Floß an einem Stein hängen. Ben holt es mit einem langen Stock heraus. Die Kinder lachen. Nächstes Mal binden sie eine Schnur daran fest."
+      ],
+      "fragen": [
+        {
+          "typ": "auswahl",
+          "frage": "Woraus haben die Kinder das Floß gebaut?",
+          "antworten": [
+            "Aus Papier",
+            "Aus Ästen und Schnur",
+            "Aus Plastikflaschen"
+          ],
+          "richtig": 1,
+          "absatz": 0
+        },
+        {
+          "typ": "auswahl",
+          "frage": "Was passiert, als das Floß schwimmt?",
+          "antworten": [
+            "Es geht unter.",
+            "Die Strömung zieht es weg.",
+            "Ein Vogel setzt sich darauf."
+          ],
+          "richtig": 1,
+          "absatz": 1
+        },
+        {
+          "typ": "richtigfalsch",
+          "aussage": "Ben holt das Floß mit einem langen Stock heraus.",
+          "richtig": true,
+          "absatz": 2
+        },
+        {
+          "typ": "finden",
+          "auftrag": "Finde den Satz, der sagt, was die Kinder nächstes Mal anders machen.",
+          "loesung": "Nächstes Mal binden sie eine Schnur daran fest",
+          "absatz": 2
+        }
+      ],
+      "schreibaufgabe": "Was würdest du auf ein Floß mitnehmen? Schreibe zwei Dinge auf."
+    },
+    {
+      "nummer": 3,
+      "ort": "Dorf",
+      "titel": "Auf dem Bauernhof",
+      "art": "Sachtext",
+      "absaetze": [
+        "Auf einem Bauernhof leben viele Tiere. Kühe geben Milch, Hühner legen Eier und Schafe geben Wolle. Die Bäuerin und der Bauer kümmern sich jeden Tag um sie.",
+        "Schon früh am Morgen werden die Kühe gemolken. Dafür gibt es heute oft eine Melkmaschine. Die Milch kommt in einen großen Tank und wird kühl gehalten.",
+        "Danach holt ein Lastwagen die Milch ab und bringt sie in die Molkerei. Dort wird aus der Milch auch Käse, Butter und Joghurt gemacht."
+      ],
+      "fragen": [
+        {
+          "typ": "auswahl",
+          "frage": "Welches Tier gibt Wolle?",
+          "antworten": [
+            "Das Huhn",
+            "Die Kuh",
+            "Das Schaf"
+          ],
+          "richtig": 2,
+          "absatz": 0
+        },
+        {
+          "typ": "auswahl",
+          "frage": "Wann werden die Kühe gemolken?",
+          "antworten": [
+            "Früh am Morgen",
+            "Nur am Sonntag",
+            "Mitten in der Nacht"
+          ],
+          "richtig": 0,
+          "absatz": 1
+        },
+        {
+          "typ": "richtigfalsch",
+          "aussage": "In der Molkerei wird aus Milch Käse gemacht.",
+          "richtig": true,
+          "absatz": 2
+        },
+        {
+          "typ": "finden",
+          "auftrag": "Finde den Satz, der sagt, wohin die Milch kommt.",
+          "loesung": "Die Milch kommt in einen großen Tank",
+          "absatz": 1
+        }
+      ],
+      "schreibaufgabe": "Welches Tier vom Bauernhof magst du am liebsten? Schreibe, warum."
+    },
+    {
+      "nummer": 4,
+      "ort": "Berge",
+      "titel": "Der verlorene Handschuh",
+      "art": "Geschichte",
+      "absaetze": [
+        "Mia macht mit ihrer Familie Urlaub in den Bergen. Es liegt viel Schnee. Am Nachmittag bauen alle zusammen einen großen Schneemann.",
+        "Als sie zurück zur Hütte gehen, merkt Mia: Ihr roter Handschuh ist weg! Ihre Hand wird schon ganz kalt. Traurig erzählt sie es Papa.",
+        "Am nächsten Morgen gehen sie wieder zum Schneemann. Da sehen sie den Handschuh. Er steckt auf der Nase des Schneemanns. Mias kleiner Bruder hatte ihn dort aufgesetzt."
+      ],
+      "fragen": [
+        {
+          "typ": "auswahl",
+          "frage": "Was baut die Familie am Nachmittag?",
+          "antworten": [
+            "Eine Hütte",
+            "Einen Schneemann",
+            "Eine Rodelbahn"
+          ],
+          "richtig": 1,
+          "absatz": 0
+        },
+        {
+          "typ": "auswahl",
+          "frage": "Welche Farbe hat Mias Handschuh?",
+          "antworten": [
+            "Blau",
+            "Grün",
+            "Rot"
+          ],
+          "richtig": 2,
+          "absatz": 1
+        },
+        {
+          "typ": "richtigfalsch",
+          "aussage": "Mia findet den Handschuh in der Hütte.",
+          "richtig": false,
+          "absatz": 2
+        },
+        {
+          "typ": "finden",
+          "auftrag": "Finde den Satz, der verrät, wer den Handschuh auf den Schneemann gesetzt hat.",
+          "loesung": "Mias kleiner Bruder hatte ihn dort aufgesetzt",
+          "absatz": 2
+        }
+      ],
+      "schreibaufgabe": "Wie fühlt sich Mia am Ende? Schreibe einen Satz."
+    },
+    {
+      "nummer": 5,
+      "ort": "Meer",
+      "titel": "Die Robbe",
+      "art": "Sachtext",
+      "absaetze": [
+        "Robben leben im Meer und an der Küste. An Land bewegen sie sich langsam und robben über den Sand. Im Wasser sind sie aber schnelle Schwimmer.",
+        "Robben fressen vor allem Fische. Sie können lange tauchen, ohne Luft zu holen. Eine dicke Fettschicht unter der Haut hält sie im kalten Wasser warm.",
+        "Junge Robben heißen Heuler, weil sie laut rufen, wenn sie ihre Mutter suchen. Findet man am Strand einen Heuler, soll man ihn nicht anfassen. Die Mutter kommt meistens zurück."
+      ],
+      "fragen": [
+        {
+          "typ": "auswahl",
+          "frage": "Was fressen Robben vor allem?",
+          "antworten": [
+            "Gras",
+            "Fische",
+            "Muscheln aus Sand"
+          ],
+          "richtig": 1,
+          "absatz": 1
+        },
+        {
+          "typ": "auswahl",
+          "frage": "Was hält Robben im kalten Wasser warm?",
+          "antworten": [
+            "Ein dickes Fell",
+            "Eine Fettschicht",
+            "Die Sonne"
+          ],
+          "richtig": 1,
+          "absatz": 1
+        },
+        {
+          "typ": "richtigfalsch",
+          "aussage": "Einen Heuler am Strand soll man streicheln.",
+          "richtig": false,
+          "absatz": 2
+        },
+        {
+          "typ": "finden",
+          "auftrag": "Finde den Satz, der sagt, wie junge Robben heißen.",
+          "loesung": "Junge Robben heißen Heuler",
+          "absatz": 2
+        }
+      ],
+      "schreibaufgabe": "Warum heißen junge Robben Heuler? Schreibe es mit eigenen Worten."
+    },
+    {
+      "nummer": 6,
+      "ort": "Stadt",
+      "titel": "Ein Besuch in der Bücherei",
+      "art": "Geschichte",
+      "absaetze": [
+        "Heute geht die Klasse 3b in die Stadtbücherei. Die Bücherei ist ein großes Haus voller Bücher. Frau Becker arbeitet dort und begrüßt die Kinder.",
+        "Frau Becker zeigt ihnen, wie man Bücher findet. Die Bücher stehen nach dem Abc in den Regalen. Jedes Kind darf sich ein Buch aussuchen.",
+        "Mit dem Büchereiausweis kann man Bücher drei Wochen lang ausleihen. Jonas nimmt ein Buch über Dinosaurier mit. Er freut sich schon auf das Lesen."
+      ],
+      "fragen": [
+        {
+          "typ": "auswahl",
+          "frage": "Wer begrüßt die Kinder in der Bücherei?",
+          "antworten": [
+            "Die Lehrerin",
+            "Frau Becker",
+            "Der Bürgermeister"
+          ],
+          "richtig": 1,
+          "absatz": 0
+        },
+        {
+          "typ": "auswahl",
+          "frage": "Wie stehen die Bücher in den Regalen?",
+          "antworten": [
+            "Nach der Farbe",
+            "Nach dem Abc",
+            "Nach der Größe"
+          ],
+          "richtig": 1,
+          "absatz": 1
+        },
+        {
+          "typ": "richtigfalsch",
+          "aussage": "Man kann die Bücher drei Wochen lang ausleihen.",
+          "richtig": true,
+          "absatz": 2
+        },
+        {
+          "typ": "finden",
+          "auftrag": "Finde den Satz, der sagt, welches Buch Jonas ausleiht.",
+          "loesung": "Jonas nimmt ein Buch über Dinosaurier mit",
+          "absatz": 2
+        }
+      ],
+      "schreibaufgabe": "Über welches Thema würdest du dir ein Buch ausleihen? Schreibe einen Satz."
+    }
+  ]
+}
