@@ -10,6 +10,8 @@
   "faecher": {
     "deutsch": {
       "name": "Deutsch",
+      "symbol": "Aa",
+      "farbe": "#e07a2f",
       "bereiche": {
         "lesen": "Lesen",
         "schreiben": "Schreiben",
@@ -19,6 +21,8 @@
     },
     "mathe": {
       "name": "Mathe",
+      "symbol": "1+2",
+      "farbe": "#2f7fc1",
       "bereiche": {
         "zahlen-operationen": "Zahlen und Operationen",
         "raum-form": "Raum und Form",
@@ -28,6 +32,8 @@
     },
     "sachunterricht": {
       "name": "Sachunterricht",
+      "symbol": "?!",
+      "farbe": "#2e8b57",
       "bereiche": {
         "natur-leben": "Natur und Leben",
         "technik-arbeit": "Technik und Arbeit",
@@ -38,6 +44,8 @@
     },
     "englisch": {
       "name": "Englisch",
+      "symbol": "Hi",
+      "farbe": "#8e44ad",
       "bereiche": {
         "hoeren": "Hören",
         "wortschatz": "Wörter",
