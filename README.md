@@ -10,6 +10,7 @@ Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Deutsch 
 | Wortarten-Fabrik | Deutsch | Sprache untersuchen | 4 | ja, mit Lösungsblatt |
 | Lese-Expedition | Deutsch | Lesen | 4 | ja, mit Lösungsblatt |
 | Geschichten-Werkstatt | Deutsch | Schreiben | 4 | ja, mit Lösungsblatt |
+| Rechtschreib-Detektive | Deutsch | Schreiben (Rechtschreibung) | 4 | ja, mit Lösungsblatt |
 
 ## So ist das Projekt aufgebaut
 
@@ -44,6 +45,11 @@ Die Aufgaben der Geschichten-Werkstatt stehen in `inhalte/deutsch/klasse-4/gesch
 Geschichten ordnen: die Sätze in der richtigen Reihenfolge eintragen. Wörtliche Rede: die gesuchten Satzzeichen in
 geschweiften Klammern, z. B. `Mia sagt{:} {„}Hallo{.}{“}`. Treffende Wörter: das langweilige Wort in eckigen Klammern,
 bei `optionen` steht das richtige Wort immer zuerst (im Spiel wird gemischt).
+
+Die Fälle der Rechtschreib-Detektive stehen in `inhalte/deutsch/klasse-4/rechtschreib-detektive.json`, nach Akten
+(Werkzeugen) sortiert. Die Lücke ist ein `_`, zum Beispiel `{ "text": "der Hun_", "optionen": ["d", "t"], "loesung": "d",
+"probe": "die Hun▢e", "beweis": "die Hunde" }`. `probe` sieht das Kind im Spiel als Hilfe, `beweis` steht auf dem Lösungsblatt.
+Die Akte „gemischt“ nimmt automatisch Fälle aus allen anderen Akten.
 
 Nach einer Änderung bitte in `sw.js` die Zahl bei `VERSION` um eins erhöhen, damit die Laptops die neue Version laden.
 

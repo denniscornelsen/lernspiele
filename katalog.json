@@ -54,6 +54,18 @@
         4
       ],
       "arbeitsblatt": true
+    },
+    {
+      "id": "rechtschreib-detektive",
+      "titel": "Rechtschreib-Detektive",
+      "beschreibung": "Löse knifflige Fälle mit Rechtschreib-Werkzeugen: verlängern, ableiten, hinhören.",
+      "fach": "deutsch",
+      "bereich": "schreiben",
+      "ordner": "spiele/rechtschreib-detektive/",
+      "klassen": [
+        4
+      ],
+      "arbeitsblatt": true
     }
   ]
 }
