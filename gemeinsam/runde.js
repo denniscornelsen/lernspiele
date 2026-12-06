@@ -226,6 +226,7 @@
         }
         const loesung = [].concat(a.loesung)[0];
         fertig((erklaerung || a.erklaerung || ("Richtig ist: " + loesung + ".")), "erklaerung");
+        if (deko) deko(zustand, "aufgeloest");
         return true;
       },
       hinweis: hinweis,

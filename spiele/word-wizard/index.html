@@ -40,10 +40,10 @@
             let h = '<div class="sterne-zauber" aria-label="' + z.geloest + ' Zaubersterne">';
             for (let i = 0; i < z.aufgaben.length; i++) h += '<span class="' + (i < z.geloest ? "an" : "") + '">✦</span>';
             el.innerHTML = h + "</div>";
-            // Englisches Wort anhören (nicht bei der Rechtschreibung vor dem Lösen)
+            // Englisches Wort anhören. Ist das englische Wort die Lösung, erst nach dem Lösen.
             const a = z.aufgaben[z.index];
             const inhalt = document.getElementById("r-inhalt");
-            if (englischOk && inhalt && !inhalt.querySelector(".englisch-hoeren") && (a.typ !== "eingabe" || ereignis === "richtig")) {
+            if (englischOk && inhalt && !inhalt.querySelector(".englisch-hoeren") && (!a.hoerenNachher || ereignis === "richtig" || ereignis === "aufgeloest")) {
               const b = document.createElement("button");
               b.type = "button";
               b.className = "knopf klein englisch-hoeren";

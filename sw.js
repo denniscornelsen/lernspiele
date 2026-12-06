@@ -5,7 +5,7 @@
  * wird die gespeicherte Version gezeigt.
  * Bei neuen Dateien: VERSION erhöhen und Datei in DATEIEN eintragen.
  */
-const VERSION = "knobelkiste-v11";
+const VERSION = "knobelkiste-v12";
 const DATEIEN = [
   "./",
   "index.html",
