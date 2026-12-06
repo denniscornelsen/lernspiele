@@ -1,0 +1,386 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "saetze": [
+    [
+      {
+        "text": "der Hund",
+        "rolle": "S"
+      },
+      {
+        "text": "bellt",
+        "rolle": "P"
+      },
+      {
+        "text": "laut",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "Mia",
+        "rolle": "S"
+      },
+      {
+        "text": "malt",
+        "rolle": "P"
+      },
+      {
+        "text": "ein Bild",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "die Katze",
+        "rolle": "S"
+      },
+      {
+        "text": "schläft",
+        "rolle": "P"
+      },
+      {
+        "text": "auf dem Sofa",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "Papa",
+        "rolle": "S"
+      },
+      {
+        "text": "kocht",
+        "rolle": "P"
+      },
+      {
+        "text": "eine Suppe",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "die Kinder",
+        "rolle": "S"
+      },
+      {
+        "text": "spielen",
+        "rolle": "P"
+      },
+      {
+        "text": "im Garten",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "Tom",
+        "rolle": "S"
+      },
+      {
+        "text": "liest",
+        "rolle": "P"
+      },
+      {
+        "text": "ein Buch",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "der Vogel",
+        "rolle": "S"
+      },
+      {
+        "text": "singt",
+        "rolle": "P"
+      },
+      {
+        "text": "am Morgen",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "Oma",
+        "rolle": "S"
+      },
+      {
+        "text": "backt",
+        "rolle": "P"
+      },
+      {
+        "text": "einen Kuchen",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "die Lehrerin",
+        "rolle": "S"
+      },
+      {
+        "text": "schreibt",
+        "rolle": "P"
+      },
+      {
+        "text": "an die Tafel",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "mein Bruder",
+        "rolle": "S"
+      },
+      {
+        "text": "fährt",
+        "rolle": "P"
+      },
+      {
+        "text": "mit dem Fahrrad",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "wir",
+        "rolle": "S"
+      },
+      {
+        "text": "essen",
+        "rolle": "P"
+      },
+      {
+        "text": "Nudeln",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "Ali",
+        "rolle": "S"
+      },
+      {
+        "text": "trinkt",
+        "rolle": "P"
+      },
+      {
+        "text": "einen Saft",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "das Baby",
+        "rolle": "S"
+      },
+      {
+        "text": "lacht",
+        "rolle": "P"
+      },
+      {
+        "text": "fröhlich",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "die Sonne",
+        "rolle": "S"
+      },
+      {
+        "text": "scheint",
+        "rolle": "P"
+      },
+      {
+        "text": "hell",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "der Bus",
+        "rolle": "S"
+      },
+      {
+        "text": "hält",
+        "rolle": "P"
+      },
+      {
+        "text": "an der Ecke",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "Lena",
+        "rolle": "S"
+      },
+      {
+        "text": "schwimmt",
+        "rolle": "P"
+      },
+      {
+        "text": "im See",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "die Kuh",
+        "rolle": "S"
+      },
+      {
+        "text": "frisst",
+        "rolle": "P"
+      },
+      {
+        "text": "frisches Gras",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "ich",
+        "rolle": "S"
+      },
+      {
+        "text": "putze",
+        "rolle": "P"
+      },
+      {
+        "text": "meine Zähne",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "Paul",
+        "rolle": "S"
+      },
+      {
+        "text": "spielt",
+        "rolle": "P"
+      },
+      {
+        "text": "am Nachmittag",
+        "rolle": "X"
+      },
+      {
+        "text": "Fußball",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "die Kinder",
+        "rolle": "S"
+      },
+      {
+        "text": "bauen",
+        "rolle": "P"
+      },
+      {
+        "text": "im Sand",
+        "rolle": "X"
+      },
+      {
+        "text": "eine Burg",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "Mama",
+        "rolle": "S"
+      },
+      {
+        "text": "liest",
+        "rolle": "P"
+      },
+      {
+        "text": "am Abend",
+        "rolle": "X"
+      },
+      {
+        "text": "eine Geschichte",
+        "rolle": "X"
+      }
+    ],
+    [
+      {
+        "text": "der Igel",
+        "rolle": "S"
+      },
+      {
+        "text": "sucht",
+        "rolle": "P"
+      },
+      {
+        "text": "im Laub",
+        "rolle": "X"
+      },
+      {
+        "text": "Käfer",
+        "rolle": "X"
+      }
+    ]
+  ],
+  "rollen": {
+    "P": {
+      "name": "Prädikat",
+      "frage": "Was tut jemand? Klicke auf das **Prädikat**.",
+      "tipp": "Das Prädikat ist das Verb. Es steht im Aussagesatz an zweiter Stelle."
+    },
+    "S": {
+      "name": "Subjekt",
+      "frage": "Wer oder was tut etwas? Klicke auf das **Subjekt**.",
+      "tipp": "Frage: Wer oder was …? Setze das Prädikat ein, z. B.: Wer oder was bellt?"
+    }
+  },
+  "blatt": {
+    "regel": "**S** Subjekt (Wer oder was?) · **P** Prädikat (Was tut jemand? Das Verb!)",
+    "bestimmen": "Trenne die Satzglieder mit Strichen. Schreibe S unter das Subjekt und P unter das Prädikat.",
+    "umstellSatz": "Tim spielt am Nachmittag Fußball.",
+    "umstellLoesung": "Am Nachmittag spielt Tim Fußball. Fußball spielt Tim am Nachmittag."
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Prädikat",
+      "beschreibung": "Finde das Verb im Satz",
+      "beispiel": "Der Hund [bellt] laut.",
+      "rollen": [
+        "P"
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Subjekt",
+      "beschreibung": "Wer oder was?",
+      "beispiel": "[Der Hund] bellt laut.",
+      "rollen": [
+        "S"
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Umstellprobe",
+      "beschreibung": "Waggons umstellen, ohne dass der Satz kaputtgeht",
+      "beispiel": "Laut bellt der Hund.",
+      "umstellen": true
+    },
+    {
+      "nummer": 4,
+      "name": "Gemischt",
+      "beschreibung": "Subjekt und Prädikat",
+      "beispiel": "",
+      "rollen": [
+        "P",
+        "S"
+      ],
+      "proRunde": 10
+    }
+  ]
+}

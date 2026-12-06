@@ -71,9 +71,14 @@
         return escape(t);
       }).join("") + "</li>";
     });
+    // Schreibaufgabe: aus den Inhalten (blattAufgabe), sonst wörtliche Rede wie in Klasse 4
+    const zusatz = raum.blattAufgabe || {
+      text: "Schreibe zwei eigene Sätze mit wörtlicher Rede: einmal mit dem Begleitsatz vorne, einmal hinten.",
+      loesung: "Eigene Lösung. Auf Doppelpunkt, Komma und Anführungszeichen achten."
+    };
     html += "</ol></section>" +
-      '<section class="aufgabe"><h2><span class="nr">2</span>Schreibe zwei eigene Sätze mit wörtlicher Rede: einmal mit dem Begleitsatz vorne, einmal hinten.</h2>' +
-      (loesung ? '<p class="loesung-text">Eigene Lösung. Auf Doppelpunkt, Komma und Anführungszeichen achten.</p>'
+      '<section class="aufgabe"><h2><span class="nr">2</span>' + escape(zusatz.text) + "</h2>" +
+      (loesung ? '<p class="loesung-text">' + escape(zusatz.loesung) + "</p>"
         : '<div class="schreib-linien"><div></div><div></div><div></div><div></div></div>') + "</section>";
     return html;
   }

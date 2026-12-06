@@ -48,7 +48,7 @@
       k.type = "button";
       k.className = "kachel raum-kachel";
       k.innerHTML = K.sterneHtml(K.sterneLesen(SPIEL_ID, klasse, raum.nummer)) +
-        '<span class="symbol">' + escape(SYMBOLE[raum.typ] || "") + "</span>" +
+        '<span class="symbol">' + escape(raum.symbol || SYMBOLE[raum.typ] || "") + "</span>" +
         '<span class="titel">Raum ' + raum.nummer + ": " + escape(raum.name) + "</span>" +
         '<span class="info">' + escape(raum.beschreibung) + "</span>";
       k.addEventListener("click", function () { raumStarten(raum); });

@@ -21,7 +21,8 @@
     (function () {
       "use strict";
       const K = window.Knobelkiste;
-      const ZEITEN = ["Präteritum", "Perfekt", "Präsens", "Futur"];
+      // Zeitformen der Anzeige; eine Klasse kann eigene in "zeiten" angeben (z. B. Klasse 3 ohne Futur)
+      const STANDARD_ZEITEN = ["Präteritum", "Perfekt", "Präsens", "Futur"];
       K.starteSpiel({
         spielId: "zeitmaschine",
         titel: "Zeitmaschine",
@@ -39,7 +40,8 @@
           return K.auswahl(liste, anzahl);
         },
         // Anzeige oben: Wohin reist die Zeitmaschine gerade?
-        deko: function (el) {
+        deko: function (el, daten) {
+          const ZEITEN = daten.zeiten || STANDARD_ZEITEN;
           return function (zustand) {
             if (!zustand) { el.innerHTML = ""; return; }
             const ziel = zustand.aufgaben[zustand.index].ziel;

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ABC-Bücherei · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .regal { background: #8d6e63; border-radius: 10px; padding: 8px 10px 0; margin-bottom: 12px; }
+    .regal svg { display: block; width: 100%; height: auto; }
+    .buch.neu { animation: einstellen 0.5s ease-out; transform-origin: bottom; }
+    @keyframes einstellen { from { transform: translateY(-30px); opacity: 0; } to { transform: none; opacity: 1; } }
+    .abc-leiste { display: flex; flex-wrap: wrap; gap: 3px; justify-content: center; margin: 0 0 10px; }
+    .abc-leiste span { min-width: 1.6em; text-align: center; border-radius: 6px; background: #fff3e0; border: 2px solid #ffcc80; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="abc.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      const FARBEN = ["#e53935", "#1e88e5", "#43a047", "#fb8c00", "#8e24aa", "#00897b", "#fdd835", "#6d4c41"];
+
+      // Ein Buch pro gelöster Aufgabe, darunter das Abc als Hilfe
+      function regal(geloest, gesamt) {
+        let svg = '<svg viewBox="0 0 500 90" role="img" aria-label="Regal mit ' + geloest + ' Büchern">';
+        for (let i = 0; i < geloest; i++) {
+          const x = 8 + i * (480 / Math.max(gesamt, 1));
+          const h = 58 + (i % 3) * 9;
+          svg += '<g class="buch' + (i === geloest - 1 ? " neu" : "") + '"><rect x="' + x + '" y="' + (84 - h) + '" width="34" height="' + h +
+            '" rx="3" fill="' + FARBEN[i % FARBEN.length] + '"/><rect x="' + (x + 6) + '" y="' + (92 - h) + '" width="22" height="6" fill="#fff" opacity="0.7"/></g>';
+        }
+        return svg + '<rect x="0" y="84" width="500" height="6" fill="#5d4037"/></svg>';
+      }
+
+      K.starteSpiel({
+        spielId: "abc-buecherei",
+        titel: "ABC-Bücherei",
+        datei: "abc-buecherei.json",
+        vorlesen: true,
+        anleitung: "In der Bücherei steht alles nach dem Abc. Hilf beim Einsortieren! Für jede richtige Antwort kommt ein Buch ins Regal. Wähle ein Regal:",
+        stufenWort: "Regal",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) { return window.Abc.aufgaben(stufe, d, anzahl); },
+        deko: function (el) {
+          return function (z, ereignis) {
+            if (!z) { el.innerHTML = ""; return; }
+            el.innerHTML = '<div class="regal">' + regal(z.geloest, z.aufgaben.length) + "</div>" +
+              '<div class="abc-leiste" aria-hidden="true">' + window.Abc.ABC.split("").map(function (b) { return "<span>" + b + "</span>"; }).join("") + "</div>";
+            if (ereignis !== "richtig") { const n = el.querySelector(".buch.neu"); if (n) n.classList.remove("neu"); }
+          };
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

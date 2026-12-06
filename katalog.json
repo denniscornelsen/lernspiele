@@ -62,6 +62,7 @@
       "bereich": "lesen",
       "ordner": "spiele/lese-expedition/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -74,6 +75,7 @@
       "bereich": "schreiben",
       "ordner": "spiele/geschichten-werkstatt/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -86,6 +88,7 @@
       "bereich": "sprache-untersuchen",
       "ordner": "spiele/wortarten-fabrik/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -98,6 +101,7 @@
       "bereich": "schreiben",
       "ordner": "spiele/rechtschreib-detektive/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -110,6 +114,7 @@
       "bereich": "sprache-untersuchen",
       "ordner": "spiele/zeitmaschine/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -122,6 +127,7 @@
       "bereich": "sprache-untersuchen",
       "ordner": "spiele/satzglieder-zug/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -134,6 +140,7 @@
       "bereich": "schreiben",
       "ordner": "spiele/wortfamilien-garten/",
       "klassen": [
+        3,
         4
       ],
       "arbeitsblatt": true
@@ -146,7 +153,20 @@
       "bereich": "sprechen-zuhoeren",
       "ordner": "spiele/hoer-rallye/",
       "klassen": [
+        3,
         4
+      ],
+      "arbeitsblatt": true
+    },
+    {
+      "id": "abc-buecherei",
+      "titel": "ABC-Bücherei",
+      "beschreibung": "Sortiere Bücher nach dem Abc und finde Wörter im Wörterbuch.",
+      "fach": "deutsch",
+      "bereich": "lesen",
+      "ordner": "spiele/abc-buecherei/",
+      "klassen": [
+        3
       ],
       "arbeitsblatt": true
     },

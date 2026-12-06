@@ -1,0 +1,68 @@
+{
+  "klasse": 3,
+  "proRunde": 6,
+  "farben": {
+    "rot": "#e53935",
+    "blau": "#1e88e5",
+    "gruen": "#43a047",
+    "gelb": "#fdd835"
+  },
+  "farbWoerter": {
+    "rot": "rot",
+    "blau": "blau",
+    "gruen": "grün",
+    "gelb": "gelb"
+  },
+  "formen": {
+    "kreis": {
+      "name": "Kreis",
+      "geschlecht": "m"
+    },
+    "stern": {
+      "name": "Stern",
+      "geschlecht": "m"
+    },
+    "dreieck": {
+      "name": "Dreieck",
+      "geschlecht": "n"
+    },
+    "quadrat": {
+      "name": "Quadrat",
+      "geschlecht": "n"
+    },
+    "herz": {
+      "name": "Herz",
+      "geschlecht": "n"
+    }
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Farbe und Form",
+      "art": "farbe-form",
+      "beschreibung": "Hör genau: Welche Farbe, welche Form?",
+      "beispiel": "Klicke auf das rote Dreieck."
+    },
+    {
+      "nummer": 2,
+      "name": "Zählen",
+      "art": "zaehlen",
+      "beschreibung": "Zähle von links.",
+      "beispiel": "Klicke auf den zweiten blauen Kreis von links."
+    },
+    {
+      "nummer": 3,
+      "name": "Wo liegt es?",
+      "art": "lage",
+      "beschreibung": "über, unter, links neben, rechts neben",
+      "beispiel": "Klicke auf die Form direkt über dem grünen Quadrat."
+    },
+    {
+      "nummer": 4,
+      "name": "Zwei Aufträge",
+      "art": "zwei",
+      "beschreibung": "Merke dir beide Aufträge.",
+      "beispiel": "Klicke zuerst auf den gelben Stern und dann auf das blaue Herz."
+    }
+  ]
+}

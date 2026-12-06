@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt ABC-Bücherei · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+  <style>
+    .nachbarn { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 24px; margin: 8px 0; }
+    .nachbarn li { display: flex; align-items: center; gap: 8px; font-size: 1.3rem; }
+    .kasten { display: inline-block; width: 1.8em; height: 1.8em; border: 2px solid #555; border-radius: 4px; text-align: center; line-height: 1.7em; }
+    .nachbarn b { width: 1.2em; text-align: center; }
+    .ordnen { list-style: none; padding: 0; margin: 8px 0; counter-reset: reihe; }
+    .ordnen > li { margin-bottom: 14px; }
+    .ordnen .woerter { display: flex; gap: 10px; flex-wrap: wrap; }
+    .ordnen .woerter span { border: 2px solid #999; border-radius: 6px; padding: 2px 10px; }
+    .ordnen .b-linie { display: block; margin-top: 8px; width: 100%; }
+  </style>
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="abc.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      const A = window.Abc;
+
+      function loesungText(t, loesung) { return loesung ? '<span class="loesung-text">' + K.escape(t) + "</span>" : ""; }
+
+      // Buchstaben-Nachbarn: ☐ M ☐
+      function blattNachbarn(zufall, loesung) {
+        const buchstaben = K.mischen(A.ABC.slice(1, -1).split(""), zufall).slice(0, 12);
+        let html = '<section class="aufgabe"><h2><span class="nr">1</span>Schreibe die Nachbarn auf: Wer steht im Abc davor, wer danach?</h2><ul class="nachbarn">';
+        buchstaben.forEach(function (b) {
+          const i = A.ABC.indexOf(b);
+          html += '<li><span class="kasten">' + loesungText(A.ABC[i - 1], loesung) + "</span><b>" + b + '</b><span class="kasten">' +
+            loesungText(A.ABC[i + 1], loesung) + "</span></li>";
+        });
+        return html + "</ul></section>";
+      }
+
+      // Vier Reihen Wörter nach dem Abc ordnen
+      function blattOrdnen(d, art, zufall, loesung) {
+        const gruppen = {};
+        d.woerter.forEach(function (w) { (gruppen[A.schluessel(w)[0]] = gruppen[A.schluessel(w)[0]] || []).push(w); });
+        let html = '<section class="aufgabe"><h2><span class="nr">1</span>Ordne die Wörter nach dem Abc. Schreibe sie der Reihe nach auf.</h2><ol class="ordnen b-liste">';
+        const benutzt = {};
+        for (let r = 0; r < 6; r++) {
+          let reihe = [];
+          if (art === "zweiter") {
+            // gleicher erster Buchstabe, verschiedene zweite Buchstaben
+            const ks = K.mischen(Object.keys(gruppen).filter(function (k) { return !benutzt[k] && gruppen[k].length >= 3; }), zufall);
+            const k = ks[0];
+            benutzt[k] = true;
+            K.mischen(gruppen[k], zufall).forEach(function (w) {
+              if (reihe.length < 4 && !reihe.some(function (x) { return A.schluessel(x)[1] === A.schluessel(w)[1]; })) reihe.push(w);
+            });
+          } else {
+            K.mischen(d.woerter, zufall).forEach(function (w) {
+              const k = A.schluessel(w)[0];
+              if (reihe.length < 5 && !benutzt[w] && !reihe.some(function (x) { return A.schluessel(x)[0] === k; })) { reihe.push(w); benutzt[w] = true; }
+            });
+          }
+          html += '<li><div class="woerter">' + reihe.map(function (w) { return "<span>" + K.escape(w) + "</span>"; }).join("") + "</div>" +
+            '<span class="b-linie">' + loesungText(A.sortiert(reihe).join(" – "), loesung) + "</span></li>";
+        }
+        html += "</ol></section>" +
+          '<section class="aufgabe"><h2><span class="nr">2</span>Schreibe deinen Namen und die Namen von drei Freunden nach dem Abc geordnet auf.</h2>' +
+          (loesung ? '<p class="loesung-text">Eigene Lösung</p>' : '<div class="schreib-linien"><div></div><div></div></div>') + "</section>";
+        return html;
+      }
+
+      K.starteBlatt({
+        titel: "ABC-Bücherei",
+        datei: "abc-buecherei.json",
+        auswahl: function (d) {
+          return d.stufen.filter(function (s) { return s.art !== "gemischt"; }).map(function (s) { return { wert: s.nummer, text: s.name }; });
+        },
+        zeichnen: function (d, wert, zufall, loesung) {
+          const stufe = d.stufen.find(function (s) { return String(s.nummer) === wert; });
+          const regel = '<p class="regel">' + K.escape(stufe.regel) + "</p>";
+          if (stufe.art === "nachbarn") return regel + blattNachbarn(zufall, loesung);
+          if (stufe.art === "erster" || stufe.art === "zweiter") return regel + blattOrdnen(d, stufe.art, zufall, loesung);
+          const aufgaben = A.aufgaben(stufe, d, 12, zufall).map(function (a) { return Object.assign({}, a, { typ: "eingabe" }); });
+          const grundformen = A.sortiert(aufgaben.map(function (a) { return a.loesung; }).filter(function (w, i, l) { return l.indexOf(w) === i; }));
+          return regel + K.blattAufgaben(aufgaben, loesung, "Schreibe auf, unter welchem Wort du im Wörterbuch nachschlägst.", 1, 2) +
+            '<section class="aufgabe"><h2><span class="nr">2</span>Ordne deine Wörter aus Aufgabe 1 nach dem Abc.</h2>' +
+            (loesung ? '<p class="loesung-text">' + K.escape(grundformen.join(" – ")) + "</p>" : '<div class="schreib-linien"><div></div><div></div><div></div></div>') + "</section>";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
