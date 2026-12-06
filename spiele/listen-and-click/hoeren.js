@@ -30,8 +30,9 @@
       return { typ: "hoeren", sagen: f[0][0], optionen: K.mischen(f, r).map(function (x) { return x[0]; }), loesung: f[0][0],
         farben: f.reduce(function (o, x) { o[x[0]] = x[2]; return o; }, {}), deutsch: f[0][1] };
     },
-    zahl: function (d, r) {
-      const n = zz(r, 11, 99);
+    // Zahlenbereich je Stufe (von, bis), sonst 11 bis 99 wie in Klasse 4
+    zahl: function (d, r, stufe) {
+      const n = zz(r, stufe.von || 11, stufe.bis || 99);
       const verwechsel = [Number(String(n).split("").reverse().join("")) || n + 1, n < 20 ? (n - 10) * 10 : n % 10 === 0 && n < 100 ? n / 10 + 10 : n + 10, n - 1];
       const optionen = [n];
       verwechsel.concat([n + 2, n - 2]).forEach(function (x) { if (x > 0 && x <= 100 && optionen.indexOf(x) < 0 && optionen.length < 4) optionen.push(x); });
@@ -43,8 +44,10 @@
       const w = K.mischen(t, r).slice(0, 4);
       return { typ: "hoeren", sagen: w[0][0], optionen: K.mischen(w.map(function (x) { return x[1]; }), r), loesung: w[0][1] };
     },
-    uhr: function (d, r) {
-      const h = zz(r, 1, 11), m = [0, 15, 30, 45][zz(r, 0, 3)];
+    // Minuten je Stufe, z. B. Klasse 3 nur o'clock und half past: "minuten": [0, 30]
+    uhr: function (d, r, stufe) {
+      const minuten = stufe.minuten || [0, 15, 30, 45];
+      const h = zz(r, 1, 11), m = minuten[zz(r, 0, minuten.length - 1)];
       const optionen = [uhrText(h, m)];
       [[h, (m + 30) % 60], [h + 1, m], [h, (m + 15) % 60], [h - 1 || 12, m]].forEach(function (x) {
         const t = uhrText(x[0], x[1]);
@@ -59,7 +62,7 @@
     const liste = [], schon = {};
     for (let i = 0; i < anzahl; i++) {
       let a, n = 0;
-      do { a = ARTEN[stufe.art](d, r); } while (schon[a.sagen] && n++ < 15);
+      do { a = ARTEN[stufe.art](d, r, stufe); } while (schon[a.sagen] && n++ < 15);
       schon[a.sagen] = true;
       liste.push(a);
     }

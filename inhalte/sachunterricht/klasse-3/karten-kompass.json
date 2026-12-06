@@ -1,0 +1,200 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "orte": [
+    "Schule",
+    "Kirche",
+    "Bahnhof",
+    "Park",
+    "Rathaus",
+    "Bäckerei",
+    "Spielplatz",
+    "Schwimmbad",
+    "Bücherei",
+    "Feuerwehr"
+  ],
+  "zeichen": {
+    "stopp": "Stopp: Anhalten!",
+    "vorfahrt-achten": "Vorfahrt gewähren",
+    "vorfahrtstrasse": "Vorfahrtstraße: Du hast Vorfahrt",
+    "einbahn": "Einbahnstraße: nur in Pfeilrichtung fahren",
+    "einfahrt-verboten": "Einfahrt verboten"
+  },
+  "muell": {
+    "Gelbe Tonne": [
+      "ein leerer Joghurtbecher",
+      "eine Plastikflasche ohne Pfand",
+      "eine leere Konservendose",
+      "eine Chipstüte"
+    ],
+    "Papiertonne": [
+      "eine alte Zeitung",
+      "ein Pappkarton",
+      "ein altes Schulheft"
+    ],
+    "Biotonne": [
+      "eine Bananenschale",
+      "Apfelreste",
+      "Kaffeesatz",
+      "welke Blumen"
+    ],
+    "Glascontainer": [
+      "ein leeres Gurkenglas",
+      "eine leere Saftflasche aus Glas",
+      "ein leeres Marmeladenglas"
+    ],
+    "Restmüll": [
+      "ein kaputtes Spielzeug aus vielen Teilen",
+      "Staubsaugerbeutel",
+      "eine benutzte Windel"
+    ]
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Himmelsrichtungen",
+      "art": "richtung",
+      "beschreibung": "Norden, Osten, Süden, Westen",
+      "beispiel": "Nie Ohne Seife Waschen",
+      "tipp": "Merksatz im Uhrzeigersinn: Nie Ohne Seife Waschen (Norden, Osten, Süden, Westen). Norden ist oben.",
+      "regel": "Im Uhrzeigersinn: Norden, Osten, Süden, Westen (Nie Ohne Seife Waschen). Auf Karten ist Norden oben."
+    },
+    {
+      "nummer": 2,
+      "name": "Karte lesen",
+      "art": "karte",
+      "beschreibung": "Wo liegt was?",
+      "beispiel": "Der Park liegt östlich der Schule.",
+      "tipp": "Norden ist oben, Süden unten, Westen links, Osten rechts. Geh von dem genannten Ort aus.",
+      "regel": "Auf der Karte: Norden oben, Süden unten, Westen links, Osten rechts."
+    },
+    {
+      "nummer": 3,
+      "name": "Verkehrszeichen",
+      "art": "zeichen",
+      "beschreibung": "Was bedeutet das Schild?",
+      "beispiel": "",
+      "tipp": "Achte auf Form und Farbe: Rote Kreise verbieten etwas, blaue Schilder geben Gebote oder Hinweise, Dreiecke warnen.",
+      "regel": "Achteck: Stopp · Dreieck auf der Spitze: Vorfahrt gewähren · rote Kreise verbieten etwas · blaue Schilder zeigen, was erlaubt ist"
+    },
+    {
+      "nummer": 4,
+      "name": "Sicher zur Schule",
+      "art": "quiz",
+      "beschreibung": "Schulweg, Ampel und Zebrastreifen",
+      "beispiel": "Bei Rot bleibe ich stehen.",
+      "tipp": "Sicherheit geht vor: stehen bleiben, schauen, hören, dann gehen.",
+      "regel": "Am Bordstein stehen bleiben · links, rechts, links schauen · bei Rot stehen, bei Grün gehen · im Dunkeln helle Kleidung und Reflektoren tragen.",
+      "aufgaben": [
+        {
+          "frage": "Was machst du an einer roten Fußgängerampel?",
+          "optionen": [
+            "stehen bleiben",
+            "schnell rennen",
+            "langsam gehen"
+          ],
+          "loesung": "stehen bleiben"
+        },
+        {
+          "frage": "Wohin schaust du, bevor du über die Straße gehst?",
+          "optionen": [
+            "links, rechts, links",
+            "nur nach oben",
+            "nur nach rechts"
+          ],
+          "loesung": "links, rechts, links"
+        },
+        {
+          "frage": "Wo überquerst du die Straße am sichersten?",
+          "optionen": [
+            "an der Ampel oder am Zebrastreifen",
+            "zwischen parkenden Autos",
+            "in einer Kurve"
+          ],
+          "loesung": "an der Ampel oder am Zebrastreifen"
+        },
+        {
+          "frage": "Was hilft, damit Autofahrer dich im Dunkeln sehen?",
+          "optionen": [
+            "helle Kleidung und Reflektoren",
+            "eine dunkle Jacke",
+            "eine Sonnenbrille"
+          ],
+          "loesung": "helle Kleidung und Reflektoren"
+        },
+        {
+          "frage": "Wo gehst du, wenn es keinen Gehweg gibt?",
+          "optionen": [
+            "am linken Straßenrand, dem Verkehr entgegen",
+            "mitten auf der Straße",
+            "am rechten Rand mit dem Rücken zu den Autos"
+          ],
+          "loesung": "am linken Straßenrand, dem Verkehr entgegen"
+        },
+        {
+          "frage": "Was ist ein Zebrastreifen?",
+          "optionen": [
+            "ein Fußgängerüberweg",
+            "ein Parkplatz",
+            "ein Radweg"
+          ],
+          "loesung": "ein Fußgängerüberweg"
+        },
+        {
+          "frage": "Warum ist es gefährlich, zwischen parkenden Autos auf die Straße zu laufen?",
+          "optionen": [
+            "Autofahrer sehen dich zu spät.",
+            "Die Autos sind schmutzig.",
+            "Man kann sich die Hose zerreißen."
+          ],
+          "loesung": "Autofahrer sehen dich zu spät."
+        },
+        {
+          "frage": "Wie verhältst du dich an der Bushaltestelle?",
+          "optionen": [
+            "mit Abstand warten und nicht drängeln",
+            "an der Bordsteinkante spielen",
+            "auf die Straße laufen, wenn der Bus kommt"
+          ],
+          "loesung": "mit Abstand warten und nicht drängeln"
+        },
+        {
+          "frage": "Was machst du, wenn ein Ball auf die Straße rollt?",
+          "optionen": [
+            "stehen bleiben und schauen, ob ein Auto kommt",
+            "sofort hinterherlaufen",
+            "die Augen zumachen"
+          ],
+          "loesung": "stehen bleiben und schauen, ob ein Auto kommt"
+        },
+        {
+          "frage": "Welche Farbe hat das Ampelmännchen, wenn du gehen darfst?",
+          "optionen": [
+            "grün",
+            "rot",
+            "gelb"
+          ],
+          "loesung": "grün"
+        },
+        {
+          "frage": "Was bedeutet ein gelbes Licht an der Autoampel?",
+          "optionen": [
+            "Achtung, gleich wird es rot.",
+            "Jetzt schnell fahren.",
+            "Alle dürfen gehen."
+          ],
+          "loesung": "Achtung, gleich wird es rot."
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Müll trennen",
+      "art": "muell",
+      "beschreibung": "Wohin gehört der Müll?",
+      "beispiel": "Bananenschale → Biotonne",
+      "tipp": "Verpackungen aus Plastik und Metall: Gelbe Tonne. Papier und Pappe: Papiertonne. Essensreste: Biotonne. Gläser: Glascontainer.",
+      "regel": "Gelbe Tonne: Verpackungen aus Plastik und Metall · Papiertonne: Papier, Pappe · Biotonne: Obst- und Gemüsereste · Glascontainer: Gläser · Restmüll: alles andere"
+    }
+  ]
+}

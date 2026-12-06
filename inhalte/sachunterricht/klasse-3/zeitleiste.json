@@ -1,0 +1,410 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Kalender und Jahreszeiten",
+      "beschreibung": "Tage, Wochen, Monate, Jahr",
+      "beispiel": "Ein Jahr hat 12 Monate.",
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "regel": "1 Woche = 7 Tage · 1 Jahr = 12 Monate = 365 Tage · Jahreszeiten: Frühling, Sommer, Herbst, Winter",
+      "blattAufgabe": "Schreibe die zwölf Monate der Reihe nach auf.",
+      "aufgaben": [
+        {
+          "frage": "Wie viele Tage hat eine Woche?",
+          "optionen": [
+            "7",
+            "5",
+            "10"
+          ],
+          "loesung": "7"
+        },
+        {
+          "frage": "Wie viele Monate hat ein Jahr?",
+          "optionen": [
+            "12",
+            "10",
+            "4"
+          ],
+          "loesung": "12"
+        },
+        {
+          "frage": "Welcher Monat kommt nach März?",
+          "optionen": [
+            "April",
+            "Februar",
+            "Mai"
+          ],
+          "loesung": "April"
+        },
+        {
+          "frage": "Welcher Monat ist der erste im Jahr?",
+          "optionen": [
+            "Januar",
+            "Dezember",
+            "März"
+          ],
+          "loesung": "Januar"
+        },
+        {
+          "frage": "Wie viele Tage hat ein Jahr (kein Schaltjahr)?",
+          "optionen": [
+            "365",
+            "100",
+            "1000"
+          ],
+          "loesung": "365"
+        },
+        {
+          "frage": "Welche Jahreszeit kommt nach dem Sommer?",
+          "optionen": [
+            "Herbst",
+            "Frühling",
+            "Winter"
+          ],
+          "loesung": "Herbst"
+        },
+        {
+          "frage": "In welchem Monat ist Weihnachten?",
+          "optionen": [
+            "Dezember",
+            "Juli",
+            "April"
+          ],
+          "loesung": "Dezember"
+        },
+        {
+          "frage": "Welcher Tag kommt nach Mittwoch?",
+          "optionen": [
+            "Donnerstag",
+            "Dienstag",
+            "Freitag"
+          ],
+          "loesung": "Donnerstag"
+        },
+        {
+          "frage": "Welcher Monat ist der kürzeste?",
+          "optionen": [
+            "Februar",
+            "Januar",
+            "August"
+          ],
+          "loesung": "Februar"
+        },
+        {
+          "frage": "In welcher Jahreszeit fallen die Blätter von den Bäumen?",
+          "optionen": [
+            "im Herbst",
+            "im Frühling",
+            "im Sommer"
+          ],
+          "loesung": "im Herbst"
+        },
+        {
+          "frage": "Wie viele Jahreszeiten gibt es?",
+          "optionen": [
+            "4",
+            "2",
+            "12"
+          ],
+          "loesung": "4"
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Uhr und Zeit",
+      "beschreibung": "Stunden, Minuten, Tagesablauf",
+      "beispiel": "Eine Stunde hat 60 Minuten.",
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "regel": "1 Tag = 24 Stunden · 1 Stunde = 60 Minuten · 1 Minute = 60 Sekunden. Der kleine Zeiger zeigt die Stunde, der große die Minuten.",
+      "blattAufgabe": "Schreibe deinen Tagesablauf mit Uhrzeiten auf: Aufstehen, Schule, Mittagessen, Schlafen.",
+      "aufgaben": [
+        {
+          "frage": "Wie viele Minuten hat eine Stunde?",
+          "optionen": [
+            "60",
+            "100",
+            "30"
+          ],
+          "loesung": "60"
+        },
+        {
+          "frage": "Wie viele Stunden hat ein Tag?",
+          "optionen": [
+            "24",
+            "12",
+            "60"
+          ],
+          "loesung": "24"
+        },
+        {
+          "frage": "Was zeigt der kleine Zeiger der Uhr?",
+          "optionen": [
+            "die Stunden",
+            "die Minuten",
+            "die Sekunden"
+          ],
+          "loesung": "die Stunden"
+        },
+        {
+          "frage": "Was zeigt der große Zeiger der Uhr?",
+          "optionen": [
+            "die Minuten",
+            "die Stunden",
+            "den Tag"
+          ],
+          "loesung": "die Minuten"
+        },
+        {
+          "frage": "Wie viele Minuten sind eine halbe Stunde?",
+          "optionen": [
+            "30",
+            "50",
+            "15"
+          ],
+          "loesung": "30"
+        },
+        {
+          "frage": "Wie viele Minuten sind eine Viertelstunde?",
+          "optionen": [
+            "15",
+            "25",
+            "45"
+          ],
+          "loesung": "15"
+        },
+        {
+          "frage": "Womit misst man kurze Zeiten beim Sport?",
+          "optionen": [
+            "mit einer Stoppuhr",
+            "mit einem Kalender",
+            "mit einem Lineal"
+          ],
+          "loesung": "mit einer Stoppuhr"
+        },
+        {
+          "frage": "Was zeigt eine Sanduhr?",
+          "optionen": [
+            "dass eine bestimmte Zeit vergangen ist",
+            "das Datum",
+            "die Temperatur"
+          ],
+          "loesung": "dass eine bestimmte Zeit vergangen ist"
+        },
+        {
+          "frage": "Wie viele Sekunden hat eine Minute?",
+          "optionen": [
+            "60",
+            "100",
+            "10"
+          ],
+          "loesung": "60"
+        },
+        {
+          "frage": "Es ist 7:00 Uhr am Morgen. Wie spät ist es 12 Stunden später?",
+          "optionen": [
+            "19:00 Uhr",
+            "8:00 Uhr",
+            "12:00 Uhr"
+          ],
+          "loesung": "19:00 Uhr"
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Schule früher",
+      "beschreibung": "Wie war Schule vor 100 Jahren?",
+      "beispiel": "Früher schrieb man auf Schiefertafeln.",
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "regel": "Vor etwa 100 Jahren saßen oft über 50 Kinder in einer Klasse. Sie schrieben mit Griffel auf Schiefertafeln, saßen in Holzbänken und mussten sehr still sein.",
+      "blattAufgabe": "Frage deine Großeltern, wie ihre Schulzeit war. Schreibe zwei Dinge auf.",
+      "aufgaben": [
+        {
+          "frage": "Worauf schrieben Kinder früher in der Schule?",
+          "optionen": [
+            "auf einer Schiefertafel",
+            "auf einem Tablet",
+            "auf einer Tafel aus Glas"
+          ],
+          "loesung": "auf einer Schiefertafel"
+        },
+        {
+          "frage": "Womit schrieben sie auf der Schiefertafel?",
+          "optionen": [
+            "mit einem Griffel",
+            "mit einem Filzstift",
+            "mit einem Kuli"
+          ],
+          "loesung": "mit einem Griffel"
+        },
+        {
+          "frage": "Wie viele Kinder saßen früher oft in einer Klasse?",
+          "optionen": [
+            "über 50",
+            "5",
+            "10"
+          ],
+          "loesung": "über 50"
+        },
+        {
+          "frage": "Worauf saßen die Kinder früher?",
+          "optionen": [
+            "auf langen Holzbänken",
+            "auf Sitzbällen",
+            "auf Sofas"
+          ],
+          "loesung": "auf langen Holzbänken"
+        },
+        {
+          "frage": "Wie mussten sich Kinder in der Schule früher meistens verhalten?",
+          "optionen": [
+            "sehr still und streng nach Regeln",
+            "so laut sie wollten",
+            "Sie durften jederzeit gehen."
+          ],
+          "loesung": "sehr still und streng nach Regeln"
+        },
+        {
+          "frage": "Wie kamen viele Kinder früher zur Schule?",
+          "optionen": [
+            "zu Fuß, oft einen weiten Weg",
+            "mit dem Elterntaxi",
+            "mit dem E-Roller"
+          ],
+          "loesung": "zu Fuß, oft einen weiten Weg"
+        },
+        {
+          "frage": "Was gibt es heute in der Schule, was es früher nicht gab?",
+          "optionen": [
+            "Computer und Tablets",
+            "Bücher",
+            "Lehrerinnen und Lehrer"
+          ],
+          "loesung": "Computer und Tablets"
+        },
+        {
+          "frage": "Was ist eine Zuckertüte (Schultüte)?",
+          "optionen": [
+            "ein Geschenk zum ersten Schultag",
+            "eine Strafe",
+            "ein Pausenbrot"
+          ],
+          "loesung": "ein Geschenk zum ersten Schultag"
+        },
+        {
+          "frage": "Wer kann dir gut erzählen, wie Schule früher war?",
+          "optionen": [
+            "Großeltern",
+            "ein Baby",
+            "dein Haustier"
+          ],
+          "loesung": "Großeltern"
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Feste im Jahr",
+      "beschreibung": "Feste und Bräuche",
+      "beispiel": "Laternen gehen an Sankt Martin",
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "regel": "Im Jahr gibt es viele Feste: Geburtstag, Karneval, Ostern, Zuckerfest, Sankt Martin, Weihnachten, Chanukka, Silvester. Menschen feiern verschiedene Feste.",
+      "blattAufgabe": "Welches Fest feierst du am liebsten? Schreibe auf, wie ihr es feiert.",
+      "aufgaben": [
+        {
+          "frage": "Wann geht man mit Laternen durch die Straßen?",
+          "optionen": [
+            "an Sankt Martin",
+            "an Ostern",
+            "an Silvester"
+          ],
+          "loesung": "an Sankt Martin"
+        },
+        {
+          "frage": "An welchem Fest sucht man bunte Eier?",
+          "optionen": [
+            "Ostern",
+            "Weihnachten",
+            "Karneval"
+          ],
+          "loesung": "Ostern"
+        },
+        {
+          "frage": "Wann feiert man den Jahreswechsel?",
+          "optionen": [
+            "an Silvester",
+            "an Ostern",
+            "am Geburtstag"
+          ],
+          "loesung": "an Silvester"
+        },
+        {
+          "frage": "Welches Fest feiern Muslime am Ende des Fastenmonats Ramadan?",
+          "optionen": [
+            "das Zuckerfest",
+            "Sankt Martin",
+            "Halloween"
+          ],
+          "loesung": "das Zuckerfest"
+        },
+        {
+          "frage": "An welchem Fest zünden Juden acht Tage lang Kerzen an?",
+          "optionen": [
+            "Chanukka",
+            "Karneval",
+            "Erntedank"
+          ],
+          "loesung": "Chanukka"
+        },
+        {
+          "frage": "Wann verkleiden sich im Rheinland viele Menschen bunt?",
+          "optionen": [
+            "im Karneval",
+            "an Weihnachten",
+            "an Ostern"
+          ],
+          "loesung": "im Karneval"
+        },
+        {
+          "frage": "Wofür bedankt man sich am Erntedankfest?",
+          "optionen": [
+            "für die Ernte",
+            "für die Ferien",
+            "für den Schnee"
+          ],
+          "loesung": "für die Ernte"
+        },
+        {
+          "frage": "Welches Fest feiert jeder Mensch einmal im Jahr?",
+          "optionen": [
+            "den Geburtstag",
+            "Weihnachten",
+            "das Zuckerfest"
+          ],
+          "loesung": "den Geburtstag"
+        },
+        {
+          "frage": "In welchem Monat ist Sankt Martin?",
+          "optionen": [
+            "November",
+            "Mai",
+            "August"
+          ],
+          "loesung": "November"
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Gemischt",
+      "beschreibung": "Alles aus der Zeitleiste",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 10,
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz."
+    }
+  ]
+}

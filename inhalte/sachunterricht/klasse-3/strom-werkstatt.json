@@ -1,0 +1,184 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "leiter": {
+    "ja": [
+      "ein Eisennagel",
+      "ein Kupferdraht",
+      "Alufolie",
+      "eine Büroklammer aus Metall",
+      "ein Schlüssel",
+      "eine Münze",
+      "ein Löffel aus Metall",
+      "eine Bleistiftmine"
+    ],
+    "nein": [
+      "ein Holzstab",
+      "ein Lineal aus Plastik",
+      "ein Gummiband",
+      "ein Glas",
+      "ein Blatt Papier",
+      "ein Wollfaden",
+      "ein Radiergummi",
+      "ein Korken"
+    ]
+  },
+  "magnet": {
+    "ja": [
+      "ein Eisennagel",
+      "eine Büroklammer aus Stahl",
+      "eine Schraube aus Eisen",
+      "eine Stecknadel",
+      "ein Kronkorken"
+    ],
+    "nein": [
+      "Alufolie",
+      "ein Holzstab",
+      "ein Glas",
+      "ein Lineal aus Plastik",
+      "ein Blatt Papier",
+      "ein Kupferdraht",
+      "ein Goldring",
+      "ein Radiergummi"
+    ]
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Stromkreis",
+      "art": "stromkreis",
+      "beschreibung": "Leuchtet die Lampe?",
+      "beispiel": "Schalter zu und kein Draht unterbrochen: Die Lampe leuchtet.",
+      "tipp": "Fahre mit dem Finger den Weg vom Pluspol über die Lampe zum Minuspol. Ist der Weg irgendwo unterbrochen?",
+      "regel": "Die Lampe leuchtet nur, wenn der Stromkreis geschlossen ist: Batterie, Lampe, Schalter und Drähte ohne Lücke."
+    },
+    {
+      "nummer": 2,
+      "name": "Leiter",
+      "art": "leiter",
+      "beschreibung": "Leitet das den Strom?",
+      "beispiel": "Metall leitet, Holz nicht.",
+      "tipp": "Die meisten Metalle leiten Strom. Holz, Plastik, Gummi, Glas und Papier leiten nicht.",
+      "regel": "Leiter (z. B. Metalle) lassen Strom durch. Nichtleiter (z. B. Holz, Plastik, Gummi, Glas) lassen keinen Strom durch."
+    },
+    {
+      "nummer": 3,
+      "name": "Magnete",
+      "art": "magnet",
+      "beschreibung": "Anziehen oder abstoßen?",
+      "beispiel": "Nordpol und Südpol ziehen sich an.",
+      "tipp": "Ungleiche Pole (N und S) ziehen sich an, gleiche Pole (N und N, S und S) stoßen sich ab. Magnete ziehen Eisen an.",
+      "regel": "Ungleiche Pole ziehen sich an, gleiche Pole stoßen sich ab. Magnete ziehen Dinge aus Eisen oder Stahl an."
+    },
+    {
+      "nummer": 4,
+      "name": "Feuer und Brandschutz",
+      "art": "quiz",
+      "beschreibung": "Was Feuer braucht und was bei Feuer zu tun ist",
+      "beispiel": "Feuer braucht Brennstoff, Luft und Wärme.",
+      "tipp": "Denk an das Feuerdreieck: Brennstoff, Luft (Sauerstoff) und Wärme.",
+      "regel": "Feuer braucht Brennstoff, Luft und Wärme (Feuerdreieck). Fehlt eins davon, geht es aus. Bei einem Brand: Ruhe bewahren, den Raum verlassen, Notruf 112 wählen.",
+      "aufgaben": [
+        {
+          "frage": "Was braucht ein Feuer zum Brennen?",
+          "optionen": [
+            "Brennstoff, Luft und Wärme",
+            "nur Wasser",
+            "Sand und Kälte"
+          ],
+          "loesung": "Brennstoff, Luft und Wärme"
+        },
+        {
+          "frage": "Wie lautet die Notrufnummer der Feuerwehr?",
+          "optionen": [
+            "112",
+            "110",
+            "123"
+          ],
+          "loesung": "112"
+        },
+        {
+          "frage": "Warum geht eine Kerze unter einem Glas aus?",
+          "optionen": [
+            "Ihr fehlt die Luft.",
+            "Das Glas ist zu kalt.",
+            "Sie hat keine Lust mehr."
+          ],
+          "loesung": "Ihr fehlt die Luft."
+        },
+        {
+          "frage": "Was tust du zuerst, wenn es in der Schule brennt?",
+          "optionen": [
+            "Ruhig bleiben und den Raum verlassen.",
+            "Meine Sachen einpacken.",
+            "Mich unter dem Tisch verstecken."
+          ],
+          "loesung": "Ruhig bleiben und den Raum verlassen."
+        },
+        {
+          "frage": "Womit kann man ein brennendes Fett nicht löschen?",
+          "optionen": [
+            "mit Wasser",
+            "mit einem Deckel",
+            "mit einer Löschdecke"
+          ],
+          "loesung": "mit Wasser"
+        },
+        {
+          "frage": "Was zeigt dir in der Schule den Weg nach draußen, wenn es brennt?",
+          "optionen": [
+            "das grüne Fluchtwegschild",
+            "das rote Stoppschild",
+            "die Schulglocke"
+          ],
+          "loesung": "das grüne Fluchtwegschild"
+        },
+        {
+          "frage": "Was musst du beim Notruf sagen?",
+          "optionen": [
+            "Wo ist es? Was ist passiert? Wer ruft an?",
+            "Nur meinen Namen.",
+            "Meine Lieblingsfarbe."
+          ],
+          "loesung": "Wo ist es? Was ist passiert? Wer ruft an?"
+        },
+        {
+          "frage": "Was ist im Brandfall gefährlich, auch wenn man keine Flammen sieht?",
+          "optionen": [
+            "der Rauch",
+            "das Licht",
+            "die Feuerwehr"
+          ],
+          "loesung": "der Rauch"
+        },
+        {
+          "frage": "Wie bewegst du dich in einem verrauchten Raum?",
+          "optionen": [
+            "gebückt oder kriechend am Boden",
+            "auf Zehenspitzen",
+            "rennend mit offenem Mund"
+          ],
+          "loesung": "gebückt oder kriechend am Boden"
+        },
+        {
+          "frage": "Wer darf Streichhölzer und Feuerzeuge benutzen?",
+          "optionen": [
+            "nur Erwachsene oder mit Erwachsenen",
+            "jedes Kind allein",
+            "niemand, nie"
+          ],
+          "loesung": "nur Erwachsene oder mit Erwachsenen"
+        },
+        {
+          "frage": "Was passiert, wenn man Sand auf ein kleines Lagerfeuer schüttet?",
+          "optionen": [
+            "Es geht aus, weil keine Luft mehr herankommt.",
+            "Es brennt stärker.",
+            "Es wird bunt."
+          ],
+          "loesung": "Es geht aus, weil keine Luft mehr herankommt."
+        }
+      ]
+    }
+  ]
+}

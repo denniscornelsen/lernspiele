@@ -1,0 +1,365 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "themen": {
+    "animals": {
+      "name": "Animals – Tiere",
+      "woerter": [
+        [
+          "dog",
+          "der Hund"
+        ],
+        [
+          "cat",
+          "die Katze"
+        ],
+        [
+          "horse",
+          "das Pferd"
+        ],
+        [
+          "cow",
+          "die Kuh"
+        ],
+        [
+          "pig",
+          "das Schwein"
+        ],
+        [
+          "sheep",
+          "das Schaf"
+        ],
+        [
+          "bird",
+          "der Vogel"
+        ],
+        [
+          "fish",
+          "der Fisch"
+        ],
+        [
+          "rabbit",
+          "das Kaninchen"
+        ],
+        [
+          "mouse",
+          "die Maus"
+        ],
+        [
+          "duck",
+          "die Ente"
+        ],
+        [
+          "lion",
+          "der Löwe"
+        ]
+      ]
+    },
+    "food": {
+      "name": "Food – Essen",
+      "woerter": [
+        [
+          "apple",
+          "der Apfel"
+        ],
+        [
+          "banana",
+          "die Banane"
+        ],
+        [
+          "bread",
+          "das Brot"
+        ],
+        [
+          "cheese",
+          "der Käse"
+        ],
+        [
+          "milk",
+          "die Milch"
+        ],
+        [
+          "water",
+          "das Wasser"
+        ],
+        [
+          "egg",
+          "das Ei"
+        ],
+        [
+          "cake",
+          "der Kuchen"
+        ],
+        [
+          "ice cream",
+          "das Eis"
+        ],
+        [
+          "carrot",
+          "die Karotte"
+        ],
+        [
+          "orange juice",
+          "der Orangensaft"
+        ],
+        [
+          "pizza",
+          "die Pizza"
+        ]
+      ]
+    },
+    "school": {
+      "name": "School – Schule",
+      "woerter": [
+        [
+          "pencil",
+          "der Bleistift"
+        ],
+        [
+          "pen",
+          "der Füller / Kuli"
+        ],
+        [
+          "rubber",
+          "der Radiergummi"
+        ],
+        [
+          "ruler",
+          "das Lineal"
+        ],
+        [
+          "book",
+          "das Buch"
+        ],
+        [
+          "bag",
+          "die Tasche"
+        ],
+        [
+          "pencil case",
+          "das Mäppchen"
+        ],
+        [
+          "scissors",
+          "die Schere"
+        ],
+        [
+          "glue",
+          "der Kleber"
+        ],
+        [
+          "teacher",
+          "die Lehrerin / der Lehrer"
+        ]
+      ]
+    },
+    "family": {
+      "name": "Family – Familie",
+      "woerter": [
+        [
+          "mother",
+          "die Mutter"
+        ],
+        [
+          "father",
+          "der Vater"
+        ],
+        [
+          "sister",
+          "die Schwester"
+        ],
+        [
+          "brother",
+          "der Bruder"
+        ],
+        [
+          "grandma",
+          "die Oma"
+        ],
+        [
+          "grandpa",
+          "der Opa"
+        ],
+        [
+          "baby",
+          "das Baby"
+        ],
+        [
+          "friend",
+          "der Freund / die Freundin"
+        ]
+      ]
+    },
+    "body": {
+      "name": "Body – Körper",
+      "woerter": [
+        [
+          "head",
+          "der Kopf"
+        ],
+        [
+          "eye",
+          "das Auge"
+        ],
+        [
+          "ear",
+          "das Ohr"
+        ],
+        [
+          "nose",
+          "die Nase"
+        ],
+        [
+          "mouth",
+          "der Mund"
+        ],
+        [
+          "hand",
+          "die Hand"
+        ],
+        [
+          "arm",
+          "der Arm"
+        ],
+        [
+          "leg",
+          "das Bein"
+        ],
+        [
+          "foot",
+          "der Fuß"
+        ],
+        [
+          "hair",
+          "die Haare"
+        ]
+      ]
+    },
+    "clothes": {
+      "name": "Clothes – Kleidung",
+      "woerter": [
+        [
+          "T-shirt",
+          "das T-Shirt"
+        ],
+        [
+          "trousers",
+          "die Hose"
+        ],
+        [
+          "shoes",
+          "die Schuhe"
+        ],
+        [
+          "dress",
+          "das Kleid"
+        ],
+        [
+          "jacket",
+          "die Jacke"
+        ],
+        [
+          "hat",
+          "der Hut"
+        ],
+        [
+          "socks",
+          "die Socken"
+        ],
+        [
+          "jumper",
+          "der Pullover"
+        ]
+      ]
+    },
+    "toys": {
+      "name": "Toys – Spielsachen",
+      "woerter": [
+        [
+          "ball",
+          "der Ball"
+        ],
+        [
+          "doll",
+          "die Puppe"
+        ],
+        [
+          "teddy",
+          "der Teddy"
+        ],
+        [
+          "kite",
+          "der Drachen"
+        ],
+        [
+          "bike",
+          "das Fahrrad"
+        ],
+        [
+          "car",
+          "das Auto"
+        ],
+        [
+          "game",
+          "das Spiel"
+        ],
+        [
+          "robot",
+          "der Roboter"
+        ]
+      ]
+    }
+  },
+  "farben": [
+    [
+      "red",
+      "rot",
+      "#e53935"
+    ],
+    [
+      "blue",
+      "blau",
+      "#1e88e5"
+    ],
+    [
+      "green",
+      "grün",
+      "#43a047"
+    ],
+    [
+      "yellow",
+      "gelb",
+      "#fdd835"
+    ],
+    [
+      "orange",
+      "orange",
+      "#fb8c00"
+    ],
+    [
+      "purple",
+      "lila",
+      "#8e24aa"
+    ],
+    [
+      "pink",
+      "rosa",
+      "#f48fb1"
+    ],
+    [
+      "brown",
+      "braun",
+      "#6d4c41"
+    ],
+    [
+      "black",
+      "schwarz",
+      "#212121"
+    ],
+    [
+      "white",
+      "weiß",
+      "#ffffff"
+    ]
+  ]
+}

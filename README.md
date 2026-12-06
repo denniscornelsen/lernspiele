@@ -1,8 +1,8 @@
 # Knobelkiste
 
 Lernspiele für die Grundschule, direkt im Browser. Ohne Installation, ohne Anmeldung, ohne Werbung.
-Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Klasse 4 (Kernlehrplan NRW) ist fertig: Deutsch, Mathe, Sachunterricht und Englisch.
-Klasse 3 kommt Fach für Fach dazu, mit denselben Spielen und einfacheren Inhalten.
+Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Klasse 3 und Klasse 4 (Kernlehrplan NRW) sind fertig: Deutsch, Mathe, Sachunterricht und Englisch.
+Klasse 3 nutzt dieselben Spiele mit einfacheren Inhalten, dazu ABC-Bücherei und Einmaleins-Rakete.
 
 ## Spiele
 
@@ -23,14 +23,14 @@ Klasse 3 kommt Fach für Fach dazu, mit denselben Spielen und einfacheren Inhalt
 | Formen-Baustelle | Mathe | Raum und Form | 3, 4 | ja, mit Lösungsblatt |
 | Größen-Markt | Mathe | Größen und Messen | 3, 4 | ja, mit Lösungsblatt |
 | Daten-Zoo | Mathe | Daten, Häufigkeiten und Wahrscheinlichkeiten | 3, 4 | ja, mit Lösungsblatt |
-| Forscher-Station | Sachunterricht | Natur und Leben | 4 | ja, mit Lösungsblatt |
-| Strom-Werkstatt | Sachunterricht | Technik und Arbeit | 4 | ja, mit Lösungsblatt |
-| Karten-Kompass | Sachunterricht | Raum, Umwelt und Mobilität | 4 | ja, mit Lösungsblatt |
-| Kinder-Rat | Sachunterricht | Mensch und Gemeinschaft | 4 | ja, mit Lösungsblatt |
-| Zeitleiste | Sachunterricht | Zeit und Kultur | 4 | ja, mit Lösungsblatt |
-| Listen & Click | Englisch | Hören | 4 | ja, Partnerblatt mit Lösungsblatt |
-| Word Wizard | Englisch | Wörter | 4 | ja, mit Lösungsblatt |
-| Sentence Builder | Englisch | Sätze und Dialoge | 4 | ja, mit Lösungsblatt |
+| Forscher-Station | Sachunterricht | Natur und Leben | 3, 4 | ja, mit Lösungsblatt |
+| Strom-Werkstatt | Sachunterricht | Technik und Arbeit | 3, 4 | ja, mit Lösungsblatt |
+| Karten-Kompass | Sachunterricht | Raum, Umwelt und Mobilität | 3, 4 | ja, mit Lösungsblatt |
+| Kinder-Rat | Sachunterricht | Mensch und Gemeinschaft | 3, 4 | ja, mit Lösungsblatt |
+| Zeitleiste | Sachunterricht | Zeit und Kultur | 3, 4 | ja, mit Lösungsblatt |
+| Listen & Click | Englisch | Hören | 3, 4 | ja, Partnerblatt mit Lösungsblatt |
+| Word Wizard | Englisch | Wörter | 3, 4 | ja, mit Lösungsblatt |
+| Sentence Builder | Englisch | Sätze und Dialoge | 3, 4 | ja, mit Lösungsblatt |
 
 ## So ist das Projekt aufgebaut
 
@@ -130,6 +130,9 @@ Alle englischen Wörter stehen in `inhalte/englisch/klasse-4/woerter.json` (nach
 dazu die Farben). Word Wizard und Listen & Click nutzen diese Datei. Die Sätze des Sentence Builders stehen in
 `sentence-builder.json` (einfach als ganzer Satz mit Punkt oder Fragezeichen). Vorgelesen wird mit einer englischen Stimme
 des Browsers. Gibt es keine, erscheint der Text.
+
+Klasse 3 (`inhalte/englisch/klasse-3/`): weniger Wörter und ein Thema „Toys“. Listen & Click kennt dafür `von` und `bis`
+(Zahlenbereich, Klasse 3: 1 bis 20) und `minuten` (Klasse 3 nur volle und halbe Stunden: `[0, 30]`).
 
 Neue Dateien bitte in `sw.js` bei `DATEIEN` eintragen und die Zahl bei `VERSION` um eins erhöhen. Änderungen erscheinen online sofort beim nächsten Laden; der Offline-Speicher wird nur genutzt, wenn das WLAN weg ist.
 

@@ -1,0 +1,392 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Klassenrat und Regeln",
+      "beschreibung": "Gemeinsam entscheiden",
+      "beispiel": "Im Klassenrat sprechen wir über Probleme.",
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "regel": "Im Klassenrat besprechen alle gemeinsam Wünsche und Probleme. Es gibt Ämter wie Leitung und Protokoll. Regeln helfen, dass sich alle wohlfühlen.",
+      "blattAufgabe": "Schreibe zwei Regeln auf, die in deiner Klasse wichtig sind.",
+      "aufgaben": [
+        {
+          "frage": "Was macht man im Klassenrat?",
+          "optionen": [
+            "Gemeinsam über Wünsche und Probleme sprechen.",
+            "Mathe-Aufgaben rechnen.",
+            "Den Klassenraum putzen."
+          ],
+          "loesung": "Gemeinsam über Wünsche und Probleme sprechen."
+        },
+        {
+          "frage": "Wer darf im Klassenrat etwas sagen?",
+          "optionen": [
+            "alle Kinder der Klasse",
+            "nur die Lehrerin",
+            "nur die besten Schüler"
+          ],
+          "loesung": "alle Kinder der Klasse"
+        },
+        {
+          "frage": "Was ist eine gute Gesprächsregel?",
+          "optionen": [
+            "Ich lasse andere ausreden.",
+            "Ich rufe einfach dazwischen.",
+            "Ich lache über andere."
+          ],
+          "loesung": "Ich lasse andere ausreden."
+        },
+        {
+          "frage": "Wie entscheidet die Klasse bei einer Abstimmung?",
+          "optionen": [
+            "Die Mehrheit entscheidet.",
+            "Das lauteste Kind entscheidet.",
+            "Wer zuerst ruft, gewinnt."
+          ],
+          "loesung": "Die Mehrheit entscheidet."
+        },
+        {
+          "frage": "Wozu gibt es Regeln in der Klasse?",
+          "optionen": [
+            "Damit sich alle wohl und sicher fühlen.",
+            "Damit niemand Spaß hat.",
+            "Damit die Lehrerin schimpfen kann."
+          ],
+          "loesung": "Damit sich alle wohl und sicher fühlen."
+        },
+        {
+          "frage": "Was schreibt das Kind mit dem Amt „Protokoll“ auf?",
+          "optionen": [
+            "was besprochen und beschlossen wurde",
+            "die Hausaufgaben",
+            "die Noten"
+          ],
+          "loesung": "was besprochen und beschlossen wurde"
+        },
+        {
+          "frage": "Wie meldest du dich, wenn du etwas sagen möchtest?",
+          "optionen": [
+            "Ich hebe die Hand.",
+            "Ich schreie laut.",
+            "Ich stehe auf und gehe nach vorne."
+          ],
+          "loesung": "Ich hebe die Hand."
+        },
+        {
+          "frage": "Was ist ein Klassendienst?",
+          "optionen": [
+            "eine Aufgabe für die Klasse, z. B. Tafel putzen",
+            "eine Strafe",
+            "ein Ausflug"
+          ],
+          "loesung": "eine Aufgabe für die Klasse, z. B. Tafel putzen"
+        },
+        {
+          "frage": "Ein Kind hält sich nicht an eine Regel. Was ist fair?",
+          "optionen": [
+            "Gemeinsam ruhig darüber sprechen.",
+            "Es auslachen.",
+            "Es nie mehr mitspielen lassen."
+          ],
+          "loesung": "Gemeinsam ruhig darüber sprechen."
+        },
+        {
+          "frage": "Was bedeutet es, wenn eine Regel für alle gilt?",
+          "optionen": [
+            "Jedes Kind muss sich daran halten.",
+            "Nur die Großen müssen sich daran halten.",
+            "Man kann sie vergessen."
+          ],
+          "loesung": "Jedes Kind muss sich daran halten."
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Gefühle und Freundschaft",
+      "beschreibung": "Gefühle zeigen, Streit lösen",
+      "beispiel": "Ich bin traurig, weil …",
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "regel": "Alle Gefühle sind in Ordnung: Freude, Wut, Angst, Trauer. Bei Streit hilft eine Ich-Botschaft: Ich bin wütend, weil du … Ich wünsche mir …",
+      "blattAufgabe": "Schreibe auf, was ein guter Freund oder eine gute Freundin für dich ist.",
+      "aufgaben": [
+        {
+          "frage": "Welches ist ein Gefühl?",
+          "optionen": [
+            "Freude",
+            "Tisch",
+            "Fahrrad"
+          ],
+          "loesung": "Freude"
+        },
+        {
+          "frage": "Wie kannst du zeigen, dass du wütend bist, ohne jemandem weh zu tun?",
+          "optionen": [
+            "Ich sage, warum ich wütend bin.",
+            "Ich haue zu.",
+            "Ich mache etwas kaputt."
+          ],
+          "loesung": "Ich sage, warum ich wütend bin."
+        },
+        {
+          "frage": "Welcher Satz ist eine Ich-Botschaft?",
+          "optionen": [
+            "Ich bin traurig, weil du mich nicht mitspielen lässt.",
+            "Du bist doof!",
+            "Geh weg!"
+          ],
+          "loesung": "Ich bin traurig, weil du mich nicht mitspielen lässt."
+        },
+        {
+          "frage": "Ein Kind sitzt allein in der Pause und sieht traurig aus. Was kannst du tun?",
+          "optionen": [
+            "Es fragen, ob es mitspielen möchte.",
+            "Es auslachen.",
+            "So tun, als ob ich es nicht sehe."
+          ],
+          "loesung": "Es fragen, ob es mitspielen möchte."
+        },
+        {
+          "frage": "Was macht eine gute Freundschaft aus?",
+          "optionen": [
+            "Man hilft sich und hält zusammen.",
+            "Man streitet jeden Tag.",
+            "Man verrät Geheimnisse."
+          ],
+          "loesung": "Man hilft sich und hält zusammen."
+        },
+        {
+          "frage": "Was kannst du tun, wenn du Angst hast?",
+          "optionen": [
+            "Mit einem Erwachsenen darüber sprechen.",
+            "Es immer für mich behalten.",
+            "Mich schämen."
+          ],
+          "loesung": "Mit einem Erwachsenen darüber sprechen."
+        },
+        {
+          "frage": "Zwei Kinder streiten sich. Was hilft?",
+          "optionen": [
+            "Beide erzählen in Ruhe, und sie suchen eine Lösung.",
+            "Sie schreien lauter.",
+            "Sie sprechen nie wieder miteinander."
+          ],
+          "loesung": "Beide erzählen in Ruhe, und sie suchen eine Lösung."
+        },
+        {
+          "frage": "Woran erkennst du, dass jemand sich freut?",
+          "optionen": [
+            "Die Person lacht oder lächelt.",
+            "Die Person weint.",
+            "Die Person runzelt die Stirn."
+          ],
+          "loesung": "Die Person lacht oder lächelt."
+        },
+        {
+          "frage": "Ist es in Ordnung, manchmal traurig zu sein?",
+          "optionen": [
+            "Ja, alle Gefühle sind in Ordnung.",
+            "Nein, das ist verboten.",
+            "Nur für Erwachsene."
+          ],
+          "loesung": "Ja, alle Gefühle sind in Ordnung."
+        },
+        {
+          "frage": "Ein Kind wird immer wieder geärgert. Was solltest du tun?",
+          "optionen": [
+            "Hilfe bei einem Erwachsenen holen.",
+            "Mitmachen.",
+            "Weglaufen und nichts sagen."
+          ],
+          "loesung": "Hilfe bei einem Erwachsenen holen."
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Kinderrechte",
+      "beschreibung": "Welche Rechte haben alle Kinder?",
+      "beispiel": "Jedes Kind hat das Recht zu spielen.",
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "regel": "Alle Kinder auf der Welt haben Rechte, z. B. auf Schule, Gesundheit, Spiel und Freizeit, Schutz vor Gewalt und eine eigene Meinung.",
+      "blattAufgabe": "Welches Kinderrecht ist dir besonders wichtig? Schreibe auf, warum.",
+      "aufgaben": [
+        {
+          "frage": "Für wen gelten die Kinderrechte?",
+          "optionen": [
+            "für alle Kinder auf der Welt",
+            "nur für Kinder in Deutschland",
+            "nur für Kinder mit guten Noten"
+          ],
+          "loesung": "für alle Kinder auf der Welt"
+        },
+        {
+          "frage": "Welches ist ein Kinderrecht?",
+          "optionen": [
+            "das Recht, zur Schule zu gehen",
+            "das Recht auf ein eigenes Handy",
+            "das Recht, nie Hausaufgaben zu machen"
+          ],
+          "loesung": "das Recht, zur Schule zu gehen"
+        },
+        {
+          "frage": "Welches ist ein Kinderrecht?",
+          "optionen": [
+            "das Recht auf Spiel und Freizeit",
+            "das Recht auf jeden Tag Pizza",
+            "das Recht, bis Mitternacht wach zu bleiben"
+          ],
+          "loesung": "das Recht auf Spiel und Freizeit"
+        },
+        {
+          "frage": "Welches ist ein Kinderrecht?",
+          "optionen": [
+            "das Recht, gesund zu leben und zum Arzt zu gehen",
+            "das Recht auf Süßigkeiten",
+            "das Recht auf einen Fernseher"
+          ],
+          "loesung": "das Recht, gesund zu leben und zum Arzt zu gehen"
+        },
+        {
+          "frage": "Was bedeutet das Recht auf eine eigene Meinung?",
+          "optionen": [
+            "Kinder dürfen sagen, was sie denken.",
+            "Kinder müssen immer still sein.",
+            "Kinder bestimmen alles allein."
+          ],
+          "loesung": "Kinder dürfen sagen, was sie denken."
+        },
+        {
+          "frage": "Darf jemand ein Kind schlagen?",
+          "optionen": [
+            "Nein, Kinder haben ein Recht auf Schutz vor Gewalt.",
+            "Ja, wenn es frech war.",
+            "Ja, aber nur Erwachsene."
+          ],
+          "loesung": "Nein, Kinder haben ein Recht auf Schutz vor Gewalt."
+        },
+        {
+          "frage": "Wer hat die Kinderrechte aufgeschrieben?",
+          "optionen": [
+            "die Vereinten Nationen (UNO)",
+            "ein Schulleiter",
+            "ein Fußballverein"
+          ],
+          "loesung": "die Vereinten Nationen (UNO)"
+        },
+        {
+          "frage": "Was kannst du tun, wenn deine Rechte verletzt werden?",
+          "optionen": [
+            "Mit einer Vertrauensperson sprechen oder die Nummer gegen Kummer anrufen.",
+            "Nichts, das ist egal.",
+            "Es niemandem sagen."
+          ],
+          "loesung": "Mit einer Vertrauensperson sprechen oder die Nummer gegen Kummer anrufen."
+        },
+        {
+          "frage": "Haben Kinder mit Behinderung die gleichen Rechte?",
+          "optionen": [
+            "Ja, alle Kinder haben die gleichen Rechte.",
+            "Nein.",
+            "Nur manchmal."
+          ],
+          "loesung": "Ja, alle Kinder haben die gleichen Rechte."
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Familie und Zusammenleben",
+      "beschreibung": "Familien sind verschieden",
+      "beispiel": "Jede Familie ist anders.",
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "regel": "Familien sind verschieden: groß oder klein, mit einem oder zwei Eltern, mit Großeltern oder Pflegeeltern. In einer Familie hilft man sich und teilt die Aufgaben.",
+      "blattAufgabe": "Wer gehört zu deiner Familie? Male oder schreibe es auf.",
+      "aufgaben": [
+        {
+          "frage": "Welcher Satz über Familien stimmt?",
+          "optionen": [
+            "Jede Familie ist anders.",
+            "Alle Familien sind gleich.",
+            "Eine Familie hat immer genau vier Personen."
+          ],
+          "loesung": "Jede Familie ist anders."
+        },
+        {
+          "frage": "Wie kannst du zu Hause helfen?",
+          "optionen": [
+            "den Tisch decken",
+            "die Tür zuknallen",
+            "Spielzeug liegen lassen"
+          ],
+          "loesung": "den Tisch decken"
+        },
+        {
+          "frage": "Wer gehört oft auch zur Familie?",
+          "optionen": [
+            "Großeltern",
+            "der Briefträger",
+            "die Busfahrerin"
+          ],
+          "loesung": "Großeltern"
+        },
+        {
+          "frage": "Was ist ein Haushaltsdienst?",
+          "optionen": [
+            "eine feste Aufgabe zu Hause, z. B. Müll rausbringen",
+            "ein Spiel",
+            "ein Fernsehprogramm"
+          ],
+          "loesung": "eine feste Aufgabe zu Hause, z. B. Müll rausbringen"
+        },
+        {
+          "frage": "Wie heißt die Mutter deiner Mutter?",
+          "optionen": [
+            "Oma",
+            "Tante",
+            "Cousine"
+          ],
+          "loesung": "Oma"
+        },
+        {
+          "frage": "Wer ist dein Cousin?",
+          "optionen": [
+            "der Sohn deines Onkels oder deiner Tante",
+            "dein Bruder",
+            "dein Opa"
+          ],
+          "loesung": "der Sohn deines Onkels oder deiner Tante"
+        },
+        {
+          "frage": "In vielen Familien werden verschiedene Sprachen gesprochen. Was ist richtig?",
+          "optionen": [
+            "Das ist ganz normal und eine Stärke.",
+            "Das ist verboten.",
+            "Das gibt es nicht."
+          ],
+          "loesung": "Das ist ganz normal und eine Stärke."
+        },
+        {
+          "frage": "Was ist wichtig, damit das Zusammenleben gut klappt?",
+          "optionen": [
+            "Rücksicht nehmen und Aufgaben teilen",
+            "Nur an sich selbst denken",
+            "Immer laut sein"
+          ],
+          "loesung": "Rücksicht nehmen und Aufgaben teilen"
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Gemischt",
+      "beschreibung": "Alles aus dem Kinder-Rat",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 10,
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz."
+    }
+  ]
+}

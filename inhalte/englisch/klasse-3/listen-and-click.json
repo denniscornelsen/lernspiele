@@ -1,0 +1,44 @@
+{
+  "klasse": 3,
+  "proRunde": 8,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Colours",
+      "art": "farbe",
+      "beschreibung": "Hör die Farbe und klicke sie an",
+      "beispiel": "red, blue, green …",
+      "tipp": "Hör noch einmal genau hin. Du kannst dir das Wort so oft anhören, wie du willst."
+    },
+    {
+      "nummer": 2,
+      "name": "Numbers",
+      "art": "zahl",
+      "von": 1,
+      "bis": 20,
+      "beschreibung": "Zahlen bis 20",
+      "beispiel": "twelve = 12",
+      "tipp": "Achtung: thirteen (13) und thirty (30) klingen ähnlich. Die -teen-Zahlen sind 13 bis 19."
+    },
+    {
+      "nummer": 3,
+      "name": "Words",
+      "art": "wort",
+      "beschreibung": "Hör das Wort und finde die Bedeutung",
+      "beispiel": "dog = der Hund",
+      "tipp": "Hör noch einmal genau hin und denk an das Thema aus dem Englischunterricht."
+    },
+    {
+      "nummer": 4,
+      "name": "What's the time?",
+      "art": "uhr",
+      "minuten": [
+        0,
+        30
+      ],
+      "beschreibung": "Volle und halbe Stunden",
+      "beispiel": "half past three = 3:30",
+      "tipp": "o'clock = volle Stunde · half past = halb (30 Minuten nach der Stunde): half past three = 3:30"
+    }
+  ]
+}
