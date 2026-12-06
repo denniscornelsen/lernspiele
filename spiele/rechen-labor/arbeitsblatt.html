@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Rechen-Labor · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+  <style>
+    .rechnungen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8mm 6mm; }
+    .rechnungen.zwei { grid-template-columns: repeat(2, 1fr); }
+    .rechnung { break-inside: avoid; }
+    .rechnung .nr { font-weight: 700; font-size: 11pt; }
+    table.kaestchen { border-collapse: collapse; margin-top: 2px; }
+    table.kaestchen td { width: 6.5mm; height: 6.5mm; border: 1px solid #aaa; text-align: center; font-size: 13pt; padding: 0; }
+    table.kaestchen tr.uebertrag td { height: 4mm; font-size: 8pt; }
+    table.kaestchen tr.ergebnis td { border-top: 2.5px solid #000; }
+    table.kaestchen tr.teil.oben td { border-top: 2.5px solid #000; }
+  </style>
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="rechnen.js"></script>
+  <script>
+    window.Knobelkiste.starteStufenBlatt({
+      titel: "Rechen-Labor",
+      fach: "mathe",
+      datei: "rechen-labor.json",
+      anzahl: 12,
+      erzeugen: function (stufe, d, anzahl, zufall) {
+        return window.Rechnen.aufgaben(stufe, d, stufe.art === "ueberschlag" ? 10 : stufe.art === "geteilt" || stufe.art === "mal2" ? 8 : 9, zufall);
+      },
+      ueberschrift: function () { return "Wähle die richtige Antwort."; },
+      darstellen: function (aufgaben, loesung, stufe) {
+        if (stufe.art === "ueberschlag") return "";
+        const zwei = stufe.art === "geteilt" || stufe.art === "mal2";
+        let html = '<section class="aufgabe"><h2><span class="nr">1</span>Rechne schriftlich in den Kästchen.</h2><div class="rechnungen' + (zwei ? " zwei" : "") + '">';
+        aufgaben.forEach(function (a, i) {
+          html += '<div class="rechnung"><span class="nr">' + (i + 1) + ")</span>" + window.Rechnen.kaestchen(a, loesung) + "</div>";
+        });
+        return html + "</div></section>";
+      }
+    });
+  </script>
+</body>
+</html>

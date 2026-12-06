@@ -64,13 +64,18 @@ body { font-size: 18px; }
 .b-liste mark { background: none; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; font-weight: 700; }
 .b-kaestchen { list-style: none; padding: 0; margin: 3px 0 0; display: flex; flex-wrap: wrap; gap: 4px 20px; }
 .b-kaestchen li::before { content: ""; display: inline-block; width: 0.85em; height: 0.85em; border: 1.5px solid #000; margin-right: 6px; vertical-align: -1px; }
-.b-kaestchen li.angekreuzt::before { background: #c0392b; border-color: #c0392b; }
+.b-kaestchen li.angekreuzt::before { content: "X"; color: #c0392b; border-color: #c0392b; font-weight: 700; font-size: 0.8em; width: 1.05em; height: 1.05em; line-height: 1.05em; text-align: center; }
+.b-bild svg { max-width: 100%; height: auto; max-height: 45mm; }
+.b-liste.zwei-spalten { columns: 2; column-gap: 10mm; }
+.b-luecke { display: inline-block; min-width: 2.2em; height: 1.7em; line-height: 1.6em; border: 1.5px solid #000; border-radius: 3px; vertical-align: -0.35em; margin: 0 0.3em; padding: 0 4px; text-align: center; }
+.b-luecke.breit { min-width: 6.5em; }
 .b-linie { display: inline-block; min-width: 45mm; border-bottom: 1px solid #000; margin-top: 4px; min-height: 1.3em; }
 .schreib-linien div { border-bottom: 1px solid #000; height: 10mm; }
 
 @page { size: A4; margin: 0; }
 @media print {
   html, body { background: #fff; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .nicht-drucken { display: none !important; }
   .blatt { margin: 0; box-shadow: none; width: 210mm; max-width: none; min-height: auto; padding: 12mm 14mm; }
   .aufgabe { break-inside: auto; }

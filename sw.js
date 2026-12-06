@@ -5,7 +5,7 @@
  * wird die gespeicherte Version gezeigt.
  * Bei neuen Dateien: VERSION erhöhen und Datei in DATEIEN eintragen.
  */
-const VERSION = "knobelkiste-v7";
+const VERSION = "knobelkiste-v10";
 const DATEIEN = [
   "./",
   "index.html",
@@ -61,7 +61,57 @@ const DATEIEN = [
   "spiele/hoer-rallye/index.html",
   "spiele/hoer-rallye/hoer.js",
   "spiele/hoer-rallye/arbeitsblatt.html",
-  "inhalte/deutsch/klasse-4/hoer-rallye.json"
+  "inhalte/deutsch/klasse-4/hoer-rallye.json",
+  "spiele/zahlen-tresor/arbeitsblatt.html",
+  "spiele/zahlen-tresor/index.html",
+  "spiele/zahlen-tresor/tresor.js",
+  "inhalte/mathe/klasse-4/zahlen-tresor.json",
+  "spiele/rechen-labor/arbeitsblatt.html",
+  "spiele/rechen-labor/index.html",
+  "spiele/rechen-labor/rechnen.js",
+  "inhalte/mathe/klasse-4/rechen-labor.json",
+  "spiele/formen-baustelle/arbeitsblatt.html",
+  "spiele/formen-baustelle/formen.js",
+  "spiele/formen-baustelle/index.html",
+  "inhalte/mathe/klasse-4/formen-baustelle.json",
+  "spiele/groessen-markt/arbeitsblatt.html",
+  "spiele/groessen-markt/groessen.js",
+  "spiele/groessen-markt/index.html",
+  "inhalte/mathe/klasse-4/groessen-markt.json",
+  "spiele/daten-zoo/arbeitsblatt.html",
+  "spiele/daten-zoo/daten.js",
+  "spiele/daten-zoo/index.html",
+  "inhalte/mathe/klasse-4/daten-zoo.json",
+  "spiele/forscher-station/arbeitsblatt.html",
+  "spiele/forscher-station/index.html",
+  "inhalte/sachunterricht/klasse-4/forscher-station.json",
+  "spiele/strom-werkstatt/arbeitsblatt.html",
+  "spiele/strom-werkstatt/index.html",
+  "spiele/strom-werkstatt/strom.js",
+  "inhalte/sachunterricht/klasse-4/strom-werkstatt.json",
+  "spiele/karten-kompass/arbeitsblatt.html",
+  "spiele/karten-kompass/index.html",
+  "spiele/karten-kompass/kompass.js",
+  "inhalte/sachunterricht/klasse-4/karten-kompass.json",
+  "spiele/kinder-rat/arbeitsblatt.html",
+  "spiele/kinder-rat/index.html",
+  "inhalte/sachunterricht/klasse-4/kinder-rat.json",
+  "spiele/zeitleiste/arbeitsblatt.html",
+  "spiele/zeitleiste/index.html",
+  "inhalte/sachunterricht/klasse-4/zeitleiste.json",
+  "spiele/listen-and-click/arbeitsblatt.html",
+  "spiele/listen-and-click/hoeren.js",
+  "spiele/listen-and-click/index.html",
+  "inhalte/englisch/klasse-4/listen-and-click.json",
+  "spiele/word-wizard/arbeitsblatt.html",
+  "spiele/word-wizard/index.html",
+  "spiele/word-wizard/wizard.js",
+  "inhalte/englisch/klasse-4/word-wizard.json",
+  "spiele/sentence-builder/arbeitsblatt.html",
+  "spiele/sentence-builder/index.html",
+  "spiele/sentence-builder/saetze.js",
+  "inhalte/englisch/klasse-4/sentence-builder.json",
+  "inhalte/englisch/klasse-4/woerter.json"
 ];
 
 self.addEventListener("install", function (event) {

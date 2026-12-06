@@ -1,0 +1,401 @@
+{
+  "klasse": 4,
+  "proRunde": 8,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Zeit messen",
+      "beschreibung": "Tag, Jahr, Jahrzehnt, Jahrhundert",
+      "beispiel": "100 Jahre = 1 Jahrhundert",
+      "regel": "1 Jahr = 12 Monate = 365 Tage (Schaltjahr 366) · 10 Jahre = 1 Jahrzehnt · 100 Jahre = 1 Jahrhundert · 1 000 Jahre = 1 Jahrtausend",
+      "blattAufgabe": "Zeichne eine Zeitleiste deines Lebens: Geburt, Kindergarten, Schule.",
+      "aufgaben": [
+        {
+          "frage": "Wie viele Jahre sind ein Jahrhundert?",
+          "optionen": [
+            "100",
+            "10",
+            "1000"
+          ],
+          "loesung": "100"
+        },
+        {
+          "frage": "Wie viele Jahre sind ein Jahrzehnt?",
+          "optionen": [
+            "10",
+            "100",
+            "12"
+          ],
+          "loesung": "10"
+        },
+        {
+          "frage": "Wie viele Monate hat ein Jahr?",
+          "optionen": [
+            "12",
+            "10",
+            "52"
+          ],
+          "loesung": "12"
+        },
+        {
+          "frage": "Wie viele Tage hat ein Schaltjahr?",
+          "optionen": [
+            "366",
+            "365",
+            "360"
+          ],
+          "loesung": "366"
+        },
+        {
+          "frage": "Was zeigt eine Zeitleiste?",
+          "optionen": [
+            "Ereignisse in der Reihenfolge, in der sie passiert sind",
+            "Die Uhrzeit",
+            "Den Wetterbericht"
+          ],
+          "loesung": "Ereignisse in der Reihenfolge, in der sie passiert sind"
+        },
+        {
+          "frage": "Was war früher: das Jahr 1950 oder das Jahr 2010?",
+          "optionen": [
+            "1950",
+            "2010",
+            "beide gleichzeitig"
+          ],
+          "loesung": "1950"
+        },
+        {
+          "frage": "Wie alt ist ein Haus, das 1926 gebaut wurde, im Jahr 2026?",
+          "optionen": [
+            "100 Jahre",
+            "10 Jahre",
+            "1000 Jahre"
+          ],
+          "loesung": "100 Jahre"
+        },
+        {
+          "frage": "Woher wissen wir etwas über früher?",
+          "optionen": [
+            "aus Quellen wie Fotos, Briefen, Funden und Erzählungen",
+            "nur aus Träumen",
+            "gar nicht"
+          ],
+          "loesung": "aus Quellen wie Fotos, Briefen, Funden und Erzählungen"
+        },
+        {
+          "frage": "Wie viele Wochen hat ein Jahr ungefähr?",
+          "optionen": [
+            "52",
+            "12",
+            "100"
+          ],
+          "loesung": "52"
+        },
+        {
+          "frage": "Wie viele Jahre sind ein Jahrtausend?",
+          "optionen": [
+            "1000",
+            "100",
+            "10 000"
+          ],
+          "loesung": "1000"
+        }
+      ],
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz."
+    },
+    {
+      "nummer": 2,
+      "name": "Früher und heute",
+      "beschreibung": "Alltag vor 100 Jahren",
+      "beispiel": "Früher wusch man Wäsche mit dem Waschbrett.",
+      "regel": "Vor etwa 100 Jahren hatten die meisten Familien kein Auto, keinen Fernseher und keine Waschmaschine. Vieles wurde mit der Hand gemacht.",
+      "blattAufgabe": "Frage deine Großeltern oder ältere Menschen: Wie war ihre Schulzeit? Schreibe zwei Sätze auf.",
+      "aufgaben": [
+        {
+          "frage": "Womit wusch man vor etwa 100 Jahren oft die Wäsche?",
+          "optionen": [
+            "mit Waschbrett und Zuber",
+            "mit der Waschmaschine",
+            "mit dem Trockner"
+          ],
+          "loesung": "mit Waschbrett und Zuber"
+        },
+        {
+          "frage": "Worauf schrieben Kinder in der Schule früher oft?",
+          "optionen": [
+            "auf eine Schiefertafel",
+            "auf ein Tablet",
+            "auf einen Laptop"
+          ],
+          "loesung": "auf eine Schiefertafel"
+        },
+        {
+          "frage": "Was gab es vor 100 Jahren in den meisten Wohnungen noch nicht?",
+          "optionen": [
+            "einen Fernseher",
+            "einen Tisch",
+            "ein Bett"
+          ],
+          "loesung": "einen Fernseher"
+        },
+        {
+          "frage": "Wie hielten die Menschen früher Essen kühl, als es keinen Kühlschrank gab?",
+          "optionen": [
+            "im kühlen Keller oder mit Eis",
+            "im Backofen",
+            "in der Sonne"
+          ],
+          "loesung": "im kühlen Keller oder mit Eis"
+        },
+        {
+          "frage": "Womit telefonieren wir heute oft?",
+          "optionen": [
+            "mit dem Handy",
+            "mit Rauchzeichen",
+            "mit der Brieftaube"
+          ],
+          "loesung": "mit dem Handy"
+        },
+        {
+          "frage": "Womit wurde früher oft geheizt?",
+          "optionen": [
+            "mit einem Ofen mit Holz oder Kohle",
+            "mit einer Klimaanlage",
+            "mit dem Handy"
+          ],
+          "loesung": "mit einem Ofen mit Holz oder Kohle"
+        },
+        {
+          "frage": "Was ist heute anders als früher in der Schule?",
+          "optionen": [
+            "Jungen und Mädchen lernen zusammen in einer Klasse.",
+            "Es gibt keine Lehrkräfte mehr.",
+            "Man lernt nicht mehr lesen."
+          ],
+          "loesung": "Jungen und Mädchen lernen zusammen in einer Klasse."
+        },
+        {
+          "frage": "Wie reisten die meisten Menschen vor 200 Jahren?",
+          "optionen": [
+            "zu Fuß, mit Pferd oder Kutsche",
+            "mit dem Flugzeug",
+            "mit dem Elektroauto"
+          ],
+          "loesung": "zu Fuß, mit Pferd oder Kutsche"
+        },
+        {
+          "frage": "Was ist eine Quelle aus der Zeit deiner Großeltern?",
+          "optionen": [
+            "ein altes Fotoalbum",
+            "ein neues Videospiel",
+            "die Zeitung von heute"
+          ],
+          "loesung": "ein altes Fotoalbum"
+        },
+        {
+          "frage": "Womit wurde abends Licht gemacht, bevor es Strom gab?",
+          "optionen": [
+            "mit Kerzen und Öllampen",
+            "mit LED-Lampen",
+            "mit Taschenlampen"
+          ],
+          "loesung": "mit Kerzen und Öllampen"
+        }
+      ],
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz."
+    },
+    {
+      "nummer": 3,
+      "name": "Steinzeit",
+      "beschreibung": "Jäger, Sammler und erste Bauern",
+      "beispiel": "Werkzeuge aus Stein",
+      "regel": "In der Steinzeit machten die Menschen Werkzeuge aus Stein, Knochen und Holz. Zuerst lebten sie als Jäger und Sammler, später als Bauern.",
+      "blattAufgabe": "Stell dir vor, du lebst in der Steinzeit. Schreibe auf, was du an einem Tag tust.",
+      "aufgaben": [
+        {
+          "frage": "Woraus machten die Menschen in der Steinzeit ihre Werkzeuge?",
+          "optionen": [
+            "aus Stein, Knochen und Holz",
+            "aus Plastik",
+            "aus Stahl"
+          ],
+          "loesung": "aus Stein, Knochen und Holz"
+        },
+        {
+          "frage": "Wie lebten die ersten Menschen der Steinzeit?",
+          "optionen": [
+            "als Jäger und Sammler",
+            "in Hochhäusern",
+            "als Fabrikarbeiter"
+          ],
+          "loesung": "als Jäger und Sammler"
+        },
+        {
+          "frage": "Was entdeckten die Menschen in der Steinzeit, um sich zu wärmen und zu kochen?",
+          "optionen": [
+            "das Feuer nutzen",
+            "den Strom",
+            "das Gas"
+          ],
+          "loesung": "das Feuer nutzen"
+        },
+        {
+          "frage": "Was malten Menschen in der Steinzeit an Höhlenwände?",
+          "optionen": [
+            "Tiere wie Pferde und Mammuts",
+            "Autos",
+            "Buchstaben"
+          ],
+          "loesung": "Tiere wie Pferde und Mammuts"
+        },
+        {
+          "frage": "Was taten die Menschen, als sie sesshaft wurden?",
+          "optionen": [
+            "Sie bauten Häuser und wurden Bauern.",
+            "Sie flogen zum Mond.",
+            "Sie bauten Burgen."
+          ],
+          "loesung": "Sie bauten Häuser und wurden Bauern."
+        },
+        {
+          "frage": "Welches Tier lebte in der Eiszeit und ist heute ausgestorben?",
+          "optionen": [
+            "das Mammut",
+            "die Kuh",
+            "der Hund"
+          ],
+          "loesung": "das Mammut"
+        },
+        {
+          "frage": "Wozu benutzte man einen Faustkeil?",
+          "optionen": [
+            "zum Schneiden und Schaben",
+            "zum Schreiben",
+            "zum Telefonieren"
+          ],
+          "loesung": "zum Schneiden und Schaben"
+        },
+        {
+          "frage": "Woher stammt unser Wissen über die Steinzeit?",
+          "optionen": [
+            "aus Funden wie Werkzeugen, Knochen und Höhlenbildern",
+            "aus alten Zeitungen",
+            "aus Filmen"
+          ],
+          "loesung": "aus Funden wie Werkzeugen, Knochen und Höhlenbildern"
+        }
+      ],
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz."
+    },
+    {
+      "nummer": 4,
+      "name": "Römer und Mittelalter",
+      "beschreibung": "Legionäre, Burgen und Ritter",
+      "beispiel": "Ritter lebten auf Burgen.",
+      "regel": "Vor etwa 2 000 Jahren kamen die Römer bis an den Rhein. Im Mittelalter (etwa 500 bis 1500) gab es Burgen, Ritter, Klöster und Marktstädte.",
+      "blattAufgabe": "Schreibe auf, wer im Mittelalter auf einer Burg lebte und arbeitete.",
+      "aufgaben": [
+        {
+          "frage": "Bis an welchen Fluss kamen die Römer in Deutschland?",
+          "optionen": [
+            "bis an den Rhein",
+            "bis an die Weser",
+            "bis an die Spree"
+          ],
+          "loesung": "bis an den Rhein"
+        },
+        {
+          "frage": "Welche Stadt in NRW wurde von den Römern gegründet?",
+          "optionen": [
+            "Köln",
+            "Bielefeld",
+            "Gütersloh"
+          ],
+          "loesung": "Köln"
+        },
+        {
+          "frage": "Wie hießen die Soldaten der Römer?",
+          "optionen": [
+            "Legionäre",
+            "Ritter",
+            "Piraten"
+          ],
+          "loesung": "Legionäre"
+        },
+        {
+          "frage": "Wo lebten Ritter im Mittelalter?",
+          "optionen": [
+            "auf Burgen",
+            "in Hochhäusern",
+            "in Höhlen"
+          ],
+          "loesung": "auf Burgen"
+        },
+        {
+          "frage": "Wer schrieb im Mittelalter oft Bücher mit der Hand ab?",
+          "optionen": [
+            "Mönche im Kloster",
+            "Ritter",
+            "Bauern"
+          ],
+          "loesung": "Mönche im Kloster"
+        },
+        {
+          "frage": "Was schützte eine Burg?",
+          "optionen": [
+            "dicke Mauern, ein Graben und eine Zugbrücke",
+            "ein Zaun aus Papier",
+            "ein Spielplatz"
+          ],
+          "loesung": "dicke Mauern, ein Graben und eine Zugbrücke"
+        },
+        {
+          "frage": "Wo kauften die Menschen im Mittelalter ein?",
+          "optionen": [
+            "auf dem Markt",
+            "im Internet",
+            "im Supermarkt"
+          ],
+          "loesung": "auf dem Markt"
+        },
+        {
+          "frage": "Was war früher: die Römerzeit oder das Mittelalter?",
+          "optionen": [
+            "die Römerzeit",
+            "das Mittelalter",
+            "beides gleichzeitig"
+          ],
+          "loesung": "die Römerzeit"
+        },
+        {
+          "frage": "Wie heißt die Burg auf dem Teutoburger Wald in Bielefeld?",
+          "optionen": [
+            "Sparrenburg",
+            "Wartburg",
+            "Neuschwanstein"
+          ],
+          "loesung": "Sparrenburg"
+        },
+        {
+          "frage": "Was trug ein Ritter im Kampf zum Schutz?",
+          "optionen": [
+            "eine Rüstung",
+            "einen Raumanzug",
+            "eine Schwimmweste"
+          ],
+          "loesung": "eine Rüstung"
+        }
+      ],
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz."
+    },
+    {
+      "nummer": 5,
+      "name": "Gemischt",
+      "beschreibung": "Quer durch die Zeit",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 10,
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz."
+    }
+  ]
+}

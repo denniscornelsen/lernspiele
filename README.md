@@ -1,7 +1,7 @@
 # Knobelkiste
 
 Lernspiele für die Grundschule, direkt im Browser. Ohne Installation, ohne Anmeldung, ohne Werbung.
-Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Deutsch Klasse 4 (Kernlehrplan NRW).
+Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Klasse 4 (Kernlehrplan NRW): Deutsch, Mathe, Sachunterricht und Englisch.
 
 ## Spiele
 
@@ -15,6 +15,19 @@ Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Wir starten mit Deutsch 
 | Satzglieder-Zug | Deutsch | Sprache untersuchen (Satzglieder) | 4 | ja, mit Lösungsblatt |
 | Wortfamilien-Garten | Deutsch | Schreiben (Wortbausteine) | 4 | ja, mit Lösungsblatt |
 | Hör-Rallye | Deutsch | Sprechen und Zuhören | 4 | ja, Partnerblatt mit Lösungsblatt |
+| Zahlen-Tresor | Mathe | Zahlen und Operationen (bis 1 Million) | 4 | ja, mit Lösungsblatt |
+| Rechen-Labor | Mathe | Zahlen und Operationen (schriftlich rechnen) | 4 | ja, Rechenkästchen mit Lösungsblatt |
+| Formen-Baustelle | Mathe | Raum und Form | 4 | ja, mit Lösungsblatt |
+| Größen-Markt | Mathe | Größen und Messen | 4 | ja, mit Lösungsblatt |
+| Daten-Zoo | Mathe | Daten, Häufigkeiten und Wahrscheinlichkeiten | 4 | ja, mit Lösungsblatt |
+| Forscher-Station | Sachunterricht | Natur und Leben | 4 | ja, mit Lösungsblatt |
+| Strom-Werkstatt | Sachunterricht | Technik und Arbeit | 4 | ja, mit Lösungsblatt |
+| Karten-Kompass | Sachunterricht | Raum, Umwelt und Mobilität | 4 | ja, mit Lösungsblatt |
+| Kinder-Rat | Sachunterricht | Mensch und Gemeinschaft | 4 | ja, mit Lösungsblatt |
+| Zeitleiste | Sachunterricht | Zeit und Kultur | 4 | ja, mit Lösungsblatt |
+| Listen & Click | Englisch | Hören | 4 | ja, Partnerblatt mit Lösungsblatt |
+| Word Wizard | Englisch | Wörter | 4 | ja, mit Lösungsblatt |
+| Sentence Builder | Englisch | Sätze und Dialoge | 4 | ja, mit Lösungsblatt |
 
 ## So ist das Projekt aufgebaut
 
@@ -70,6 +83,28 @@ In `frage` wird `**so**` fett und `[so]` farbig markiert. `tipp` erscheint nach 
 - Hör-Rallye (`hoer-rallye.json`): Farben, Formen (mit `geschlecht` m oder n für den richtigen Artikel) und Etappen.
   Die Aufträge baut das Spiel selbst. Es liest sie mit der Vorlesestimme des Browsers vor. Gibt es keine deutsche
   Stimme, steht der Auftrag als Text da. Das Arbeitsblatt ist für zwei Kinder: eins liest die Ansagekarte vor, eins malt.
+
+### Mathe
+
+Die Mathe-Aufgaben werden vom Spiel erzeugt (jedes Mal neue Zahlen). In `inhalte/mathe/klasse-4/*.json` stehen die
+Stufen mit Tipps und Merksätzen und, wo nötig, die Einstellungen: zum Beispiel `stellen` (wie viele Ziffern) im
+Rechen-Labor, `max` im Zahlen-Tresor, Einheiten im Größen-Markt. Für Klasse 3 reicht oft eine Kopie mit kleineren Zahlen.
+Sachaufgaben (Größen-Markt) und Kombinieraufgaben (Daten-Zoo) sind Vorlagen: `{a}` und `{b}` werden durch Zufallszahlen
+aus dem Bereich `[von, bis, Schritt]` ersetzt, `rechnung` ist die Rechnung dazu, zum Beispiel `"a*b+c"`.
+
+### Sachunterricht
+
+Die Fragen stehen in `inhalte/sachunterricht/klasse-4/*.json`, je Stufe bei `aufgaben` (Auswahl-Aufgaben wie oben).
+`regel` ist der Merksatz oben auf dem Arbeitsblatt, `blattAufgabe` eine Schreibaufgabe darunter. Eine Stufe mit
+`"gemischt": true` nimmt Fragen aus allen anderen Stufen. Strom-Werkstatt und Karten-Kompass erzeugen einen Teil der
+Aufgaben selbst (Stromkreise, Magnete, Karten, Kompass) aus Listen in ihrer JSON-Datei, z. B. Leiter, Müll oder Orte.
+
+### Englisch
+
+Alle englischen Wörter stehen in `inhalte/englisch/klasse-4/woerter.json` (nach Themen, jeweils `["englisch", "deutsch"]`,
+dazu die Farben). Word Wizard und Listen & Click nutzen diese Datei. Die Sätze des Sentence Builders stehen in
+`sentence-builder.json` (einfach als ganzer Satz mit Punkt oder Fragezeichen). Vorgelesen wird mit einer englischen Stimme
+des Browsers. Gibt es keine, erscheint der Text.
 
 Neue Dateien bitte in `sw.js` bei `DATEIEN` eintragen und die Zahl bei `VERSION` um eins erhöhen. Änderungen erscheinen online sofort beim nächsten Laden; der Offline-Speicher wird nur genutzt, wenn das WLAN weg ist.
 

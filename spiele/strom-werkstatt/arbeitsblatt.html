@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Strom-Werkstatt · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="strom.js"></script>
+  <script>
+    (function () {
+      const K = window.Knobelkiste;
+      K.starteStufenBlatt({
+        titel: "Strom-Werkstatt",
+        fach: "sachunterricht",
+        datei: "strom-werkstatt.json",
+        spalten: 2,
+        erzeugen: function (stufe, d, anzahl, zufall) { return window.Strom.aufgaben(stufe, d, stufe.art === "stromkreis" ? 6 : stufe.art === "magnet" ? 8 : 10, zufall); },
+        ueberschrift: function () { return "Kreuze die richtige Antwort an."; },
+        zusatz: function (stufe, loesung) {
+          if (!stufe.blattAufgabe) return "";
+          return '<section class="aufgabe"><h2><span class="nr">2</span>' + K.escape(stufe.blattAufgabe) + "</h2>" +
+            (loesung ? '<p class="loesung-text">Eigene Lösung</p>' : '<div class="schreib-linien"><div></div><div></div></div>') + "</section>";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

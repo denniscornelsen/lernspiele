@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sentence Builder · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .sb-zeile { min-height: 64px; border-bottom: 3px solid #455a64; display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; padding: 6px 0 8px; margin-bottom: 16px; }
+    .sb-vorrat { display: flex; flex-wrap: wrap; gap: 10px; }
+    .sb-karte { font: inherit; font-size: 1.3rem; font-weight: 700; background: #fff; color: var(--text); border: 3px solid #7e57c2; border-radius: 10px; padding: 8px 14px; cursor: pointer; box-shadow: var(--schatten); }
+    .sb-karte:hover { background: #f3e5f5; }
+    .sb-karte:disabled { cursor: default; }
+    .sb-zeile .sb-karte { border-color: #455a64; }
+    .sb-zeile.richtig .sb-karte { border-color: var(--gut); background: #e6f4ea; }
+    .sb-zeile.falsch .sb-karte { border-color: var(--fehler); background: #fdecea; }
+    .sb-leer { color: var(--text-leise); font-size: 0.95rem; padding-bottom: 8px; }
+    .bausteine { display: flex; gap: 4px; margin: 8px 0 12px; flex-wrap: wrap; }
+    .bausteine span { width: 34px; height: 18px; border-radius: 3px; background: #ede7f6; border: 2px dashed #b39ddb; }
+    .bausteine span.an { background: #7e57c2; border: 2px solid #4527a0; }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="saetze.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      let englischOk = false;
+      K.vorlesenPruefen(function (ok) { englischOk = ok; }, "en");
+
+      // Satz aus Wortkarten bauen: Klick auf eine Karte legt sie in die Zeile, Klick in der Zeile legt sie zurück
+      function satzbau(a, el, api) {
+        el.innerHTML = '<p class="r-frage">Bau den Satz: Klicke die Wörter in der richtigen Reihenfolge an.</p>' +
+          '<div class="sb-zeile" id="sb-zeile" data-test-antwort><span class="sb-leer">Hier entsteht dein Satz …</span></div><div class="sb-vorrat" id="sb-vorrat"></div>' +
+          '<p class="r-knoepfe"><button type="button" class="knopf klein versteckt" id="sb-hoeren">Satz anhören</button></p>';
+        const zeile = el.querySelector("#sb-zeile"), vorrat = el.querySelector("#sb-vorrat");
+        let gelegt = [];
+        let fertig = false;
+        function zeichnen() {
+          zeile.innerHTML = gelegt.length ? "" : '<span class="sb-leer">Hier entsteht dein Satz …</span>';
+          gelegt.forEach(function (i, pos) {
+            const b = document.createElement("button");
+            b.type = "button"; b.className = "sb-karte";
+            b.textContent = pos === 0 ? a.karten[i].charAt(0).toUpperCase() + a.karten[i].slice(1) : a.karten[i];
+            b.disabled = fertig;
+            b.addEventListener("click", function () { gelegt.splice(pos, 1); zeile.classList.remove("falsch"); zeichnen(); });
+            zeile.appendChild(b);
+          });
+          vorrat.innerHTML = "";
+          a.karten.forEach(function (w, i) {
+            if (gelegt.indexOf(i) >= 0) return;
+            const b = document.createElement("button");
+            b.type = "button"; b.className = "sb-karte"; b.textContent = w; b.disabled = fertig;
+            b.addEventListener("click", function () { gelegt.push(i); zeichnen(); if (gelegt.length === a.karten.length) pruefen(); });
+            vorrat.appendChild(b);
+          });
+        }
+        function text() {
+          return gelegt.map(function (i, pos) { const w = a.karten[i]; return pos === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : w; });
+        }
+        function ende() {
+          fertig = true;
+          // Doppelte Wörter: eindeutig zuordnen
+          const frei = a.karten.map(function () { return true; });
+          gelegt = a.ziel.map(function (w, pos) {
+            const i = a.karten.findIndex(function (k, j) { return frei[j] && (pos === 0 ? k.charAt(0).toUpperCase() + k.slice(1) : k) === w; });
+            frei[i] = false; return i;
+          });
+          zeichnen();
+          zeile.classList.remove("falsch"); zeile.classList.add("richtig");
+          if (englischOk) el.querySelector("#sb-hoeren").classList.remove("versteckt");
+        }
+        function pruefen() {
+          if (text().join(" ") === a.ziel.join(" ")) { ende(); api.richtig("Great! " + a.satz); if (englischOk) K.vorlesen(a.satz, "en"); return; }
+          zeile.classList.add("falsch");
+          if (api.falsch("Schau auf den Anfang: Wer tut etwas? Danach kommt das Verb. Klicke auf ein Wort in der Zeile, um es zurückzulegen.", "So heißt der Satz: " + a.satz)) ende();
+        }
+        el.querySelector("#sb-hoeren").addEventListener("click", function () { K.vorlesen(a.satz, "en"); });
+        zeichnen();
+        // Nur für automatische Tests
+        window.__testRichtig = function () {
+          gelegt = [];
+          const frei = a.karten.map(function () { return true; });
+          a.ziel.forEach(function (w, pos) {
+            const i = a.karten.findIndex(function (k, j) { return frei[j] && (pos === 0 ? k.charAt(0).toUpperCase() + k.slice(1) : k) === w; });
+            frei[i] = false; gelegt.push(i);
+          });
+          zeichnen(); pruefen();
+        };
+        window.__testFalsch = function () {
+          gelegt = a.karten.map(function (w, i) { return i; }).reverse();
+          if (text().join(" ") === a.ziel.join(" ")) gelegt = a.karten.map(function (w, i) { return i; });
+          zeichnen(); pruefen();
+        };
+      }
+
+      K.starteSpiel({
+        spielId: "sentence-builder",
+        titel: "Sentence Builder",
+        fach: "englisch",
+        datei: "sentence-builder.json",
+        anleitung: "Let's build sentences! Setze die Wörter zu einem englischen Satz zusammen. Wähle eine Stufe:",
+        stufenWort: "Level",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) { return window.Saetze.aufgaben(stufe, d, anzahl); },
+        typen: { satzbau: satzbau },
+        deko: function (el) {
+          return function (z) {
+            if (!z) { el.innerHTML = ""; return; }
+            let h = '<div class="bausteine" aria-label="' + z.geloest + ' Sätze gebaut">';
+            for (let i = 0; i < z.aufgaben.length; i++) h += '<span class="' + (i < z.geloest ? "an" : "") + '"></span>';
+            el.innerHTML = h + "</div>";
+          };
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

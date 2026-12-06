@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Sentence Builder · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+  <style>
+    .woerter span { display: inline-block; border: 1.5px solid #000; border-radius: 5px; padding: 0 6px; margin: 0 4px 3px 0; }
+    .sb-linie { border-bottom: 1px solid #000; min-height: 1.5em; margin: 2mm 0 3mm; }
+  </style>
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="saetze.js"></script>
+  <script>
+    (function () {
+      const K = window.Knobelkiste;
+      K.starteStufenBlatt({
+        titel: "Sentence Builder",
+        fach: "englisch",
+        datei: "sentence-builder.json",
+        regel: function (stufe) { return stufe.tipp; },
+        erzeugen: function (stufe, d, anzahl, zufall) { return window.Saetze.aufgaben(stufe, d, 8, zufall); },
+        ueberschrift: function () { return "Kreuze die passende Antwort an."; },
+        darstellen: function (aufgaben, loesung, stufe) {
+          if (stufe.art === "dialog") return "";
+          let html = '<section class="aufgabe"><h2><span class="nr">1</span>Ordne die Wörter und schreibe den Satz richtig auf.</h2><ol class="b-liste">';
+          aufgaben.forEach(function (a) {
+            html += '<li><div class="woerter">' + a.karten.map(function (w) { return "<span>" + K.escape(w) + "</span>"; }).join("") + "</div>" +
+              '<div class="sb-linie">' + (loesung ? '<span class="loesung-text" lang="en">' + K.escape(a.satz) + "</span>" : "") + "</div></li>";
+          });
+          return html + "</ol></section>";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

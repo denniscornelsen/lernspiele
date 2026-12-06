@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Formen-Baustelle · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+  <style>.b-bild svg { max-height: 36mm; } .b-liste > li { margin-bottom: 5mm; }</style>
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="formen.js"></script>
+  <script>
+    window.Knobelkiste.starteStufenBlatt({
+      titel: "Formen-Baustelle",
+      fach: "mathe",
+      datei: "formen-baustelle.json",
+      anzahl: 6,
+      erzeugen: function (stufe, d, anzahl, zufall) { return window.Formen.aufgaben(stufe, d, stufe.art === "koerper" ? 6 : stufe.art === "flaeche" || stufe.art === "umfang" ? 4 : 6, zufall); },
+      ueberschrift: function (stufe) {
+        return { koerper: "Schau dir die Körper an und beantworte die Fragen.", flaeche: "Bestimme den Flächeninhalt.", umfang: "Bestimme den Umfang.",
+          symmetrie: "Ist die Figur achsensymmetrisch? Kreuze an.", netz: "Ist das ein Würfelnetz? Kreuze an." }[stufe.art];
+      },
+      zusatz: function (stufe, loesung) {
+        if (stufe.art === "symmetrie") return '<section class="aufgabe"><h2><span class="nr">2</span>Male in deinem Heft selbst eine achsensymmetrische Figur.</h2></section>';
+        if (stufe.art === "netz") return '<section class="aufgabe"><h2><span class="nr">2</span>Schneide ein Würfelnetz aus Karopapier aus und falte es. Hat es geklappt?</h2></section>';
+        return "";
+      }
+    });
+  </script>
+</body>
+</html>

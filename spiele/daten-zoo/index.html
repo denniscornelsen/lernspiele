@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daten-Zoo · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .futter { display: flex; gap: 6px; margin: 8px 0 12px; flex-wrap: wrap; }
+    .futter span { width: 30px; height: 30px; border-radius: 50%; border: 3px dashed #a1887f; }
+    .futter span.an { background: #ffb300; border: 3px solid #ef6c00; }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="daten.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      K.starteSpiel({
+        spielId: "daten-zoo",
+        titel: "Daten-Zoo",
+        fach: "mathe",
+        datei: "daten-zoo.json",
+        vorlesen: true,
+        anleitung: "Im Zoo wird gezählt, gefragt und geschätzt. Für jede richtige Antwort bekommt ein Tier Futter. Wähle ein Gehege:",
+        stufenWort: "Gehege",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) { return window.Daten.aufgaben(stufe, d, anzahl); },
+        deko: function (el) {
+          return function (z) {
+            if (!z) { el.innerHTML = ""; return; }
+            let h = '<div class="futter" aria-label="' + z.geloest + ' Portionen Futter verteilt">';
+            for (let i = 0; i < z.aufgaben.length; i++) h += '<span class="' + (i < z.geloest ? "an" : "") + '"></span>';
+            el.innerHTML = h + "</div>";
+          };
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

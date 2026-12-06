@@ -1,0 +1,84 @@
+{
+  "klasse": 4,
+  "proRunde": 8,
+  "max": 1000000,
+  "stellen": [
+    "Einer",
+    "Zehner",
+    "Hunderter",
+    "Tausender",
+    "Zehntausender",
+    "Hunderttausender"
+  ],
+  "kuerzel": [
+    "E",
+    "Z",
+    "H",
+    "T",
+    "ZT",
+    "HT"
+  ],
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Stellenwerte",
+      "art": "stellenwert",
+      "beschreibung": "Welche Ziffer steht wo?",
+      "beispiel": "4[7]3 125: 7 Zehntausender",
+      "tipp": "Zähle von rechts: Einer, Zehner, Hunderter, Tausender, Zehntausender, Hunderttausender.",
+      "regel": "HT Hunderttausender · ZT Zehntausender · T Tausender · H Hunderter · Z Zehner · E Einer",
+      "blattText": "Löse die Aufgaben zu den Stellenwerten."
+    },
+    {
+      "nummer": 2,
+      "name": "Zahlen bauen",
+      "art": "zusammensetzen",
+      "beschreibung": "Aus Stellenwerten eine Zahl bauen",
+      "beispiel": "3 HT + 4 ZT + 5 E = 340 005",
+      "tipp": "Schreibe die Ziffern in eine Stellenwerttafel. Leere Stellen bekommen eine 0.",
+      "regel": "HT Hunderttausender · ZT Zehntausender · T Tausender · H Hunderter · Z Zehner · E Einer. Leere Stellen bekommen eine 0.",
+      "blattText": "Schreibe die Zahl."
+    },
+    {
+      "nummer": 3,
+      "name": "Nachbarn",
+      "art": "nachbarn",
+      "beschreibung": "Vorgänger, Nachfolger, Nachbartausender",
+      "beispiel": "Nachfolger von 99 999: 100 000",
+      "tipp": "Vorgänger ist 1 weniger, Nachfolger ist 1 mehr. Achte auf den Übergang bei 9.",
+      "regel": "Vorgänger: 1 weniger · Nachfolger: 1 mehr · Nachbartausender von 45 678: 45 000 und 46 000",
+      "blattText": "Finde die Nachbarn."
+    },
+    {
+      "nummer": 4,
+      "name": "Runden",
+      "art": "runden",
+      "beschreibung": "Auf Hunderter, Tausender, Zehntausender",
+      "beispiel": "456 789 ≈ 457 000",
+      "tipp": "Schau auf die Ziffer rechts neben der Rundungsstelle: 0 bis 4 abrunden, 5 bis 9 aufrunden.",
+      "regel": "Schau auf die Ziffer rechts neben der Rundungsstelle: 0, 1, 2, 3, 4 → abrunden. 5, 6, 7, 8, 9 → aufrunden.",
+      "blattText": "Runde."
+    },
+    {
+      "nummer": 5,
+      "name": "Vergleichen",
+      "art": "vergleichen",
+      "beschreibung": "Größer, kleiner oder gleich?",
+      "beispiel": "345 678 < 354 678",
+      "tipp": "Vergleiche die Ziffern von links nach rechts. Die erste Ziffer, die sich unterscheidet, entscheidet.",
+      "regel": "< kleiner als · > größer als · = gleich. Vergleiche von links: Die erste Ziffer, die sich unterscheidet, entscheidet.",
+      "blattText": "Setze <, > oder = ein."
+    },
+    {
+      "nummer": 6,
+      "name": "Zahlenstrahl",
+      "art": "zahlenstrahl",
+      "beschreibung": "Welche Zahl zeigt der Pfeil?",
+      "beispiel": "",
+      "tipp": "Wie groß ist ein Schritt von Strich zu Strich? Zähle dann vom Anfang aus weiter.",
+      "regel": "Finde zuerst heraus, wie groß ein Schritt von Strich zu Strich ist.",
+      "blattText": "Welche Zahl zeigt der Pfeil?",
+      "blattSpalten": 1
+    }
+  ]
+}

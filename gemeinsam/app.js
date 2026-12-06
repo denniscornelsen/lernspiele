@@ -180,39 +180,44 @@
 
   // ---------- Vorlesen (Sprachausgabe des Browsers) ----------
 
-  let deutscheStimme = null;
+  // Stimmen je Sprache ("de" oder "en"), werden beim ersten Bedarf gesucht
+  const stimmenCache = {};
 
-  function stimmeSuchen() {
+  function stimmeSuchen(sprache) {
+    sprache = sprache || "de";
     if (!("speechSynthesis" in window)) return null;
     const stimmen = speechSynthesis.getVoices();
-    deutscheStimme =
-      stimmen.find(function (s) { return s.lang === "de-DE"; }) ||
-      stimmen.find(function (s) { return s.lang && s.lang.toLowerCase().indexOf("de") === 0; }) ||
-      null;
-    return deutscheStimme;
+    const bevorzugt = { de: ["de-DE"], en: ["en-GB", "en-US"] }[sprache] || [];
+    let stimme = null;
+    bevorzugt.some(function (l) { stimme = stimmen.find(function (s) { return s.lang && s.lang.replace("_", "-") === l; }) || null; return stimme; });
+    stimme = stimme || stimmen.find(function (s) { return s.lang && s.lang.toLowerCase().indexOf(sprache) === 0; }) || null;
+    stimmenCache[sprache] = stimme;
+    return stimme;
   }
 
-  // Ruft beiVerfuegbar(true/false) auf, sobald klar ist, ob eine deutsche Stimme da ist.
-  function vorlesenPruefen(beiVerfuegbar) {
+  // Ruft beiVerfuegbar(true/false) auf, sobald klar ist, ob eine Stimme für die Sprache da ist (Standard: Deutsch).
+  function vorlesenPruefen(beiVerfuegbar, sprache) {
     if (!("speechSynthesis" in window)) { beiVerfuegbar(false); return; }
-    if (stimmeSuchen()) { beiVerfuegbar(true); return; }
+    if (stimmeSuchen(sprache)) { beiVerfuegbar(true); return; }
     let erledigt = false;
     speechSynthesis.addEventListener("voiceschanged", function () {
       if (erledigt) return;
-      if (stimmeSuchen()) { erledigt = true; beiVerfuegbar(true); }
+      if (stimmeSuchen(sprache)) { erledigt = true; beiVerfuegbar(true); }
     });
     setTimeout(function () {
-      if (!erledigt) { erledigt = true; beiVerfuegbar(!!stimmeSuchen()); }
+      if (!erledigt) { erledigt = true; beiVerfuegbar(!!stimmeSuchen(sprache)); }
     }, 1500);
   }
 
-  function vorlesen(text) {
+  function vorlesen(text, sprache) {
+    sprache = sprache || "de";
     if (!("speechSynthesis" in window)) return;
     speechSynthesis.cancel();
     const aeusserung = new SpeechSynthesisUtterance(text);
-    aeusserung.lang = "de-DE";
-    if (deutscheStimme || stimmeSuchen()) aeusserung.voice = deutscheStimme;
-    aeusserung.rate = 0.9;
+    aeusserung.lang = sprache === "en" ? "en-GB" : "de-DE";
+    const stimme = stimmenCache[sprache] || stimmeSuchen(sprache);
+    if (stimme) aeusserung.voice = stimme;
+    aeusserung.rate = sprache === "en" ? 0.85 : 0.9;
     speechSynthesis.speak(aeusserung);
   }
 

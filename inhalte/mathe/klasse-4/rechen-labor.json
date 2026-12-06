@@ -1,0 +1,24 @@
+{
+  "klasse": 4,
+  "proRunde": 6,
+  "stufen": [
+    { "nummer": 1, "name": "Addieren", "art": "plus", "stellen": [4, 6], "beschreibung": "Schriftlich plus rechnen", "beispiel": "34 567 + 8 958",
+      "tipp": "Fang bei den Einern an. Wird es 10 oder mehr, schreibe den Übertrag klein in die nächste Spalte.",
+      "regel": "Stellengerecht untereinander schreiben. Bei den Einern anfangen. Übertrag nicht vergessen!" },
+    { "nummer": 2, "name": "Subtrahieren", "art": "minus", "stellen": [4, 6], "beschreibung": "Schriftlich minus rechnen", "beispiel": "52 304 − 18 765",
+      "tipp": "Rechne von unten nach oben: Ergänze bis zur oberen Ziffer. Reicht es nicht, nimm 10 dazu und schreibe den Übertrag.",
+      "regel": "Stellengerecht untereinander schreiben. Bei den Einern anfangen. Ergänzen und Übertrag nicht vergessen!" },
+    { "nummer": 3, "name": "Mal mit einer Ziffer", "art": "mal1", "stellen": [3, 4], "beschreibung": "Schriftlich mal rechnen", "beispiel": "4 836 · 7",
+      "tipp": "Multipliziere jede Ziffer mit dem Faktor, von rechts nach links. Addiere den Übertrag dazu.",
+      "regel": "Von rechts nach links jede Ziffer mit dem Faktor malnehmen. Übertrag dazuzählen." },
+    { "nummer": 4, "name": "Mal mit zwei Ziffern", "art": "mal2", "stellen": [3, 3], "beschreibung": "Mit zweistelligem Faktor", "beispiel": "347 · 26",
+      "tipp": "Rechne erst mit der Zehnerziffer, dann mit der Einerziffer (eine Stelle nach rechts versetzt). Addiere dann beide Zeilen.",
+      "regel": "Erst mit der Zehnerziffer malnehmen, dann mit der Einerziffer (eine Stelle weiter rechts). Zum Schluss beide Zeilen addieren." },
+    { "nummer": 5, "name": "Dividieren", "art": "geteilt", "stellen": [3, 4], "beschreibung": "Schriftlich geteilt rechnen", "beispiel": "4 368 : 6",
+      "tipp": "Fang links an: Wie oft passt die Zahl hinein? Malnehmen, abziehen, nächste Ziffer herunterholen.",
+      "regel": "Von links: Wie oft passt der Teiler hinein? Malnehmen, abziehen, die nächste Ziffer herunterholen." },
+    { "nummer": 6, "name": "Überschlagen", "art": "ueberschlag", "stellen": [4, 5], "beschreibung": "Welches Ergebnis kann stimmen?", "beispiel": "3 478 + 2 391 ≈ 3 500 + 2 400",
+      "tipp": "Runde beide Zahlen und rechne im Kopf. Welches Ergebnis liegt in der Nähe?",
+      "regel": "Überschlagen: Zahlen runden und im Kopf rechnen. So merkst du, ob ein Ergebnis stimmen kann." }
+  ]
+}

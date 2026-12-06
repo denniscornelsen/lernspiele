@@ -1,0 +1,487 @@
+{
+  "klasse": 4,
+  "proRunde": 8,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Mein Körper",
+      "beschreibung": "Sinne, Knochen, Herz und Atmung",
+      "beispiel": "Wie viele Sinne hat der Mensch?",
+      "regel": "Sinne: sehen, hören, riechen, schmecken, tasten · Das Herz pumpt Blut durch den Körper · Die Lunge nimmt Sauerstoff auf.",
+      "aufgaben": [
+        {
+          "frage": "Mit welchem Sinnesorgan hörst du?",
+          "optionen": [
+            "mit den Ohren",
+            "mit der Nase",
+            "mit der Zunge"
+          ],
+          "loesung": "mit den Ohren"
+        },
+        {
+          "frage": "Wie viele Sinne hat der Mensch (sehen, hören, riechen, schmecken, tasten)?",
+          "optionen": [
+            "5",
+            "3",
+            "8"
+          ],
+          "loesung": "5"
+        },
+        {
+          "frage": "Was pumpt das Blut durch den Körper?",
+          "optionen": [
+            "das Herz",
+            "die Lunge",
+            "der Magen"
+          ],
+          "loesung": "das Herz"
+        },
+        {
+          "frage": "Welches Organ nimmt beim Atmen den Sauerstoff aus der Luft auf?",
+          "optionen": [
+            "die Lunge",
+            "das Herz",
+            "die Leber"
+          ],
+          "loesung": "die Lunge"
+        },
+        {
+          "frage": "Was schützt das Gehirn?",
+          "optionen": [
+            "der Schädel",
+            "die Rippen",
+            "das Becken"
+          ],
+          "loesung": "der Schädel"
+        },
+        {
+          "frage": "Was schützen die Rippen?",
+          "optionen": [
+            "Herz und Lunge",
+            "das Gehirn",
+            "die Füße"
+          ],
+          "loesung": "Herz und Lunge"
+        },
+        {
+          "frage": "Wie heißt die Verbindung zwischen zwei Knochen, die sich bewegen lässt?",
+          "optionen": [
+            "Gelenk",
+            "Muskel",
+            "Sehne"
+          ],
+          "loesung": "Gelenk"
+        },
+        {
+          "frage": "Was bewegt die Knochen?",
+          "optionen": [
+            "die Muskeln",
+            "die Haare",
+            "die Nägel"
+          ],
+          "loesung": "die Muskeln"
+        },
+        {
+          "frage": "Mit welchem Sinnesorgan tastest du, ob etwas warm oder kalt ist?",
+          "optionen": [
+            "mit der Haut",
+            "mit den Augen",
+            "mit den Ohren"
+          ],
+          "loesung": "mit der Haut"
+        },
+        {
+          "frage": "Was gehört zu einer gesunden Ernährung?",
+          "optionen": [
+            "viel Obst und Gemüse",
+            "jeden Tag Süßigkeiten",
+            "fast nur Limonade"
+          ],
+          "loesung": "viel Obst und Gemüse"
+        },
+        {
+          "frage": "Wohin gelangt das Essen nach dem Schlucken zuerst?",
+          "optionen": [
+            "in die Speiseröhre",
+            "in die Lunge",
+            "ins Herz"
+          ],
+          "loesung": "in die Speiseröhre"
+        },
+        {
+          "frage": "Warum ist Schlaf wichtig?",
+          "optionen": [
+            "Der Körper erholt sich.",
+            "Man wird dabei größer als 2 Meter.",
+            "Damit man nichts trinken muss."
+          ],
+          "loesung": "Der Körper erholt sich."
+        }
+      ],
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz der Station."
+    },
+    {
+      "nummer": 2,
+      "name": "Wasser",
+      "beschreibung": "fest, flüssig, gasförmig und der Wasserkreislauf",
+      "beispiel": "Eis schmilzt zu Wasser.",
+      "regel": "Wasser gibt es fest (Eis), flüssig (Wasser) und gasförmig (Wasserdampf). Bei 0 °C gefriert es, bei 100 °C kocht es.",
+      "aufgaben": [
+        {
+          "frage": "Wie nennt man Wasser im festen Zustand?",
+          "optionen": [
+            "Eis",
+            "Dampf",
+            "Nebel"
+          ],
+          "loesung": "Eis"
+        },
+        {
+          "frage": "Bei wie viel Grad Celsius gefriert Wasser?",
+          "optionen": [
+            "0 °C",
+            "10 °C",
+            "100 °C"
+          ],
+          "loesung": "0 °C"
+        },
+        {
+          "frage": "Bei wie viel Grad Celsius kocht Wasser?",
+          "optionen": [
+            "100 °C",
+            "50 °C",
+            "30 °C"
+          ],
+          "loesung": "100 °C"
+        },
+        {
+          "frage": "Was passiert, wenn Eis warm wird?",
+          "optionen": [
+            "Es schmilzt.",
+            "Es verdampft sofort.",
+            "Es wird härter."
+          ],
+          "loesung": "Es schmilzt."
+        },
+        {
+          "frage": "Wie heißt es, wenn Wasser in einer Pfütze in der Sonne langsam verschwindet?",
+          "optionen": [
+            "verdunsten",
+            "gefrieren",
+            "schmelzen"
+          ],
+          "loesung": "verdunsten"
+        },
+        {
+          "frage": "Woraus bestehen Wolken?",
+          "optionen": [
+            "aus winzigen Wassertröpfchen",
+            "aus Rauch",
+            "aus Watte"
+          ],
+          "loesung": "aus winzigen Wassertröpfchen"
+        },
+        {
+          "frage": "Was fällt aus den Wolken, wenn die Tropfen zu schwer werden?",
+          "optionen": [
+            "Regen",
+            "Sand",
+            "Staub"
+          ],
+          "loesung": "Regen"
+        },
+        {
+          "frage": "Was gehört zum Wasserkreislauf?",
+          "optionen": [
+            "verdunsten, Wolken bilden, regnen",
+            "schmelzen, kochen, essen",
+            "pflanzen, gießen, ernten"
+          ],
+          "loesung": "verdunsten, Wolken bilden, regnen"
+        },
+        {
+          "frage": "Welcher Gegenstand schwimmt im Wasser?",
+          "optionen": [
+            "ein Korken",
+            "ein Stein",
+            "ein Schlüssel"
+          ],
+          "loesung": "ein Korken"
+        },
+        {
+          "frage": "Wie heißt Wasser, das man trinken kann?",
+          "optionen": [
+            "Trinkwasser",
+            "Abwasser",
+            "Salzwasser"
+          ],
+          "loesung": "Trinkwasser"
+        },
+        {
+          "frage": "Wie kannst du Wasser sparen?",
+          "optionen": [
+            "beim Zähneputzen den Hahn zudrehen",
+            "lange baden",
+            "den Hahn laufen lassen"
+          ],
+          "loesung": "beim Zähneputzen den Hahn zudrehen"
+        },
+        {
+          "frage": "Wohin fließt das Wasser aus der Toilette?",
+          "optionen": [
+            "in die Kläranlage",
+            "direkt ins Trinkglas",
+            "in die Wolken"
+          ],
+          "loesung": "in die Kläranlage"
+        }
+      ],
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz der Station."
+    },
+    {
+      "nummer": 3,
+      "name": "Tiere im Wald",
+      "beschreibung": "Nahrungsketten und Lebensräume",
+      "beispiel": "Eichel → Eichhörnchen → Fuchs (Nahrungskette)",
+      "regel": "Nahrungskette: Pflanze → Pflanzenfresser → Fleischfresser. Am Anfang steht immer eine Pflanze.",
+      "aufgaben": [
+        {
+          "frage": "Was steht am Anfang jeder Nahrungskette?",
+          "optionen": [
+            "eine Pflanze",
+            "ein Fuchs",
+            "ein Mensch"
+          ],
+          "loesung": "eine Pflanze"
+        },
+        {
+          "frage": "Welches Tier ist ein Pflanzenfresser?",
+          "optionen": [
+            "das Reh",
+            "der Fuchs",
+            "der Habicht"
+          ],
+          "loesung": "das Reh"
+        },
+        {
+          "frage": "Welches Tier frisst andere Tiere?",
+          "optionen": [
+            "der Fuchs",
+            "das Reh",
+            "der Hase"
+          ],
+          "loesung": "der Fuchs"
+        },
+        {
+          "frage": "Welche Nahrungskette ist richtig?",
+          "optionen": [
+            "Gras → Maus → Eule",
+            "Eule → Maus → Gras",
+            "Maus → Gras → Eule"
+          ],
+          "loesung": "Gras → Maus → Eule"
+        },
+        {
+          "frage": "Was macht der Igel im Winter?",
+          "optionen": [
+            "Winterschlaf",
+            "Er fliegt in den Süden.",
+            "Er baut ein Nest im Wasser."
+          ],
+          "loesung": "Winterschlaf"
+        },
+        {
+          "frage": "Was macht das Eichhörnchen im Herbst?",
+          "optionen": [
+            "Es versteckt Nüsse als Vorrat.",
+            "Es macht Winterschlaf ohne Vorrat.",
+            "Es zieht nach Afrika."
+          ],
+          "loesung": "Es versteckt Nüsse als Vorrat."
+        },
+        {
+          "frage": "Welcher Vogel fliegt im Herbst in den Süden?",
+          "optionen": [
+            "die Schwalbe",
+            "der Spatz",
+            "die Amsel"
+          ],
+          "loesung": "die Schwalbe"
+        },
+        {
+          "frage": "Wie nennt man Tiere, die nachts aktiv sind?",
+          "optionen": [
+            "nachtaktiv",
+            "tagaktiv",
+            "wasseraktiv"
+          ],
+          "loesung": "nachtaktiv"
+        },
+        {
+          "frage": "Welches Tier ist nachtaktiv?",
+          "optionen": [
+            "die Eule",
+            "die Biene",
+            "das Eichhörnchen"
+          ],
+          "loesung": "die Eule"
+        },
+        {
+          "frage": "Woran erkennt man einen Laubbaum?",
+          "optionen": [
+            "Er hat Blätter.",
+            "Er hat Nadeln.",
+            "Er hat keine Wurzeln."
+          ],
+          "loesung": "Er hat Blätter."
+        },
+        {
+          "frage": "Welcher Baum ist ein Nadelbaum?",
+          "optionen": [
+            "die Fichte",
+            "die Buche",
+            "die Eiche"
+          ],
+          "loesung": "die Fichte"
+        },
+        {
+          "frage": "Welche Stockwerke hat der Wald von unten nach oben?",
+          "optionen": [
+            "Moos, Kräuter, Sträucher, Bäume",
+            "Bäume, Moos, Sträucher, Kräuter",
+            "Sträucher, Bäume, Moos, Kräuter"
+          ],
+          "loesung": "Moos, Kräuter, Sträucher, Bäume"
+        }
+      ],
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz der Station."
+    },
+    {
+      "nummer": 4,
+      "name": "Pflanzen",
+      "beschreibung": "Teile einer Pflanze, was sie zum Wachsen brauchen",
+      "beispiel": "Die Wurzel nimmt Wasser auf.",
+      "regel": "Pflanzen brauchen Licht, Wasser, Luft und Nährstoffe aus dem Boden. Teile: Wurzel, Stängel, Blätter, Blüte.",
+      "aufgaben": [
+        {
+          "frage": "Welcher Teil der Pflanze nimmt Wasser aus dem Boden auf?",
+          "optionen": [
+            "die Wurzel",
+            "die Blüte",
+            "das Blatt"
+          ],
+          "loesung": "die Wurzel"
+        },
+        {
+          "frage": "Was braucht eine Pflanze zum Wachsen?",
+          "optionen": [
+            "Licht, Wasser und Luft",
+            "nur Dunkelheit",
+            "nur Salz"
+          ],
+          "loesung": "Licht, Wasser und Luft"
+        },
+        {
+          "frage": "Was transportiert das Wasser von der Wurzel nach oben?",
+          "optionen": [
+            "der Stängel",
+            "die Blüte",
+            "die Frucht"
+          ],
+          "loesung": "der Stängel"
+        },
+        {
+          "frage": "Wer bestäubt viele Blüten?",
+          "optionen": [
+            "Bienen",
+            "Regenwürmer",
+            "Fische"
+          ],
+          "loesung": "Bienen"
+        },
+        {
+          "frage": "Woraus wächst eine neue Pflanze?",
+          "optionen": [
+            "aus einem Samen",
+            "aus einem Stein",
+            "aus einem Blatt Papier"
+          ],
+          "loesung": "aus einem Samen"
+        },
+        {
+          "frage": "Was entsteht aus einer bestäubten Blüte?",
+          "optionen": [
+            "eine Frucht mit Samen",
+            "eine Wurzel",
+            "ein Stein"
+          ],
+          "loesung": "eine Frucht mit Samen"
+        },
+        {
+          "frage": "Welche Farbe haben die meisten Blätter?",
+          "optionen": [
+            "grün",
+            "blau",
+            "schwarz"
+          ],
+          "loesung": "grün"
+        },
+        {
+          "frage": "Was stellen grüne Blätter mit Hilfe von Sonnenlicht her?",
+          "optionen": [
+            "Nährstoffe (Zucker)",
+            "Plastik",
+            "Strom"
+          ],
+          "loesung": "Nährstoffe (Zucker)"
+        },
+        {
+          "frage": "Was geben Pflanzen an die Luft ab, das wir zum Atmen brauchen?",
+          "optionen": [
+            "Sauerstoff",
+            "Rauch",
+            "Staub"
+          ],
+          "loesung": "Sauerstoff"
+        },
+        {
+          "frage": "Was ist ein Frühblüher?",
+          "optionen": [
+            "das Schneeglöckchen",
+            "die Sonnenblume",
+            "die Kartoffel"
+          ],
+          "loesung": "das Schneeglöckchen"
+        },
+        {
+          "frage": "Wie heißt der Teil der Kartoffel, den wir essen?",
+          "optionen": [
+            "Knolle",
+            "Blüte",
+            "Samen"
+          ],
+          "loesung": "Knolle"
+        },
+        {
+          "frage": "Warum soll man im Wald keine Pflanzen ausreißen?",
+          "optionen": [
+            "Sie sind Lebensraum und Nahrung für Tiere.",
+            "Weil sie aus Plastik sind.",
+            "Weil sie sofort nachwachsen."
+          ],
+          "loesung": "Sie sind Lebensraum und Nahrung für Tiere."
+        }
+      ],
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz der Station."
+    },
+    {
+      "nummer": 5,
+      "name": "Gemischt",
+      "beschreibung": "Alles aus der Forscher-Station",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 10,
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz der Station."
+    }
+  ]
+}

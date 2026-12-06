@@ -1,0 +1,421 @@
+{
+  "klasse": 4,
+  "proRunde": 8,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Kinderrechte",
+      "beschreibung": "Welche Rechte haben alle Kinder?",
+      "beispiel": "Jedes Kind hat das Recht zu lernen.",
+      "regel": "Alle Kinder auf der Welt haben Rechte, z. B. auf Bildung, Gesundheit, Spiel und Freizeit, Schutz vor Gewalt und eine eigene Meinung.",
+      "blattAufgabe": "Welches Kinderrecht ist dir besonders wichtig? Schreibe auf, warum.",
+      "aufgaben": [
+        {
+          "frage": "Für wen gelten die Kinderrechte?",
+          "optionen": [
+            "für alle Kinder auf der Welt",
+            "nur für Kinder in Deutschland",
+            "nur für Kinder mit guten Noten"
+          ],
+          "loesung": "für alle Kinder auf der Welt"
+        },
+        {
+          "frage": "Welches ist ein Kinderrecht?",
+          "optionen": [
+            "das Recht auf Bildung",
+            "das Recht auf ein eigenes Handy",
+            "das Recht, nie Hausaufgaben zu machen"
+          ],
+          "loesung": "das Recht auf Bildung"
+        },
+        {
+          "frage": "Welches ist ein Kinderrecht?",
+          "optionen": [
+            "das Recht auf Spiel und Freizeit",
+            "das Recht auf jeden Tag Pizza",
+            "das Recht, Auto zu fahren"
+          ],
+          "loesung": "das Recht auf Spiel und Freizeit"
+        },
+        {
+          "frage": "Was bedeutet das Recht auf Schutz vor Gewalt?",
+          "optionen": [
+            "Niemand darf Kinder schlagen oder verletzen.",
+            "Kinder dürfen andere schlagen.",
+            "Kinder müssen immer drinnen bleiben."
+          ],
+          "loesung": "Niemand darf Kinder schlagen oder verletzen."
+        },
+        {
+          "frage": "Was bedeutet das Recht auf eine eigene Meinung?",
+          "optionen": [
+            "Kinder dürfen sagen, was sie denken, und werden gehört.",
+            "Kinder müssen immer still sein.",
+            "Nur Erwachsene dürfen etwas sagen."
+          ],
+          "loesung": "Kinder dürfen sagen, was sie denken, und werden gehört."
+        },
+        {
+          "frage": "Welches Recht ist gemeint: Kranke Kinder bekommen Hilfe von einer Ärztin oder einem Arzt.",
+          "optionen": [
+            "Recht auf Gesundheit",
+            "Recht auf Freizeit",
+            "Recht auf einen Namen"
+          ],
+          "loesung": "Recht auf Gesundheit"
+        },
+        {
+          "frage": "Wie heißt der Vertrag, in dem die Kinderrechte stehen?",
+          "optionen": [
+            "UN-Kinderrechtskonvention",
+            "Schulordnung",
+            "Fußballregeln"
+          ],
+          "loesung": "UN-Kinderrechtskonvention"
+        },
+        {
+          "frage": "An wen können sich Kinder wenden, wenn ihre Rechte verletzt werden?",
+          "optionen": [
+            "an eine Vertrauensperson, z. B. Lehrerin oder Eltern",
+            "an niemanden",
+            "nur an die Polizei in einem anderen Land"
+          ],
+          "loesung": "an eine Vertrauensperson, z. B. Lehrerin oder Eltern"
+        },
+        {
+          "frage": "Welches Recht hat jedes Kind von Geburt an?",
+          "optionen": [
+            "das Recht auf einen Namen",
+            "das Recht auf ein Pony",
+            "das Recht auf ein eigenes Haus"
+          ],
+          "loesung": "das Recht auf einen Namen"
+        },
+        {
+          "frage": "Wer hat auch Pflichten, damit die Kinderrechte eingehalten werden?",
+          "optionen": [
+            "Eltern, Schule und Staat",
+            "nur die Kinder selbst",
+            "niemand"
+          ],
+          "loesung": "Eltern, Schule und Staat"
+        }
+      ],
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "blattAnzahl": 6
+    },
+    {
+      "nummer": 2,
+      "name": "Demokratie in der Klasse",
+      "beschreibung": "Klassenrat, wählen und abstimmen",
+      "beispiel": "Die Mehrheit entscheidet.",
+      "regel": "In einer Demokratie entscheiden alle gemeinsam. Bei einer Abstimmung gewinnt die Mehrheit. Jede Stimme zählt gleich viel.",
+      "blattAufgabe": "Schreibe ein Thema auf, über das ihr im Klassenrat sprechen könntet.",
+      "aufgaben": [
+        {
+          "frage": "Was bedeutet Mehrheit?",
+          "optionen": [
+            "die meisten Stimmen",
+            "die lautesten Stimmen",
+            "die Stimme der Lehrerin allein"
+          ],
+          "loesung": "die meisten Stimmen"
+        },
+        {
+          "frage": "In der Klasse stimmen 14 Kinder für Ausflug A und 9 Kinder für Ausflug B. Was wird gemacht?",
+          "optionen": [
+            "Ausflug A",
+            "Ausflug B",
+            "beide Ausflüge"
+          ],
+          "loesung": "Ausflug A"
+        },
+        {
+          "frage": "Was ist ein Klassenrat?",
+          "optionen": [
+            "Ein Treffen, bei dem die Klasse über Probleme und Wünsche spricht",
+            "Ein Rat, den die Lehrerin allein gibt",
+            "Ein Mathetest"
+          ],
+          "loesung": "Ein Treffen, bei dem die Klasse über Probleme und Wünsche spricht"
+        },
+        {
+          "frage": "Was ist eine geheime Wahl?",
+          "optionen": [
+            "Niemand sieht, wen ich wähle.",
+            "Alle rufen ihre Wahl laut.",
+            "Nur einer darf wählen."
+          ],
+          "loesung": "Niemand sieht, wen ich wähle."
+        },
+        {
+          "frage": "Was macht eine Klassensprecherin oder ein Klassensprecher?",
+          "optionen": [
+            "Sie oder er vertritt die Wünsche der Klasse.",
+            "Sie oder er bestimmt alles allein.",
+            "Sie oder er schreibt die Noten."
+          ],
+          "loesung": "Sie oder er vertritt die Wünsche der Klasse."
+        },
+        {
+          "frage": "Wie viele Stimmen hat jedes Kind bei einer Abstimmung in der Klasse?",
+          "optionen": [
+            "eine",
+            "so viele, wie es will",
+            "keine"
+          ],
+          "loesung": "eine"
+        },
+        {
+          "frage": "Was ist wichtig bei einer Diskussion?",
+          "optionen": [
+            "andere ausreden lassen",
+            "dazwischenrufen",
+            "nur selbst reden"
+          ],
+          "loesung": "andere ausreden lassen"
+        },
+        {
+          "frage": "Wie heißt die Staatsform in Deutschland, in der das Volk wählt?",
+          "optionen": [
+            "Demokratie",
+            "Königreich",
+            "Diktatur"
+          ],
+          "loesung": "Demokratie"
+        },
+        {
+          "frage": "Ab welchem Alter darf man in Deutschland den Bundestag wählen?",
+          "optionen": [
+            "ab 18 Jahren",
+            "ab 6 Jahren",
+            "ab 10 Jahren"
+          ],
+          "loesung": "ab 18 Jahren"
+        },
+        {
+          "frage": "Was passiert mit der Meinung der Minderheit nach einer Abstimmung?",
+          "optionen": [
+            "Sie wird respektiert, auch wenn sie nicht gewonnen hat.",
+            "Sie wird ausgelacht.",
+            "Sie wird verboten."
+          ],
+          "loesung": "Sie wird respektiert, auch wenn sie nicht gewonnen hat."
+        }
+      ],
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz."
+    },
+    {
+      "nummer": 3,
+      "name": "Gut zusammenleben",
+      "beschreibung": "Regeln, Streit lösen, Vielfalt",
+      "beispiel": "Ich-Botschaft: Ich bin traurig, weil …",
+      "regel": "Regeln helfen beim Zusammenleben. Bei Streit: ruhig bleiben, Ich-Botschaften benutzen, zuhören und gemeinsam eine Lösung suchen.",
+      "blattAufgabe": "Schreibe eine Ich-Botschaft für diesen Streit: Jemand nimmt dir immer den Ball weg.",
+      "aufgaben": [
+        {
+          "frage": "Welche Ich-Botschaft ist richtig?",
+          "optionen": [
+            "Ich bin traurig, wenn du mich auslachst.",
+            "Du bist doof!",
+            "Immer lachst du alle aus!"
+          ],
+          "loesung": "Ich bin traurig, wenn du mich auslachst."
+        },
+        {
+          "frage": "Was hilft bei einem Streit?",
+          "optionen": [
+            "ruhig miteinander reden und zuhören",
+            "laut schreien",
+            "weglaufen und nie wieder reden"
+          ],
+          "loesung": "ruhig miteinander reden und zuhören"
+        },
+        {
+          "frage": "Warum gibt es Regeln in der Klasse?",
+          "optionen": [
+            "Damit alle gut zusammen lernen können",
+            "Damit die Lehrerin schimpfen kann",
+            "Damit es langweilig ist"
+          ],
+          "loesung": "Damit alle gut zusammen lernen können"
+        },
+        {
+          "frage": "Was ist ein Streitschlichter?",
+          "optionen": [
+            "Ein Kind, das hilft, einen Streit friedlich zu lösen",
+            "Ein Kind, das immer gewinnt",
+            "Ein Schiedsrichter beim Fußball"
+          ],
+          "loesung": "Ein Kind, das hilft, einen Streit friedlich zu lösen"
+        },
+        {
+          "frage": "In deiner Klasse sprechen Kinder verschiedene Sprachen. Was ist richtig?",
+          "optionen": [
+            "Das ist eine Bereicherung, wir können voneinander lernen.",
+            "Andere Sprachen sind in der Klasse verboten.",
+            "Man darf nicht miteinander spielen."
+          ],
+          "loesung": "Das ist eine Bereicherung, wir können voneinander lernen."
+        },
+        {
+          "frage": "Ein Kind wird immer ausgeschlossen. Was kannst du tun?",
+          "optionen": [
+            "Es zum Mitspielen einladen und Hilfe holen",
+            "Mitlachen",
+            "Wegschauen"
+          ],
+          "loesung": "Es zum Mitspielen einladen und Hilfe holen"
+        },
+        {
+          "frage": "Was bedeutet Respekt?",
+          "optionen": [
+            "Andere so behandeln, wie man selbst behandelt werden möchte",
+            "Immer recht haben wollen",
+            "Andere auslachen"
+          ],
+          "loesung": "Andere so behandeln, wie man selbst behandelt werden möchte"
+        },
+        {
+          "frage": "Was ist Mobbing?",
+          "optionen": [
+            "Jemand wird immer wieder absichtlich geärgert oder ausgeschlossen.",
+            "Einmal aus Versehen anrempeln",
+            "Gemeinsam Fußball spielen"
+          ],
+          "loesung": "Jemand wird immer wieder absichtlich geärgert oder ausgeschlossen."
+        },
+        {
+          "frage": "Wem kannst du sagen, wenn dich jemand im Internet beleidigt?",
+          "optionen": [
+            "Eltern oder Lehrkräften",
+            "niemandem",
+            "dem Beleidiger noch mehr Nachrichten schreiben"
+          ],
+          "loesung": "Eltern oder Lehrkräften"
+        },
+        {
+          "frage": "Was gehört zu einem fairen Spiel?",
+          "optionen": [
+            "Regeln einhalten und verlieren können",
+            "Schummeln",
+            "Andere schubsen"
+          ],
+          "loesung": "Regeln einhalten und verlieren können"
+        }
+      ],
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz.",
+      "blattAnzahl": 6
+    },
+    {
+      "nummer": 4,
+      "name": "Gemeinde und Land",
+      "beschreibung": "Rathaus, NRW und Deutschland",
+      "beispiel": "Düsseldorf ist die Hauptstadt von NRW.",
+      "regel": "Die Stadt wird vom Rat und der Bürgermeisterin oder dem Bürgermeister geleitet (Rathaus). Hauptstadt von NRW: Düsseldorf. Hauptstadt von Deutschland: Berlin.",
+      "blattAufgabe": "Schreibe auf, was in deiner Stadt oder deinem Stadtteil verbessert werden sollte.",
+      "aufgaben": [
+        {
+          "frage": "Wie heißt die Hauptstadt von Nordrhein-Westfalen?",
+          "optionen": [
+            "Düsseldorf",
+            "Köln",
+            "Bielefeld"
+          ],
+          "loesung": "Düsseldorf"
+        },
+        {
+          "frage": "Wie heißt die Hauptstadt von Deutschland?",
+          "optionen": [
+            "Berlin",
+            "München",
+            "Hamburg"
+          ],
+          "loesung": "Berlin"
+        },
+        {
+          "frage": "Wo arbeitet die Bürgermeisterin oder der Bürgermeister?",
+          "optionen": [
+            "im Rathaus",
+            "im Krankenhaus",
+            "in der Bäckerei"
+          ],
+          "loesung": "im Rathaus"
+        },
+        {
+          "frage": "Wer bezahlt Schulen, Spielplätze und Straßen in der Stadt?",
+          "optionen": [
+            "die Stadt mit Steuergeldern",
+            "die Kinder mit Taschengeld",
+            "niemand"
+          ],
+          "loesung": "die Stadt mit Steuergeldern"
+        },
+        {
+          "frage": "Wie viele Bundesländer hat Deutschland?",
+          "optionen": [
+            "16",
+            "10",
+            "25"
+          ],
+          "loesung": "16"
+        },
+        {
+          "frage": "In welchem Bundesland liegt Bielefeld?",
+          "optionen": [
+            "Nordrhein-Westfalen",
+            "Bayern",
+            "Niedersachsen"
+          ],
+          "loesung": "Nordrhein-Westfalen"
+        },
+        {
+          "frage": "Welcher große Fluss fließt durch Nordrhein-Westfalen?",
+          "optionen": [
+            "der Rhein",
+            "die Donau",
+            "die Elbe"
+          ],
+          "loesung": "der Rhein"
+        },
+        {
+          "frage": "Wie heißt das Parlament von Nordrhein-Westfalen?",
+          "optionen": [
+            "Landtag",
+            "Klassenrat",
+            "Stadtbücherei"
+          ],
+          "loesung": "Landtag"
+        },
+        {
+          "frage": "Was ist die Aufgabe der Feuerwehr?",
+          "optionen": [
+            "Brände löschen und Menschen retten",
+            "Briefe austragen",
+            "Brot backen"
+          ],
+          "loesung": "Brände löschen und Menschen retten"
+        },
+        {
+          "frage": "Welche Telefonnummer wählst du im Notfall für Feuerwehr und Rettungsdienst?",
+          "optionen": [
+            "112",
+            "110",
+            "911"
+          ],
+          "loesung": "112"
+        }
+      ],
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz."
+    },
+    {
+      "nummer": 5,
+      "name": "Gemischt",
+      "beschreibung": "Alles aus dem Kinder-Rat",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 10,
+      "tipp": "Lies die Frage noch einmal genau. Denk an den Merksatz."
+    }
+  ]
+}

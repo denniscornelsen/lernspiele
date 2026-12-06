@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Word Wizard · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="wizard.js"></script>
+  <script>
+    (function () {
+      const K = window.Knobelkiste;
+      K.starteStufenBlatt({
+        titel: "Word Wizard",
+        fach: "englisch",
+        datei: "word-wizard.json",
+        dateien: { woerter: "woerter.json" },
+        regel: function (stufe) { return stufe.art === "schreiben" ? "Schreibe die englischen Wörter. Achte auf die Schreibweise." : "Thema: " + stufe.name + " (" + stufe.beschreibung + ")"; },
+        erzeugen: function (stufe, d, anzahl, zufall) {
+          // Auf dem Blatt: deutsch → englisch schreiben, das ist die eigentliche Übung
+          return window.Wizard.aufgaben({ themen: stufe.themen, art: "schreiben" }, d, 12, zufall);
+        },
+        ueberschrift: function () { return "Schreibe das englische Wort ins Kästchen."; },
+        zusatz: function (stufe, loesung) {
+          return '<section class="aufgabe"><h2><span class="nr">2</span>Draw and write: Male drei Dinge aus dem Thema und schreibe das englische Wort dazu.</h2>' +
+            '<div style="display:flex;gap:6mm"><div style="flex:1;height:38mm;border:1.5px solid #000;border-radius:6px"></div><div style="flex:1;height:38mm;border:1.5px solid #000;border-radius:6px"></div><div style="flex:1;height:38mm;border:1.5px solid #000;border-radius:6px"></div></div></section>';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

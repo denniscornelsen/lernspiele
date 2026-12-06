@@ -1,0 +1,210 @@
+{
+  "klasse": 4,
+  "proRunde": 8,
+  "orte": [
+    "Schule",
+    "Kirche",
+    "Bahnhof",
+    "Park",
+    "Rathaus",
+    "Bäckerei",
+    "Spielplatz",
+    "Schwimmbad",
+    "Bücherei",
+    "Feuerwehr"
+  ],
+  "zeichen": {
+    "stopp": "Anhalten und Vorfahrt gewähren",
+    "vorfahrt-achten": "Vorfahrt gewähren",
+    "vorfahrtstrasse": "Vorfahrtstraße: Du hast Vorfahrt",
+    "einbahn": "Einbahnstraße: nur in Pfeilrichtung fahren",
+    "einfahrt-verboten": "Einfahrt verboten",
+    "verbot-alle": "Verbot für Fahrzeuge aller Art"
+  },
+  "muell": {
+    "Gelbe Tonne": [
+      "ein leerer Joghurtbecher",
+      "eine Plastikflasche ohne Pfand",
+      "eine leere Konservendose",
+      "eine Chipstüte"
+    ],
+    "Papiertonne": [
+      "eine alte Zeitung",
+      "ein Pappkarton",
+      "ein altes Schulheft"
+    ],
+    "Biotonne": [
+      "eine Bananenschale",
+      "Apfelreste",
+      "Kaffeesatz",
+      "welke Blumen"
+    ],
+    "Glascontainer": [
+      "ein leeres Gurkenglas",
+      "eine leere Saftflasche aus Glas",
+      "ein leeres Marmeladenglas"
+    ],
+    "Restmüll": [
+      "ein kaputtes Spielzeug aus vielen Teilen",
+      "Staubsaugerbeutel",
+      "eine benutzte Windel"
+    ]
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Himmelsrichtungen",
+      "art": "richtung",
+      "beschreibung": "Norden, Osten, Süden, Westen",
+      "beispiel": "Nie Ohne Seife Waschen",
+      "tipp": "Merksatz im Uhrzeigersinn: Nie Ohne Seife Waschen (Norden, Osten, Süden, Westen). Norden ist oben.",
+      "regel": "Im Uhrzeigersinn: Norden, Osten, Süden, Westen (Nie Ohne Seife Waschen). Auf Karten ist Norden oben."
+    },
+    {
+      "nummer": 2,
+      "name": "Karte lesen",
+      "art": "karte",
+      "beschreibung": "Wo liegt was?",
+      "beispiel": "Der Park liegt östlich der Schule.",
+      "tipp": "Norden ist oben, Süden unten, Westen links, Osten rechts. Geh von dem genannten Ort aus.",
+      "regel": "Auf der Karte: Norden oben, Süden unten, Westen links, Osten rechts."
+    },
+    {
+      "nummer": 3,
+      "name": "Verkehrszeichen",
+      "art": "zeichen",
+      "beschreibung": "Was bedeutet das Schild?",
+      "beispiel": "",
+      "tipp": "Achte auf Form und Farbe: Rote Kreise verbieten etwas, blaue Schilder geben Gebote oder Hinweise, Dreiecke warnen.",
+      "regel": "Achteck: Stopp · Dreieck auf der Spitze: Vorfahrt gewähren · gelbe Raute: Vorfahrtstraße · roter Kreis: Verbot · blaues Rechteck: Hinweis"
+    },
+    {
+      "nummer": 4,
+      "name": "Mit dem Rad unterwegs",
+      "art": "quiz",
+      "beschreibung": "Verkehrssicheres Fahrrad und Regeln",
+      "beispiel": "Ein Fahrrad braucht zwei Bremsen.",
+      "tipp": "Denke an die Fahrradprüfung: Sicherheit geht vor.",
+      "regel": "Verkehrssicheres Fahrrad: 2 Bremsen, Klingel, Licht vorne weiß und hinten rot, Reflektoren. Immer mit Helm fahren!",
+      "aufgaben": [
+        {
+          "frage": "Wie viele Bremsen braucht ein verkehrssicheres Fahrrad?",
+          "optionen": [
+            "2",
+            "1",
+            "keine"
+          ],
+          "loesung": "2"
+        },
+        {
+          "frage": "Welche Farbe hat das Licht vorne am Fahrrad?",
+          "optionen": [
+            "weiß",
+            "rot",
+            "grün"
+          ],
+          "loesung": "weiß"
+        },
+        {
+          "frage": "Welche Farbe hat das Rücklicht?",
+          "optionen": [
+            "rot",
+            "weiß",
+            "blau"
+          ],
+          "loesung": "rot"
+        },
+        {
+          "frage": "Welche Farbe haben die Reflektoren an den Pedalen?",
+          "optionen": [
+            "gelb",
+            "rot",
+            "grün"
+          ],
+          "loesung": "gelb"
+        },
+        {
+          "frage": "Was zeigt dein Arm, wenn du ihn vor dem Abbiegen nach links ausstreckst?",
+          "optionen": [
+            "Ich biege links ab.",
+            "Ich halte an.",
+            "Ich fahre geradeaus."
+          ],
+          "loesung": "Ich biege links ab."
+        },
+        {
+          "frage": "Was ist der tote Winkel bei einem Lkw?",
+          "optionen": [
+            "Ein Bereich, den der Fahrer nicht sehen kann",
+            "Ein Parkplatz für Fahrräder",
+            "Eine Kurve im Wald"
+          ],
+          "loesung": "Ein Bereich, den der Fahrer nicht sehen kann"
+        },
+        {
+          "frage": "Wo stellst du dich an einer Kreuzung neben einen Lkw am besten hin?",
+          "optionen": [
+            "mit Abstand hinter den Lkw",
+            "direkt rechts neben das Führerhaus",
+            "vor den Lkw"
+          ],
+          "loesung": "mit Abstand hinter den Lkw"
+        },
+        {
+          "frage": "Bis zu welchem Alter müssen Kinder mit dem Rad auf dem Gehweg fahren?",
+          "optionen": [
+            "bis 8 Jahre",
+            "bis 4 Jahre",
+            "bis 14 Jahre"
+          ],
+          "loesung": "bis 8 Jahre"
+        },
+        {
+          "frage": "Was schützt deinen Kopf beim Radfahren?",
+          "optionen": [
+            "ein Fahrradhelm",
+            "eine Mütze",
+            "eine Sonnenbrille"
+          ],
+          "loesung": "ein Fahrradhelm"
+        },
+        {
+          "frage": "Bevor du losfährst oder abbiegst, machst du …",
+          "optionen": [
+            "einen Schulterblick",
+            "die Augen zu",
+            "eine Vollbremsung"
+          ],
+          "loesung": "einen Schulterblick"
+        },
+        {
+          "frage": "Was hilft, damit Autofahrer dich im Dunkeln sehen?",
+          "optionen": [
+            "helle Kleidung und Reflektoren",
+            "dunkle Kleidung",
+            "ohne Licht fahren"
+          ],
+          "loesung": "helle Kleidung und Reflektoren"
+        },
+        {
+          "frage": "Wer hat an einer Kreuzung ohne Schilder und Ampel Vorfahrt?",
+          "optionen": [
+            "wer von rechts kommt",
+            "wer schneller ist",
+            "wer von links kommt"
+          ],
+          "loesung": "wer von rechts kommt"
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Müll trennen",
+      "art": "muell",
+      "beschreibung": "Wohin gehört der Müll?",
+      "beispiel": "Bananenschale → Biotonne",
+      "tipp": "Verpackungen aus Plastik und Metall: Gelbe Tonne. Papier und Pappe: Papiertonne. Essensreste: Biotonne. Gläser: Glascontainer.",
+      "regel": "Gelbe Tonne: Verpackungen aus Plastik und Metall · Papiertonne: Papier, Pappe · Biotonne: Obst- und Gemüsereste · Glascontainer: Gläser · Restmüll: alles andere"
+    }
+  ]
+}

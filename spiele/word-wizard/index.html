@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Word Wizard · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .sterne-zauber { display: flex; gap: 6px; margin: 8px 0 12px; flex-wrap: wrap; font-size: 1.6rem; line-height: 1; color: #d1c4e9; }
+    .sterne-zauber span.an { color: #7e57c2; }
+    .englisch-hoeren { margin: -6px 0 12px; }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="wizard.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      let englischOk = false;
+      K.vorlesenPruefen(function (ok) { englischOk = ok; }, "en");
+      K.starteSpiel({
+        spielId: "word-wizard",
+        titel: "Word Wizard",
+        fach: "englisch",
+        datei: "word-wizard.json",
+        dateien: { woerter: "woerter.json" },
+        anleitung: "Werde ein Wort-Zauberer! Für jedes richtige Wort leuchtet ein Zauberstern. Wähle ein Thema:",
+        stufenWort: "Topic",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) { return window.Wizard.aufgaben(stufe, d, anzahl); },
+        deko: function (el) {
+          return function (z, ereignis) {
+            if (!z) { el.innerHTML = ""; return; }
+            let h = '<div class="sterne-zauber" aria-label="' + z.geloest + ' Zaubersterne">';
+            for (let i = 0; i < z.aufgaben.length; i++) h += '<span class="' + (i < z.geloest ? "an" : "") + '">✦</span>';
+            el.innerHTML = h + "</div>";
+            // Englisches Wort anhören (nicht bei der Rechtschreibung vor dem Lösen)
+            const a = z.aufgaben[z.index];
+            const inhalt = document.getElementById("r-inhalt");
+            if (englischOk && inhalt && !inhalt.querySelector(".englisch-hoeren") && (a.typ !== "eingabe" || ereignis === "richtig")) {
+              const b = document.createElement("button");
+              b.type = "button";
+              b.className = "knopf klein englisch-hoeren";
+              b.textContent = "Englisch anhören: " + a.englisch;
+              b.addEventListener("click", function () { K.vorlesen(a.englisch, "en"); });
+              inhalt.insertBefore(b, inhalt.firstChild);
+            }
+          };
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

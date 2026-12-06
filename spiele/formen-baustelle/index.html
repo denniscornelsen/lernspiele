@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formen-Baustelle · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .mauer { display: flex; flex-wrap: wrap-reverse; width: 220px; gap: 3px; margin: 6px 0 12px; }
+    .mauer span { width: 50px; height: 20px; border-radius: 3px; background: #eceff1; border: 2px dashed #b0bec5; }
+    .mauer span.an { background: #ef6c00; border: 2px solid #bf360c; }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="formen.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+      K.starteSpiel({
+        spielId: "formen-baustelle",
+        titel: "Formen-Baustelle",
+        fach: "mathe",
+        datei: "formen-baustelle.json",
+        vorlesen: true,
+        anleitung: "Auf der Baustelle brauchen wir Formprofis! Für jede richtige Antwort setzt du einen Stein auf die Mauer. Wähle einen Bauabschnitt:",
+        stufenWort: "Abschnitt",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) { return window.Formen.aufgaben(stufe, d, anzahl); },
+        deko: function (el) {
+          return function (z) {
+            if (!z) { el.innerHTML = ""; return; }
+            let h = '<div class="mauer" aria-label="' + z.geloest + ' Steine gesetzt">';
+            for (let i = 0; i < z.aufgaben.length; i++) h += '<span class="' + (i < z.geloest ? "an" : "") + '"></span>';
+            el.innerHTML = h + "</div>";
+          };
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

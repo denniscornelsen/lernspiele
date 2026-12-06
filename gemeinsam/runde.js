@@ -10,6 +10,7 @@
  *   "auswahl": { frage, optionen: [...], loesung: "richtige Option", tipp?, erklaerung? }
  *   "eingabe": { frage, loesung: "42", einheit?, tipp?, erklaerung? }
  * In "frage" wird [so] markiert und ** ** fett gesetzt. Eigene Typen über optionen.typen.
+ * "bild" (optional, fertiges SVG/HTML aus dem Spielcode, nie aus Nutzereingaben) erscheint über der Frage.
  *
  * Regel für Fehler: erster Fehler → Tipp, zweiter Fehler → Lösung mit Erklärung.
  */
@@ -34,11 +35,21 @@
     return String(wert).toLowerCase().replace(/\s+/g, "").replace(/\./g, "").replace(",", ".");
   }
 
+  // Gleich, wenn der Text gleich ist oder beide dieselbe Zahl sind (3,5 = 3,50)
+  function passt(eingabe, loesung) {
+    const a = normal(eingabe), b = normal(loesung);
+    if (a === b) return true;
+    const zahl = /^-?\d+(\.\d+)?$/;
+    return zahl.test(a) && zahl.test(b) && Number(a) === Number(b);
+  }
+
+  function bildHtml(a) { return a.bild ? '<div class="r-bild">' + a.bild + "</div>" : ""; }
+
   // ---------- eingebaute Aufgabentypen ----------
 
   const TYPEN = {
     auswahl: function (a, el, api) {
-      let html = '<p class="r-frage">' + format(a.frage) + '</p><div class="r-optionen' +
+      let html = bildHtml(a) + '<p class="r-frage">' + format(a.frage) + '</p><div class="r-optionen' +
         (a.optionen.length <= 2 ? " zwei" : "") + '">';
       const optionen = a.festeReihenfolge ? a.optionen : K.mischen(a.optionen);
       optionen.forEach(function (o) {
@@ -64,17 +75,17 @@
     },
 
     eingabe: function (a, el, api) {
-      el.innerHTML = '<p class="r-frage">' + format(a.frage) + "</p>" +
+      el.innerHTML = bildHtml(a) + '<p class="r-frage">' + format(a.frage) + "</p>" +
         '<form class="r-eingabe" autocomplete="off"><input type="text" inputmode="' + (a.text ? "text" : "decimal") +
         '" aria-label="Deine Antwort" spellcheck="false">' + (a.einheit ? '<span class="r-einheit">' + escape(a.einheit) + "</span>" : "") +
         '<button type="submit" class="knopf haupt">Prüfen</button></form>';
       const form = el.querySelector("form");
       const feld = form.querySelector("input");
-      const loesungen = [].concat(a.loesung).map(normal);
+      const loesungen = [].concat(a.loesung);
       form.addEventListener("submit", function (e) {
         e.preventDefault();
         if (feld.disabled || !feld.value.trim()) return;
-        if (loesungen.indexOf(normal(feld.value)) >= 0) {
+        if (loesungen.some(function (l) { return passt(feld.value, l); })) {
           feld.classList.add("richtig");
           feld.disabled = true;
           api.richtig();
@@ -94,6 +105,19 @@
       feld.focus({ preventScroll: true });
     }
   };
+
+  // Hauptdatei laden, dazu optionale weitere Dateien (o.zusatz: { name: "datei.json" } → daten[name])
+  function ladeAlles(o, fach, klasse, pfad) {
+    return (o.datei ? K.ladeJSON(pfad) : Promise.resolve({})).then(function (d) {
+      const namen = Object.keys(o.dateien || {});
+      return Promise.all(namen.map(function (n) {
+        return K.ladeJSON("inhalte/" + fach + "/klasse-" + klasse + "/" + o.dateien[n]);
+      })).then(function (extra) {
+        namen.forEach(function (n, i) { d[n] = extra[i]; });
+        return d;
+      });
+    });
+  }
 
   // ---------- Spielablauf ----------
 
@@ -241,7 +265,7 @@
     }
 
     const pfad = "inhalte/" + fach + "/klasse-" + klasse + "/" + o.datei;
-    (o.datei ? K.ladeJSON(pfad) : Promise.resolve({})).then(function (d) {
+    ladeAlles(o, fach, klasse, pfad).then(function (d) {
       daten = d;
       if (o.deko) deko = o.deko($("r-deko"), daten);
       wahlZeigen();
@@ -255,6 +279,16 @@
   // Ausgewogene Auswahl: aus einer Liste zufällig "anzahl" Aufgaben
   function auswahl(liste, anzahl, zufall) {
     return K.mischen(liste, zufall).slice(0, anzahl);
+  }
+
+  // Aufgaben einer Stufe aus der JSON-Datei; "gemischt": aus allen anderen Stufen
+  function quizAufgaben(stufe, daten, anzahl, zufall) {
+    let liste = stufe.aufgaben || [];
+    if (stufe.gemischt) {
+      liste = [];
+      daten.stufen.forEach(function (s) { if (!s.gemischt && s.aufgaben) liste = liste.concat(s.aufgaben); });
+    }
+    return auswahl(liste, anzahl, zufall);
   }
 
   // ---------- Arbeitsblätter ----------
@@ -285,7 +319,7 @@
     function neueNummer() { return 1000 + Math.floor(Math.random() * 9000); }
 
     const pfad = "inhalte/" + fach + "/klasse-" + klasse + "/" + o.datei;
-    (o.datei ? K.ladeJSON(pfad) : Promise.resolve({})).then(function (daten) {
+    ladeAlles(o, fach, klasse, pfad).then(function (daten) {
       const liste = o.auswahl(daten);
       liste.forEach(function (x) {
         const opt = document.createElement("option");
@@ -334,16 +368,31 @@
   }
 
   // Standard-Darstellung von auswahl-/eingabe-Aufgaben auf dem Blatt
-  function blattAufgaben(aufgaben, loesung, ueberschrift, nr) {
-    let html = '<section class="aufgabe"><h2><span class="nr">' + (nr || 1) + "</span>" + escape(ueberschrift) + '</h2><ol class="b-liste">';
+  // Lösung fürs Blatt: Zahlen gegliedert (345 678), Kommazahlen mit Komma
+  function loesungAnzeige(a) {
+    const l = String([].concat(a.loesungText || a.loesung)[0]);
+    return /^-?\d+(\.\d+)?$/.test(l) ? zahlText(Number(l)) : l;
+  }
+
+  function blattAufgaben(aufgaben, loesung, ueberschrift, nr, spalten) {
+    let html = '<section class="aufgabe"><h2><span class="nr">' + (nr || 1) + "</span>" + escape(ueberschrift) + '</h2><ol class="b-liste' +
+      (spalten === 2 ? " zwei-spalten" : "") + '">';
     aufgaben.forEach(function (a) {
-      html += "<li><div>" + format(a.blattFrage || a.frage) + "</div>";
+      html += "<li>" + (a.bild && a.blattBild !== false ? '<div class="b-bild">' + a.bild + "</div>" : "");
+      // Lücke ☐ in blattFrage: Antwort wird direkt ins Kästchen geschrieben
+      if (a.blattFrage && a.blattFrage.indexOf("☐") >= 0) {
+        const teile = a.blattFrage.split("☐");
+        html += "<div>" + format(teile[0]) + '<span class="b-luecke' + (/\d/.test(loesungAnzeige(a)) ? " breit" : "") + '">' + (loesung ? '<span class="loesung-text">' + escape(loesungAnzeige(a)) + "</span>" : "") +
+          "</span>" + format(teile.slice(1).join("☐")) + "</div></li>";
+        return;
+      }
+      html += "<div>" + format(a.blattFrage || a.frage) + "</div>";
       if ((a.typ || "auswahl") === "auswahl") {
         html += '<ul class="b-kaestchen">' + a.optionen.map(function (opt) {
           return "<li" + (loesung && String(opt) === String(a.loesung) ? ' class="angekreuzt"' : "") + ">" + format(opt) + "</li>";
         }).join("") + "</ul>";
       } else {
-        html += '<span class="b-linie">' + (loesung ? '<span class="loesung-text">' + escape([].concat(a.loesung)[0]) + "</span>" : "") +
+        html += '<span class="b-linie">' + (loesung ? '<span class="loesung-text">' + escape(loesungAnzeige(a)) + "</span>" : "") +
           "</span>" + (a.einheit ? " " + escape(a.einheit) : "");
       }
       html += "</li>";
@@ -351,10 +400,69 @@
     return html + "</ol></section>";
   }
 
+  /*
+   * Arbeitsblatt direkt aus den Stufen eines Spiels:
+   * Knobelkiste.starteStufenBlatt({ titel, datei, fach, erzeugen: (stufe, daten, anzahl, zufall) => aufgaben,
+   *   anzahl: 10, spalten: 2, ueberschrift: stufe => text, regel: stufe => text, zusatz: (stufe, loesung, zufall) => html,
+   *   darstellen: (aufgaben, loesung, stufe) => html (statt der Standardliste) })
+   */
+  function starteStufenBlatt(o) {
+    starteBlatt({
+      titel: o.titel, datei: o.datei, fach: o.fach, dateien: o.dateien,
+      auswahl: function (d) { return d.stufen.map(function (s) { return { wert: s.nummer, text: s.name }; }); },
+      zeichnen: function (d, wert, zufall, loesung) {
+        const stufe = d.stufen.find(function (s) { return String(s.nummer) === wert; });
+        const aufgaben = o.erzeugen(stufe, d, stufe.blattAnzahl || o.anzahl || 10, zufall).map(function (a) {
+          return a.optionen && !a.festeReihenfolge ? Object.assign({}, a, { optionen: K.mischen(a.optionen, zufall) }) : a;
+        });
+        const regel = o.regel ? o.regel(stufe, d) : stufe.regel;
+        const eigen = o.darstellen ? o.darstellen(aufgaben, loesung, stufe, d) : "";
+        return (regel ? '<p class="regel">' + format(regel) + "</p>" : "") +
+          (eigen || blattAufgaben(aufgaben, loesung, o.ueberschrift ? o.ueberschrift(stufe) : (stufe.blattText || "Löse die Aufgaben."), 1, stufe.blattSpalten || o.spalten || 2)) +
+          (o.zusatz ? o.zusatz(stufe, loesung, zufall, d) || "" : "");
+      }
+    });
+  }
+
+  // Große Zahlen mit Leerzeichen gliedern: 345678 → 345 678 (ab 10 000)
+  function zahlText(n) {
+    const t = String(n);
+    if (Math.abs(n) < 10000 || t.indexOf(".") >= 0) return t.replace(".", ",");
+    return t.replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
+  }
+
+  // Kleiner Rechner für Inhalte wie "a*b+c" (ohne eval), z. B. Sachaufgaben
+  function rechne(ausdruck, werte) {
+    const t = ausdruck.replace(/\s+/g, "").match(/\d+|[a-z]|[-+*/()]/g);
+    let i = 0;
+    function faktor() {
+      const x = t[i++];
+      if (x === "(") { const v = summe(); i++; return v; }
+      if (/\d/.test(x)) return Number(x);
+      return werte[x];
+    }
+    function produkt() {
+      let v = faktor();
+      while (t[i] === "*" || t[i] === "/") { const op = t[i++]; const w = faktor(); v = op === "*" ? v * w : v / w; }
+      return v;
+    }
+    function summe() {
+      let v = produkt();
+      while (t[i] === "+" || t[i] === "-") { const op = t[i++]; const w = produkt(); v = op === "+" ? v + w : v - w; }
+      return v;
+    }
+    return summe();
+  }
+
   K.starteSpiel = starteSpiel;
+  K.rechne = rechne;
+  K.starteStufenBlatt = starteStufenBlatt;
+  K.zahlText = zahlText;
   K.starteBlatt = starteBlatt;
   K.blattAufgaben = blattAufgaben;
   K.auswahl = auswahl;
+  K.quizAufgaben = quizAufgaben;
   K.format = format;
   K.escape = escape;
+  K.passt = passt;
 })();

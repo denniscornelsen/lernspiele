@@ -1,0 +1,192 @@
+{
+  "klasse": 4,
+  "proRunde": 8,
+  "namen": [
+    "Tom",
+    "Lisa",
+    "Ben",
+    "Mia",
+    "Emma",
+    "Sam"
+  ],
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "I like …",
+      "art": "satzbau",
+      "beschreibung": "Sätze über dich",
+      "beispiel": "I like bananas.",
+      "tipp": "Ein englischer Satz beginnt meist so: Wer? (I, my sister …) + was tut er/sie? + der Rest.",
+      "saetze": [
+        "I like bananas.",
+        "I don't like spiders.",
+        "I have got a red bike.",
+        "My sister has got a cat.",
+        "We play football after school.",
+        "My favourite colour is green.",
+        "I live in a small house.",
+        "My brother is ten years old.",
+        "I get up at seven o'clock.",
+        "Tom likes apples and pears."
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Questions",
+      "art": "satzbau",
+      "beschreibung": "Fragen bauen",
+      "beispiel": "Do you like pizza?",
+      "tipp": "Fragen beginnen oft mit Do, Can, Have, What, Where oder How. Am Ende steht ein Fragezeichen.",
+      "saetze": [
+        "Do you like pizza?",
+        "What is your name?",
+        "How old are you?",
+        "Have you got a pet?",
+        "Can you swim?",
+        "Where is my pencil?",
+        "What's the weather like?",
+        "Do you play the piano?",
+        "Where do you live?",
+        "What time is it?"
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Can and -ing",
+      "art": "satzbau",
+      "beschreibung": "Was jemand kann oder gerade tut",
+      "beispiel": "She can ride a bike.",
+      "tipp": "can + Verb: I can swim. Gerade jetzt: is/are + Verb mit -ing: He is reading.",
+      "saetze": [
+        "She can ride a bike.",
+        "I can't sing very well.",
+        "Birds can fly.",
+        "He is reading a book.",
+        "They are playing in the garden.",
+        "Mia is eating an ice cream.",
+        "We are watching a film.",
+        "My dog can catch a ball.",
+        "Lisa is wearing a blue dress.",
+        "The children are dancing."
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Dialogues",
+      "art": "dialog",
+      "beschreibung": "Die passende Antwort finden",
+      "beispiel": "How are you? – I'm fine, thank you.",
+      "tipp": "Lies die Frage genau. Die Antwort benutzt oft die gleichen Wörter: Can you …? – Yes, I can.",
+      "aufgaben": [
+        {
+          "frage": "How old are you?",
+          "optionen": [
+            "I'm ten.",
+            "I'm fine.",
+            "It's ten o'clock."
+          ],
+          "loesung": "I'm ten."
+        },
+        {
+          "frage": "What's your favourite colour?",
+          "optionen": [
+            "My favourite colour is blue.",
+            "I like football.",
+            "It's sunny."
+          ],
+          "loesung": "My favourite colour is blue."
+        },
+        {
+          "frage": "Can you swim?",
+          "optionen": [
+            "Yes, I can.",
+            "Yes, I do.",
+            "Yes, I have."
+          ],
+          "loesung": "Yes, I can."
+        },
+        {
+          "frage": "Have you got a brother?",
+          "optionen": [
+            "No, I haven't.",
+            "No, I can't.",
+            "No, I don't."
+          ],
+          "loesung": "No, I haven't."
+        },
+        {
+          "frage": "Where do you live?",
+          "optionen": [
+            "I live in Bielefeld.",
+            "I'm nine.",
+            "I like pizza."
+          ],
+          "loesung": "I live in Bielefeld."
+        },
+        {
+          "frage": "What's the weather like?",
+          "optionen": [
+            "It's sunny.",
+            "It's Monday.",
+            "It's a cat."
+          ],
+          "loesung": "It's sunny."
+        },
+        {
+          "frage": "Do you like apples?",
+          "optionen": [
+            "Yes, I do.",
+            "Yes, I can.",
+            "Yes, it is."
+          ],
+          "loesung": "Yes, I do."
+        },
+        {
+          "frage": "How are you?",
+          "optionen": [
+            "I'm fine, thank you.",
+            "I'm ten.",
+            "I'm a girl."
+          ],
+          "loesung": "I'm fine, thank you."
+        },
+        {
+          "frage": "What time is it?",
+          "optionen": [
+            "It's three o'clock.",
+            "It's Tuesday.",
+            "It's red."
+          ],
+          "loesung": "It's three o'clock."
+        },
+        {
+          "frage": "Where is my pencil?",
+          "optionen": [
+            "It's on the desk.",
+            "It's blue.",
+            "Yes, it is."
+          ],
+          "loesung": "It's on the desk."
+        },
+        {
+          "frage": "What's your name?",
+          "optionen": [
+            "My name is Sam.",
+            "I'm eight.",
+            "I live in Köln."
+          ],
+          "loesung": "My name is Sam."
+        },
+        {
+          "frage": "Can I have an apple, please?",
+          "optionen": [
+            "Here you are.",
+            "Goodbye.",
+            "I'm sorry, I'm ten."
+          ],
+          "loesung": "Here you are."
+        }
+      ]
+    }
+  ]
+}
