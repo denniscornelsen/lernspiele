@@ -14,13 +14,13 @@
     return gewaehlt.map(function (w, i) {
       const andere = K.mischen(woerter.filter(function (x) { return x !== w; }), r).slice(0, 2);
       if (stufe.art === "schreiben") {
-        return { typ: "eingabe", text: true, frage: "Wie heißt das auf Englisch? **" + w[1] + "**", blattFrage: w[1] + " = ☐", loesung: w[0], englisch: w[0] };
+        return { typ: "eingabe", text: true, frage: "Wie heißt das auf Englisch? **" + w[1] + "**", blattFrage: w[1] + " = ☐", loesung: w[0], englisch: w[0], hoerenNachher: true };
       }
       if ((i + Math.floor(r() * 2)) % 2 === 0) {
         return { typ: "auswahl", frage: "Was heißt **" + w[0] + "** auf Deutsch?", optionen: [w[1]].concat(andere.map(function (x) { return x[1]; })), loesung: w[1], englisch: w[0],
           tipp: "Hör dir das Wort an und denk an die Bilder aus dem Englischunterricht." };
       }
-      return { typ: "auswahl", frage: "Was heißt **" + w[1] + "** auf Englisch?", optionen: [w[0]].concat(andere.map(function (x) { return x[0]; })), loesung: w[0], englisch: w[0],
+      return { typ: "auswahl", frage: "Was heißt **" + w[1] + "** auf Englisch?", optionen: [w[0]].concat(andere.map(function (x) { return x[0]; })), loesung: w[0], englisch: w[0], hoerenNachher: true,
         tipp: "Sprich die Wörter leise auf Englisch." };
     });
   }
