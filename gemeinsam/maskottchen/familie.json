@@ -1,0 +1,26 @@
+{
+  "info": "Familie Knobelkiste: pro Klasse eine eigene Figur. Name hier ändern genügt. Nach Farb- oder Merkmal-Änderungen: python3 werkzeuge/maskottchen/zeichnen.py",
+  "standard": "kiki",
+  "figuren": {
+    "kiki": {
+      "name": "Kiki",
+      "vollerName": "Kiki Knobelkiste",
+      "klassen": [4],
+      "beschreibung": "Die große Schwester. Orange Kiste, gelber Deckel als Mütze.",
+      "koerper": "#e07a2f",
+      "koerperDunkel": "#b85a17",
+      "deckel": "#f2b705",
+      "merkmal": "knopf"
+    },
+    "kalle": {
+      "name": "Kalle",
+      "vollerName": "Kalle Knobelkiste",
+      "klassen": [3],
+      "beschreibung": "Der kleine Bruder. Türkise Kiste, roter Deckel, Haarbüschel und Sommersprossen.",
+      "koerper": "#2a9d8f",
+      "koerperDunkel": "#1d7268",
+      "deckel": "#e4572e",
+      "merkmal": "bueschel"
+    }
+  }
+}

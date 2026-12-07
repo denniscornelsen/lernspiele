@@ -31,7 +31,11 @@
       background: var(--flaeche); border: 3px dashed var(--rand); border-radius: var(--radius);
       padding: 14px 20px; margin-top: 28px;
     }
+    .anleitung { display: flex; gap: 18px; align-items: flex-start; }
+    .anleitung .figur-bild { width: 110px; margin-top: 4px; }
     .anleitung h2 { margin: 0 0 6px; font-size: 1.2rem; }
+    .anleitung .vorstellung { margin: 0 0 8px; font-weight: 700; }
+    @media (max-width: 560px) { .anleitung .figur-bild { width: 70px; } }
     .anleitung ol { margin: 0; padding-left: 1.4em; }
     .anleitung li { margin: 4px 0; }
     .anleitung .erwachsene { margin: 10px 0 0; color: var(--text-leise); font-size: 0.85rem; }
@@ -59,14 +63,19 @@
         <p>Welches Fach möchtest du üben? Tippe darauf.</p>
         <div class="kacheln fach-kacheln" id="faecher"></div>
         <section class="anleitung" aria-labelledby="anleitung-titel">
+          <img class="figur-bild" data-figur-bild="freut" src="gemeinsam/maskottchen/kiki-freut.svg" alt="Kiki Knobelkiste">
+          <div>
           <h2 id="anleitung-titel">So geht's</h2>
+          <p class="vorstellung">Hallo, ich bin <span data-figur="vollerName">Kiki Knobelkiste</span>! In jedem Spiel helfe ich dir mit Tipps und Erklärungen.</p>
           <ol>
             <li>Wähle oben ein <b>Fach</b> aus, zum Beispiel Mathe.</li>
             <li>Such dir ein <b>Spiel</b> aus und drücke auf <b>Spielen</b>.</li>
             <li>Jedes Spiel hat mehrere <b>Stufen</b>. Fang mit Stufe 1 an. Für jede Runde bekommst du <span class="sterne">★</span> Sterne.</li>
             <li>Mit den Knöpfen oben kannst du das Fach wechseln. <b>← Alle Fächer</b> bringt dich hierher zurück.</li>
+            <li>Wenn du nicht weiterweißt, drücke auf <b>Frag <span data-figur="name">Kiki</span></b>. Bei einem Fehler bekommst du von mir einen Tipp.</li>
           </ol>
           <p class="erwachsene">Für Erwachsene: Zu jedem Spiel gibt es ein Arbeitsblatt zum Ausdrucken, mit Lösungsblatt. Bei jedem Ausdruck kommen neue Aufgaben.</p>
+          </div>
         </section>
       </div>
       <div id="spiele"></div>
@@ -116,6 +125,7 @@
       }
 
       function zeigeKlasse(k, fachId) {
+        K.figurZeigen(k);
         document.getElementById("klassenwahl").classList.add("versteckt");
         document.getElementById("spielwahl").classList.remove("versteckt");
         const faecher = faecherFuer(k);

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 130">
+  <!-- Kalle Knobelkiste aus der Familie Knobelkiste. Eigene Figur, erzeugt mit werkzeuge/maskottchen/zeichnen.py -->
+  <g stroke="#4a2a14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="45" cy="120" rx="10" ry="5" fill="#1d7268"/>
+    <ellipse cx="75" cy="120" rx="10" ry="5" fill="#1d7268"/>
+    <path d="M26 90 Q14 96 13 107" fill="none" stroke="#4a2a14" stroke-width="8"/>
+    <path d="M26 90 Q14 96 13 107" fill="none" stroke="#1d7268" stroke-width="4"/>
+    <circle cx="13" cy="108" r="6" fill="#f6c08a"/>
+    <path d="M94 84 Q108 80 110 64" fill="none" stroke="#4a2a14" stroke-width="8"/>
+    <path d="M94 84 Q108 80 110 64" fill="none" stroke="#1d7268" stroke-width="4"/>
+    <circle cx="110" cy="62" r="6" fill="#f6c08a"/>
+    <path d="M110 57 L111 48" fill="none" stroke="#4a2a14" stroke-width="7"/>
+    <path d="M110 57 L111 48" fill="none" stroke="#f6c08a" stroke-width="3.5"/>
+    <path d="M54 40 Q48 22 60 16 Q70 13 67 24 M64 40 Q68 28 76 26" fill="none" stroke="#4a2a14" stroke-width="7"/>
+    <path d="M54 40 Q48 22 60 16 Q70 13 67 24 M64 40 Q68 28 76 26" fill="none" stroke="#8b5a2b" stroke-width="3.5"/>
+    <rect x="24" y="52" width="72" height="64" rx="15" fill="#2a9d8f"/>
+    <path d="M27 66 H93" fill="none" stroke="#1d7268" stroke-width="4"/>
+    <g transform="rotate(-9 60 44)">
+      <path d="M18 54 L31 30 H89 L102 54 Z" fill="#e4572e"/>
+    </g>
+  </g>
+  <ellipse cx="38" cy="96" rx="6" ry="3.5" fill="#f4a3a0" opacity="0.85"/>
+  <ellipse cx="82" cy="96" rx="6" ry="3.5" fill="#f4a3a0" opacity="0.85"/>
+  <circle cx="33" cy="93" r="1.5" fill="#7a3e1d"/>
+  <circle cx="38" cy="98" r="1.5" fill="#7a3e1d"/>
+  <circle cx="43" cy="94" r="1.5" fill="#7a3e1d"/>
+  <circle cx="77" cy="94" r="1.5" fill="#7a3e1d"/>
+  <circle cx="82" cy="98" r="1.5" fill="#7a3e1d"/>
+  <circle cx="87" cy="93" r="1.5" fill="#7a3e1d"/>
+  <g stroke="#4a2a14" stroke-width="2.5">
+    <ellipse cx="47" cy="82" rx="9.5" ry="10.5" fill="#fff"/>
+    <ellipse cx="73" cy="82" rx="9.5" ry="10.5" fill="#fff"/>
+  </g>
+  <circle cx="49" cy="83" r="5" fill="#2b2b33"/>
+  <circle cx="75" cy="83" r="5" fill="#2b2b33"/>
+  <circle cx="50.8" cy="81" r="1.8" fill="#fff"/>
+  <circle cx="76.8" cy="81" r="1.8" fill="#fff"/>
+  <path d="M52 100 Q60 111 68 100 Z" fill="#8a2b1c" stroke="#4a2a14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#4a2a14" stroke-width="2.5" stroke-linejoin="round">
+    <circle cx="22" cy="24" r="11" fill="#ffe066"/>
+    <rect x="17" y="34" width="10" height="7" rx="2" fill="#c9c9d1"/>
+  </g>
+  <path d="M22 7 V2 M9 13 L5 10 M35 13 L39 10" stroke="#f2b705" stroke-width="3" stroke-linecap="round"/>
+</svg>

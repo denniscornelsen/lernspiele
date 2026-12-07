@@ -285,25 +285,101 @@
     if ("speechSynthesis" in window) speechSynthesis.cancel();
   }
 
-  function browserVorlesen(text, sprache) {
-    if (!("speechSynthesis" in window)) return;
+  function browserVorlesen(text, sprache, danach) {
+    if (!("speechSynthesis" in window)) { if (danach) danach(); return; }
     const aeusserung = new SpeechSynthesisUtterance(text);
     aeusserung.lang = sprache === "en" ? "en-GB" : "de-DE";
     const stimme = stimmenCache[sprache] || stimmeSuchen(sprache);
     if (stimme) aeusserung.voice = stimme;
     aeusserung.rate = sprache === "en" ? 0.85 : 0.9;
+    if (danach) aeusserung.onend = function () { danach(); };
     speechSynthesis.speak(aeusserung);
   }
 
-  function vorlesen(text, sprache) {
+  // Längere Hinweise werden in Sätze geteilt, damit Tipps aus Satz-Aufnahmen zusammengesetzt werden können
+  // ("Noch nicht." + Tipp). Gleiche Regel wie in werkzeuge/stimmen/texte-sammeln.js.
+  function saetze(text) {
+    return textNormal(text).split(/(?<=[.!?])\s+(?=[A-ZÄÖÜ„"])/).filter(Boolean);
+  }
+
+  function aufnahmenAbspielen(adressen, sprache, ersatzText, danach) {
+    const adresse = adressen.shift();
+    if (!adresse) { if (danach) danach(); return; }
+    const ton = new Audio(adresse);
+    laufendeAufnahme = ton;
+    ton.addEventListener("ended", function () {
+      if (laufendeAufnahme === ton) aufnahmenAbspielen(adressen, sprache, ersatzText, danach);
+    });
+    ton.play().catch(function () {
+      if (laufendeAufnahme === ton) { laufendeAufnahme = null; browserVorlesen(ersatzText, sprache, danach); }
+    });
+  }
+
+  // Liest einen Text vor. Mit danach() lassen sich mehrere Texte nacheinander sprechen.
+  function vorlesen(text, sprache, danach) {
     sprache = sprache || "de";
     text = textNormal(text);
     anhalten();
-    const adresse = aufnahmeAdresse(sprache, text);
-    if (!adresse) { browserVorlesen(text, sprache); return; }
-    const ton = new Audio(adresse);
-    laufendeAufnahme = ton;
-    ton.play().catch(function () { if (laufendeAufnahme === ton) { laufendeAufnahme = null; browserVorlesen(text, sprache); } });
+    let adressen = [aufnahmeAdresse(sprache, text)];
+    if (!adressen[0]) {
+      adressen = saetze(text).map(function (t) { return aufnahmeAdresse(sprache, t); });
+      if (adressen.length < 2 || adressen.indexOf(null) >= 0) { browserVorlesen(text, sprache, danach); return; }
+    }
+    aufnahmenAbspielen(adressen, sprache, text, danach);
+  }
+
+  // Mehrere Texte nacheinander vorlesen
+  function vorlesenFolge(texte, sprache) {
+    const liste = texte.filter(Boolean);
+    function naechster() { const t = liste.shift(); if (t) vorlesen(t, sprache, naechster); }
+    naechster();
+  }
+
+  // ---------- Maskottchen (Familie Knobelkiste) ----------
+  // Pro Klasse eine eigene Figur. Namen, Klassen und Farben stehen in
+  // gemeinsam/maskottchen/familie.json; hier wird nur ausgewählt und angezeigt.
+  // Im Text zeigt <span data-figur="name"></span> den Namen (oder "vollerName").
+
+  let figurKlasse = Number(parameter("klasse", "4"));
+  const familieBereit = ladeJSON("gemeinsam/maskottchen/familie.json").catch(function () { return null; });
+
+  function figurFuer(familie, klasse) {
+    if (!familie) return { id: "kiki", name: "Kiki", vollerName: "Kiki Knobelkiste" };
+    const ids = Object.keys(familie.figuren);
+    const id = ids.find(function (i) { return familie.figuren[i].klassen.indexOf(klasse) >= 0; }) || familie.standard;
+    return Object.assign({ id: id }, familie.figuren[id]);
+  }
+
+  function figurZeigen(klasse) {
+    if (klasse) figurKlasse = Number(klasse);
+    return familieBereit.then(function (familie) {
+      const f = figurFuer(familie, figurKlasse);
+      const wurzel = document.documentElement.style;
+      ["denkt", "freut", "erklaert"].forEach(function (pose) {
+        wurzel.setProperty("--figur-" + pose, 'url("' + BASE + "gemeinsam/maskottchen/" + f.id + "-" + pose + '.svg")');
+      });
+      document.querySelectorAll("[data-figur]").forEach(function (el) {
+        el.textContent = f[el.dataset.figur] || f.name;
+      });
+      document.querySelectorAll("img[data-figur-bild]").forEach(function (img) {
+        img.src = BASE + "gemeinsam/maskottchen/" + f.id + "-" + img.dataset.figurBild + ".svg";
+        img.alt = f.vollerName;
+      });
+      return f;
+    });
+  }
+
+  // Die Figur spricht: Antippen einer Sprechblase liest den Hinweis vor.
+  document.addEventListener("click", function (e) {
+    const blase = e.target.closest && e.target.closest(".hinweis, .r-hinweis, .kiki-blase");
+    if (blase && !document.documentElement.classList.contains("ohne-stimme")) vorlesen(blase.textContent);
+  });
+  vorlesenPruefen(function (ok) { document.documentElement.classList.toggle("ohne-stimme", !ok); });
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function () { figurZeigen(); });
+  } else {
+    figurZeigen();
   }
 
   // ---------- Offline-Betrieb ----------
@@ -327,6 +403,9 @@
     farbDialog: farbDialog,
     vorlesenPruefen: vorlesenPruefen,
     vorlesen: vorlesen,
-    aufnahmeAdresse: aufnahmeAdresse
+    vorlesenFolge: vorlesenFolge,
+    anhalten: anhalten,
+    aufnahmeAdresse: aufnahmeAdresse,
+    figurZeigen: figurZeigen
   };
 })();
