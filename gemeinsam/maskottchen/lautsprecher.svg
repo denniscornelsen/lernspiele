@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Lautsprecher: Sprechblase antippen zum Vorlesen -->
+  <path d="M5 12 H10 L17 6 V26 L10 20 H5 Z" fill="#2b2b33" stroke="#2b2b33" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M21 11 Q24.5 16 21 21 M24.5 7.5 Q31 16 24.5 24.5" fill="none" stroke="#2b2b33" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

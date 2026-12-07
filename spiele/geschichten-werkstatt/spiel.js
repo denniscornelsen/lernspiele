@@ -367,7 +367,7 @@
   });
 
   $("tipp-knopf").addEventListener("click", function () {
-    if (zustand) hinweis(zustand.raum.tipp, "erklaerung");
+    if (zustand) { hinweis(zustand.raum.tipp, "erklaerung"); K.vorlesen(zustand.raum.tipp); }
   });
 
   function rundeBeenden() {

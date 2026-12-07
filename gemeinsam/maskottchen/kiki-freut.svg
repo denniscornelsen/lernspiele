@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 130">
+  <!-- Kiki Knobelkiste aus der Familie Knobelkiste. Eigene Figur, erzeugt mit werkzeuge/maskottchen/zeichnen.py -->
+  <g stroke="#4a2a14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="45" cy="120" rx="10" ry="5" fill="#b85a17"/>
+    <ellipse cx="75" cy="120" rx="10" ry="5" fill="#b85a17"/>
+    <path d="M26 82 Q12 72 12 56" fill="none" stroke="#4a2a14" stroke-width="8"/>
+    <path d="M26 82 Q12 72 12 56" fill="none" stroke="#b85a17" stroke-width="4"/>
+    <circle cx="12" cy="54" r="6" fill="#f6c08a"/>
+    <path d="M94 82 Q108 72 108 56" fill="none" stroke="#4a2a14" stroke-width="8"/>
+    <path d="M94 82 Q108 72 108 56" fill="none" stroke="#b85a17" stroke-width="4"/>
+    <circle cx="108" cy="54" r="6" fill="#f6c08a"/>
+    <rect x="24" y="52" width="72" height="64" rx="15" fill="#e07a2f"/>
+    <path d="M27 66 H93" fill="none" stroke="#b85a17" stroke-width="4"/>
+    <g transform="rotate(-9 60 44)">
+      <path d="M18 54 L31 30 H89 L102 54 Z" fill="#f2b705"/>
+      <circle cx="60" cy="38" r="5" fill="#fff"/>
+    </g>
+  </g>
+  <ellipse cx="38" cy="96" rx="6" ry="3.5" fill="#f4a3a0" opacity="0.85"/>
+  <ellipse cx="82" cy="96" rx="6" ry="3.5" fill="#f4a3a0" opacity="0.85"/>
+  <path d="M39 84 Q47 74 55 84" fill="none" stroke="#4a2a14" stroke-width="3" stroke-linecap="round"/>
+  <path d="M65 84 Q73 74 81 84" fill="none" stroke="#4a2a14" stroke-width="3" stroke-linecap="round"/>
+  <path d="M50 98 Q60 114 70 98 Z" fill="#8a2b1c" stroke="#4a2a14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55 106 Q60 103 65 106 Q60 110 55 106" fill="#e8706a"/>
+  <polygon points="14.0,21.0 16.4,26.7 22.6,27.2 17.9,31.3 19.3,37.3 14.0,34.0 8.7,37.3 10.1,31.3 5.4,27.2 11.6,26.7" fill="#f2b705" stroke="#4a2a14" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="106.0,18.0 108.1,23.1 113.6,23.5 109.4,27.1 110.7,32.5 106.0,29.6 101.3,32.5 102.6,27.1 98.4,23.5 103.9,23.1" fill="#f2b705" stroke="#4a2a14" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="94.0,3.0 95.3,6.2 98.8,6.5 96.1,8.7 96.9,12.0 94.0,10.2 91.1,12.0 91.9,8.7 89.2,6.5 92.7,6.2" fill="#f2b705" stroke="#4a2a14" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

@@ -38,7 +38,7 @@ Klasse 3 nutzt dieselben Spiele mit einfacheren Inhalten, dazu ABC-Bücherei und
 index.html                 Startseite: Klasse wählen, dann Spiel
 katalog.json               Liste aller Spiele (Klasse, Fach, Bereich)
 sw.js                      Offline-Speicher, damit die Spiele auch bei schwachem WLAN laufen
-gemeinsam/                 Design, Schrift (Andika), Sterne, Vorlesen, Farbeinstellungen
+gemeinsam/                 Design, Schrift (Andika), Sterne, Vorlesen, Farbeinstellungen, Maskottchen
   runde.js                 gemeinsamer Spielablauf und Arbeitsblatt-Rahmen für neue Spiele
 spiele/<spiel>/            Spielcode und Arbeitsblatt, gleich für alle Klassen
 inhalte/<fach>/klasse-N/   Wörter, Sätze und Stufen für eine Klasse
@@ -48,6 +48,20 @@ werkzeuge/stimmen/         Werkzeuge, die die Sprachaufnahmen erzeugen
 
 Spielcode und Inhalte sind getrennt. Für eine neue Klasse reicht meist eine neue Datei unter
 `inhalte/deutsch/klasse-N/` und ein Eintrag der Klasse bei `klassen` in `katalog.json`.
+
+## Maskottchen: Familie Knobelkiste
+
+Hinweise, Tipps und Erklärungen erscheinen in allen Spielen als Sprechblase einer Figur. Jede Klasse hat ihre eigene Figur:
+**Kiki Knobelkiste** (Klasse 4, orange) und ihr kleiner Bruder **Kalle Knobelkiste** (Klasse 3, türkis).
+Klassen ohne eigene Figur bekommen die Figur bei `standard`.
+
+- Namen, Klassen und Farben stehen in `gemeinsam/maskottchen/familie.json`. Für einen neuen Namen reicht eine Änderung dort.
+- Neue Figur (z. B. für Klasse 2): Eintrag in `familie.json` ergänzen, dann `python3 werkzeuge/maskottchen/zeichnen.py`
+  ausführen. Es entstehen je drei Bilder: `denkt` (Tipp nach einem Fehler), `freut` (richtig) und `erklaert` (Erklärung).
+  Die neuen Bilder in `sw.js` bei `DATEIEN` eintragen.
+- Die Sprechblase hängt an jedem Kasten mit der Klasse `hinweis` oder `r-hinweis` (Aussehen in `gemeinsam/stil.css`).
+  Spiele mit `gemeinsam/runde.js` haben zusätzlich den Knopf „Frag Kiki“, der den Tipp zeigt, ohne dass es als Fehler zählt.
+- `<span data-figur="name"></span>` zeigt im Text den Namen der passenden Figur, `data-figur="vollerName"` den vollen Namen.
 
 ## Wörter ändern oder ergänzen
 

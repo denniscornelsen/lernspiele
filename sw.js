@@ -9,7 +9,7 @@
  * Sie liegen in einem eigenen Speicher, der bei neuen Versionen erhalten bleibt
  * (gemeinsam/app.js lädt sie im Hintergrund vor), und kommen zuerst aus dem Speicher.
  */
-const VERSION = "knobelkiste-v17";
+const VERSION = "knobelkiste-v18";
 const AUDIO = "knobelkiste-audio";
 const DATEIEN = [
   "./",
@@ -19,6 +19,14 @@ const DATEIEN = [
   "gemeinsam/stil.css",
   "gemeinsam/app.js",
   "gemeinsam/icon.svg",
+  "gemeinsam/maskottchen/familie.json",
+  "gemeinsam/maskottchen/lautsprecher.svg",
+  "gemeinsam/maskottchen/kiki-denkt.svg",
+  "gemeinsam/maskottchen/kiki-freut.svg",
+  "gemeinsam/maskottchen/kiki-erklaert.svg",
+  "gemeinsam/maskottchen/kalle-denkt.svg",
+  "gemeinsam/maskottchen/kalle-freut.svg",
+  "gemeinsam/maskottchen/kalle-erklaert.svg",
   "gemeinsam/runde.js",
   "gemeinsam/runde.css",
   "gemeinsam/blatt.css",

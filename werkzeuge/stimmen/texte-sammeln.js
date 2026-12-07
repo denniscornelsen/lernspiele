@@ -21,14 +21,27 @@ const RUNDE_SPIELE = [
   ["daten-zoo", "fragen", "de"], ["formen-baustelle", "fragen", "de"], ["forscher-station", "fragen", "de"],
   ["groessen-markt", "fragen", "de"], ["karten-kompass", "fragen", "de"], ["kinder-rat", "fragen", "de"],
   ["satzglieder-zug", "fragen", "de"], ["strom-werkstatt", "fragen", "de"], ["wortfamilien-garten", "fragen", "de"],
-  ["zahlen-tresor", "fragen", "de"], ["zeitleiste", "fragen", "de"], ["abc-buecherei", "fragen", "de"], ["hoer-rallye", "text", "de", "alle"],
+  ["zahlen-tresor", "fragen", "de"], ["zeitleiste", "fragen", "de"], ["zeitmaschine", "fragen", "de"], ["abc-buecherei", "fragen", "de"], ["hoer-rallye", "text", "de", "alle"],
   ["listen-and-click", "sagen", "en"], ["word-wizard", "englisch", "en"], ["sentence-builder", "satz", "en"]
 ];
+// Ältere Spiele ohne runde.js (ihre Texte werden oben direkt aus den Inhalten gelesen)
+const OHNE_RUNDE = ["wortarten-fabrik", "lese-expedition", "geschichten-werkstatt", "rechtschreib-detektive"];
 const RUNDEN = 300;      // Runden pro Durchgang
 const MAX_DURCHGAENGE = 12; // kommt danach immer noch Neues dazu, sind es Zufallszahlen: keine Aufnahmen
 const MAX_TEXTE = 300;      // Stufen mit mehr verschiedenen Texten bekommen keine Aufnahmen (zu groß)
 
 function normal(text) { return String(text).replace(/\s+/g, " ").trim(); }
+
+// Hinweise der Figur (Familie Knobelkiste) werden in Sätze geteilt, damit "Noch nicht." + Tipp
+// aus Aufnahmen zusammengesetzt werden kann. Gleiche Regel wie saetze() in gemeinsam/app.js.
+function saetze(text) { return normal(text).split(/(?<=[.!?])\s+(?=[A-ZÄÖÜ„"])/).filter(Boolean); }
+function hinweisDazu(menge, text) {
+  if (!text) return;
+  menge.add(normal(text));
+  saetze(text).forEach(function (t) { menge.add(t); });
+}
+// Feste Sätze, die die Figur in vielen Spielen sagt
+const FESTE_HINWEISE = ["Noch nicht.", "Super, richtig!", "Richtig!", "Versuche es noch einmal."];
 
 function lies(datei) {
   try { return JSON.parse(fs.readFileSync(path.join(WURZEL, datei), "utf8")); } catch (e) { return null; }
@@ -37,6 +50,7 @@ function lies(datei) {
 (async () => {
   const texte = { de: new Set(), en: new Set() };
   const ohne = [];
+  FESTE_HINWEISE.forEach(function (t) { texte.de.add(t); });
   const browser = await chromium.launch();
   const seite = await browser.newPage();
 
@@ -50,26 +64,48 @@ function lies(datei) {
     const lese = lies("inhalte/deutsch/klasse-" + klasse + "/lese-expedition.json");
     if (lese) lese.stationen.forEach(function (st) {
       (st.fragen || []).forEach(function (f) {
+        hinweisDazu(texte.de, f.erklaerung);
         const t = f.typ === "richtigfalsch" ? "Stimmt das? „" + f.aussage + "“" : f.typ === "finden" ? f.auftrag : f.frage;
         if (t) texte.de.add(normal(t));
       });
     });
 
-    for (const [spiel, feld, sprache, alle] of RUNDE_SPIELE) {
+    if (wortarten && wortarten.wortarten) Object.values(wortarten.wortarten).forEach(function (w) {
+      hinweisDazu(texte.de, w.tipp && "Noch nicht. " + w.tipp);
+      hinweisDazu(texte.de, w.erklaerung);
+    });
+    const werkstatt = lies("inhalte/deutsch/klasse-" + klasse + "/geschichten-werkstatt.json");
+    if (werkstatt) JSON.stringify(werkstatt).replace(/"tipp":"((?:[^"\\]|\\.)*)"/g, function (_, t) { hinweisDazu(texte.de, JSON.parse('"' + t + '"')); });
+
+    // Alle Spiele mit runde.js: Fragen nur für die Liste oben, Tipps der Figur für alle
+    const katalog = lies("katalog.json");
+    const alleSpiele = RUNDE_SPIELE.slice();
+    katalog.spiele.forEach(function (sp) {
+      if (OHNE_RUNDE.indexOf(sp.id) >= 0) return;
+      if (!alleSpiele.some(function (x) { return x[0] === sp.id; })) alleSpiele.push([sp.id, null, "de"]);
+    });
+    for (const [spiel, feld, sprache, alle] of alleSpiele) {
       await seite.goto(BASIS + "spiele/" + spiel + "/?klasse=" + klasse + "&test=1");
       const da = await seite.waitForFunction(() => window.__rundeStufen || document.querySelector(".r-fehler:not(.versteckt)"), null, { timeout: 15000 }).catch(() => null);
       if (!da || !(await seite.evaluate(() => !!window.__rundeStufen))) continue;
       const n = await seite.evaluate(() => __rundeStufen());
       for (let s = 0; s < n; s++) {
         const gefunden = new Set();
-        let fertig = false;
-        for (let d = 0; d < MAX_DURCHGAENGE && !fertig; d++) {
-          const liste = await seite.evaluate(([s, f, r]) => __rundeFragen(s, r)[f], [s, feld, RUNDEN]);
-          const vorher = gefunden.size;
-          liste.forEach(function (t) { gefunden.add(normal(t)); });
+        const hinweise = new Set();
+        let fertig = false, hinweiseFertig = false;
+        for (let d = 0; d < MAX_DURCHGAENGE && !(fertig && hinweiseFertig); d++) {
+          const runde = await seite.evaluate(([s, r]) => __rundeFragen(s, r), [s, RUNDEN]);
+          const vorher = gefunden.size, vorherH = hinweise.size;
+          (feld ? runde[feld] : []).forEach(function (t) { gefunden.add(normal(t)); });
+          runde.tipp.forEach(function (t) { hinweisDazu(hinweise, "Noch nicht. " + t); hinweisDazu(hinweise, t); });
+          runde.erklaerung.forEach(function (t) { hinweisDazu(hinweise, t); });
           fertig = d > 0 && gefunden.size === vorher;
+          hinweiseFertig = d > 0 && hinweise.size === vorherH;
         }
+        // Tipps und Erklärungen der Figur (nur feste Texte, keine Zufallszahlen)
+        if (hinweiseFertig && hinweise.size <= MAX_TEXTE) hinweise.forEach(function (t) { texte.de.add(t); });
         if (gefunden.size > MAX_TEXTE && alle !== "alle") fertig = false;
+        if (!feld) continue;
         if (fertig) gefunden.forEach(function (t) { texte[sprache].add(t); });
         else ohne.push(spiel + " Klasse " + klasse + " Stufe " + (s + 1) + " (" + gefunden.size + "+ Texte)");
       }

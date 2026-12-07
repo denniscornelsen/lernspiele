@@ -134,6 +134,7 @@
       '</header><div id="r-deko"></div>' +
       '<section id="r-wahl"><p class="r-anleitung">' + escape(o.anleitung || "") + '</p><div class="kacheln" id="r-stufen"></div></section>' +
       '<section id="r-aufgabe" class="versteckt"><div class="r-leiste"><span id="r-fortschritt"></span>' +
+      '<button class="knopf klein versteckt" id="r-frag" type="button"><span>Frag <span data-figur="name">Kiki</span></span></button>' +
       '<button class="knopf klein versteckt" id="r-vorlesen" type="button">Vorlesen</button>' +
       '<button class="knopf klein" id="r-zurueck" type="button">Andere Stufe</button></div>' +
       '<div class="r-karte"><div id="r-inhalt"></div><div class="r-hinweis versteckt" id="r-hinweis" role="status" aria-live="polite"></div>' +
@@ -145,6 +146,7 @@
       '<p class="r-fehler versteckt" id="r-fehler"></p>';
 
     const $ = function (id) { return document.getElementById(id); };
+    K.figurZeigen(klasse);
     let daten = null;
     let zustand = null;
     let deko = null;
@@ -191,6 +193,7 @@
       zustand.fertig = false;
       $("r-hinweis").classList.add("versteckt");
       $("r-weiter").classList.add("versteckt");
+      $("r-frag").classList.toggle("versteckt", !(a.tipp || zustand.stufe.tipp));
       $("r-fortschritt").textContent = zustand.stufe.name + " · Aufgabe " + (zustand.index + 1) + " von " + zustand.aufgaben.length;
       const typ = typen[a.typ || o.standardTyp || "auswahl"];
       // Nur für automatische Tests (?test=1): Lösung an der Seite vermerken
@@ -201,6 +204,7 @@
 
     function fertig(text, art) {
       zustand.fertig = true;
+      $("r-frag").classList.add("versteckt");
       hinweis(text, art);
       $("r-weiter").classList.remove("versteckt");
       $("r-weiter").textContent = zustand.index + 1 < zustand.aufgaben.length ? "Weiter" : "Fertig";
@@ -255,6 +259,16 @@
     $("r-nochmal").addEventListener("click", function () { starten(zustand.stufe); });
     $("r-andere").addEventListener("click", wahlZeigen);
     $("r-zurueck").addEventListener("click", wahlZeigen);
+    // Hilfe vom Maskottchen, ohne dass es als Fehler zählt
+    $("r-frag").addEventListener("click", function () {
+      if (!zustand || zustand.fertig) return;
+      const a = zustand.aufgaben[zustand.index];
+      const tipp = a.tipp || zustand.stufe.tipp;
+      hinweis(tipp, "erklaerung");
+      // Die Figur liest die Aufgabe noch einmal vor und sagt dann den Tipp
+      const f = document.querySelector("#r-inhalt .r-frage");
+      K.vorlesenFolge([f ? f.textContent : "", tipp]);
+    });
 
     // Vorlesen: liest die Frage vor (nur wenn das Spiel es erlaubt)
     if (o.vorlesen) {
@@ -274,7 +288,8 @@
       if (K.parameter("test", "") === "1") {
         window.__rundeFragen = function (stufeNr, runden) {
           const stufe = o.stufen(daten)[stufeNr];
-          const texte = {}, felder = { text: {}, sagen: {}, englisch: {}, satz: {} };
+          const texte = {}, felder = { text: {}, sagen: {}, englisch: {}, satz: {}, tipp: {}, erklaerung: {} };
+          if (typeof stufe.tipp === "string") felder.tipp[stufe.tipp] = true;
           for (let i = 0; i < runden; i++) {
             zustand = { stufe: stufe, aufgaben: o.aufgabenFuer(stufe, daten, 8), index: 0, fehlerGesamt: 0, geloest: 0 };
             zustand.aufgaben.forEach(function (a, j) {

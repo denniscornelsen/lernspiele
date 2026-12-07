@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 130">
+  <!-- Kiki Knobelkiste aus der Familie Knobelkiste. Eigene Figur, erzeugt mit werkzeuge/maskottchen/zeichnen.py -->
+  <g stroke="#4a2a14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="45" cy="120" rx="10" ry="5" fill="#b85a17"/>
+    <ellipse cx="75" cy="120" rx="10" ry="5" fill="#b85a17"/>
+    <path d="M26 90 Q14 96 13 107" fill="none" stroke="#4a2a14" stroke-width="8"/>
+    <path d="M26 90 Q14 96 13 107" fill="none" stroke="#b85a17" stroke-width="4"/>
+    <circle cx="13" cy="108" r="6" fill="#f6c08a"/>
+    <path d="M94 86 Q109 80 106 62" fill="none" stroke="#4a2a14" stroke-width="8"/>
+    <path d="M94 86 Q109 80 106 62" fill="none" stroke="#b85a17" stroke-width="4"/>
+    <circle cx="106" cy="60" r="6" fill="#f6c08a"/>
+    <rect x="24" y="52" width="72" height="64" rx="15" fill="#e07a2f"/>
+    <path d="M27 66 H93" fill="none" stroke="#b85a17" stroke-width="4"/>
+    <g transform="rotate(-9 60 44)">
+      <path d="M18 54 L31 30 H89 L102 54 Z" fill="#f2b705"/>
+      <circle cx="60" cy="38" r="5" fill="#fff"/>
+    </g>
+  </g>
+  <ellipse cx="38" cy="96" rx="6" ry="3.5" fill="#f4a3a0" opacity="0.85"/>
+  <ellipse cx="82" cy="96" rx="6" ry="3.5" fill="#f4a3a0" opacity="0.85"/>
+  <g stroke="#4a2a14" stroke-width="2.5">
+    <ellipse cx="47" cy="82" rx="9.5" ry="10.5" fill="#fff"/>
+    <ellipse cx="73" cy="82" rx="9.5" ry="10.5" fill="#fff"/>
+  </g>
+  <circle cx="49" cy="80" r="5" fill="#2b2b33"/>
+  <circle cx="75" cy="80" r="5" fill="#2b2b33"/>
+  <circle cx="50.8" cy="78" r="1.8" fill="#fff"/>
+  <circle cx="76.8" cy="78" r="1.8" fill="#fff"/>
+  <path d="M53 104 Q57 101 61 104 Q65 107 68 103" fill="none" stroke="#4a2a14" stroke-width="3" stroke-linecap="round"/>
+  <text x="104" y="30" font-family="Andika, sans-serif" font-size="30" font-weight="700" fill="#2f6fd6" text-anchor="middle">?</text>
+</svg>
