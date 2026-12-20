@@ -31,7 +31,13 @@ const RUNDEN = 300;      // Runden pro Durchgang
 const MAX_DURCHGAENGE = 12; // kommt danach immer noch Neues dazu, sind es Zufallszahlen: keine Aufnahmen
 const MAX_TEXTE = 300;      // Stufen mit mehr verschiedenen Texten bekommen keine Aufnahmen (zu groß)
 
-function normal(text) { return String(text).replace(/\s+/g, " ").trim(); }
+// Gleiche Regel wie textNormal() in gemeinsam/app.js: Emojis werden nicht mitgesprochen
+const EMOJI = /\p{Extended_Pictographic}|[\u{1F1E6}-\u{1F1FF}\u{1F3FB}-\u{1F3FF}\uFE0F\u200D\u20E3]/gu;
+function normal(text) {
+  let t = String(text);
+  if (t.search(EMOJI) >= 0) t = t.replace(EMOJI, "").replace(/\s+([.,!?:])/g, "$1");
+  return t.replace(/\s+/g, " ").trim();
+}
 
 // Hinweise der Figur (Familie Knobelkiste) werden in Sätze geteilt, damit "Noch nicht." + Tipp
 // aus Aufnahmen zusammengesetzt werden kann. Gleiche Regel wie saetze() in gemeinsam/app.js.

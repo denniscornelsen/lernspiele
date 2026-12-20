@@ -136,9 +136,10 @@
       const laenge = plan.length * 2 + zz(r, 1, plan.length);
       for (let i = 0; i < laenge; i++) folge.push(zeichen[plan.charCodeAt(i % plan.length) - 65]);
       const loesung = zeichen[plan.charCodeAt(laenge % plan.length) - 65];
+      const NAMEN = { "🔴": "der rote Kreis", "🔵": "der blaue Kreis", "🟢": "der grüne Kreis", "🟨": "das gelbe Quadrat", "⭐": "der Stern", "🔷": "die blaue Raute" };
       const optionen = [loesung].concat(zeichen.filter(function (x) { return x !== loesung; }).slice(0, 2));
       return { typ: "auswahl", bild: '<span class="f-muster">' + folge.join(" ") + ' <b>?</b></span>', frage: "Was kommt als Nächstes?", optionen: optionen,
-        loesung: loesung, antwortenLeise: true, blattFrage: "Was kommt als Nächstes? Kreuze an.", erklaerung: "Das Muster wiederholt sich. Als Nächstes kommt " + loesung + "." };
+        loesung: loesung, antwortenLeise: true, blattFrage: "Was kommt als Nächstes? Kreuze an.", erklaerung: "Das Muster wiederholt sich. Als Nächstes kommt " + (NAMEN[loesung] || "") + " " + loesung + "." };
     },
     koerper: function (d, r) {
       const ids = Object.keys(d.koerper);

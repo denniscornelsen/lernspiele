@@ -100,7 +100,7 @@
       return {
         frage: "Lies das Wort: **" + w.wort + "**. Welches Bild passt?", sprechen: "Lies das Wort. Welches Bild passt?",
         optionen: [w.bild].concat(a.map(function (x) { return x.bild; })), loesung: w.bild, antwortenLeise: true,
-        blattFrage: "Lies: **" + w.wort + "**. Kreuze das Bild an.", erklaerung: w.bild + " ist " + w.wort + "."
+        blattFrage: "Lies: **" + w.wort + "**. Kreuze das Bild an.", erklaerung: "Das Wort heißt " + w.wort + "."
       };
     },
     reim: function (st, d, r) {
