@@ -1,0 +1,88 @@
+{
+  "klasse": 1,
+  "proRunde": 8,
+  "formen": {
+    "kreis": {
+      "name": "Kreis",
+      "mehrzahl": "Kreise",
+      "merkmal": "Das ist ein Kreis. Er ist rund und hat keine Ecken."
+    },
+    "dreieck": {
+      "name": "Dreieck",
+      "mehrzahl": "Dreiecke",
+      "merkmal": "Das ist ein Dreieck. Es hat 3 Ecken und 3 Seiten."
+    },
+    "quadrat": {
+      "name": "Quadrat",
+      "mehrzahl": "Quadrate",
+      "merkmal": "Das ist ein Quadrat. Es hat 4 Ecken und 4 gleich lange Seiten."
+    },
+    "rechteck": {
+      "name": "Rechteck",
+      "mehrzahl": "Rechtecke",
+      "merkmal": "Das ist ein Rechteck. Es hat 4 Ecken. Gegenüberliegende Seiten sind gleich lang."
+    }
+  },
+  "koerper": {
+    "wuerfel": {
+      "name": "Würfel"
+    },
+    "quader": {
+      "name": "Quader"
+    },
+    "kugel": {
+      "name": "Kugel"
+    },
+    "zylinder": {
+      "name": "Zylinder"
+    }
+  },
+  "musterArten": [
+    "AB",
+    "AAB",
+    "ABB"
+  ],
+  "zaehlenBis": 5,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Formen erkennen",
+      "art": "flaechenform",
+      "beschreibung": "Kreis, Dreieck, Quadrat, Rechteck",
+      "beispiel": "",
+      "tipp": "Zähle die Ecken. Keine Ecke: Kreis. 3 Ecken: Dreieck. 4 Ecken: Quadrat oder Rechteck.",
+      "regel": "Kreis: rund, keine Ecken · Dreieck: 3 Ecken · Quadrat: 4 Ecken, alle Seiten gleich lang · Rechteck: 4 Ecken, zwei lange und zwei kurze Seiten",
+      "blattText": "Wie heißt die Form? Kreuze an."
+    },
+    {
+      "nummer": 2,
+      "name": "Formen zählen",
+      "art": "zaehlen",
+      "beschreibung": "Wie viele Dreiecke siehst du?",
+      "beispiel": "",
+      "tipp": "Zeige mit dem Finger auf jede passende Form und zähle laut mit.",
+      "regel": "Zähle in Ruhe. Tippe jede Form nur einmal an.",
+      "blattText": "Zähle die Formen."
+    },
+    {
+      "nummer": 3,
+      "name": "Muster",
+      "art": "muster",
+      "beschreibung": "Was kommt als Nächstes?",
+      "beispiel": "🔴 🔵 🔴 🔵 ?",
+      "tipp": "Sprich das Muster laut: rot, blau, rot, blau … Was kommt dann?",
+      "regel": "Ein Muster wiederholt sich immer wieder. Finde den Teil, der sich wiederholt.",
+      "blattText": "Setze das Muster fort."
+    },
+    {
+      "nummer": 4,
+      "name": "Körper",
+      "art": "koerper",
+      "beschreibung": "Würfel, Quader, Kugel, Zylinder",
+      "beispiel": "Ein Ball ist eine Kugel.",
+      "tipp": "Kugel: rund wie ein Ball. Würfel: alle Flächen gleich groß. Quader: wie ein Schuhkarton. Zylinder: wie eine Dose.",
+      "regel": "Kugel wie ein Ball · Würfel wie ein Spielwürfel · Quader wie ein Schuhkarton · Zylinder wie eine Dose",
+      "blattText": "Wie heißt der Körper? Kreuze an."
+    }
+  ]
+}

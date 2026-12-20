@@ -1,33 +1,38 @@
 # Knobelkiste
 
 Lernspiele für die Grundschule, direkt im Browser. Ohne Installation, ohne Anmeldung, ohne Werbung.
-Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Klasse 3 und Klasse 4 (Kernlehrplan NRW) sind fertig: Deutsch, Mathe, Sachunterricht und Englisch.
-Klasse 3 nutzt dieselben Spiele mit einfacheren Inhalten, dazu ABC-Bücherei und Einmaleins-Rakete.
+Gedacht für die Hausaufgabenhilfe der Arche Bielefeld. Alle vier Klassen (Kernlehrplan NRW) sind da:
+Klasse 3 und 4 mit Deutsch, Mathe, Sachunterricht und Englisch, Klasse 1 und 2 mit Deutsch, Mathe und Sachunterricht
+(Englisch beginnt in NRW erst in Klasse 3).
+Die Klassen nutzen dieselben Spiele mit eigenen Inhalten. Für Klasse 1 und 2 gibt es zusätzlich Buchstaben-Zoo und Rechen-Raupe.
+In Klasse 1 und 2 liest „Vorlesen“ auch die Antworten vor, und viele Aufgaben haben Bilder, damit Kinder sie ohne Lesen lösen können.
 
 ## Spiele
 
 | Spiel | Fach | Bereich | Klassen | Arbeitsblatt |
 | --- | --- | --- | --- | --- |
-| Wortarten-Fabrik | Deutsch | Sprache untersuchen | 3, 4 | ja, mit Lösungsblatt |
-| Lese-Expedition | Deutsch | Lesen | 3, 4 | ja, mit Lösungsblatt |
-| Geschichten-Werkstatt | Deutsch | Schreiben | 3, 4 | ja, mit Lösungsblatt |
-| Rechtschreib-Detektive | Deutsch | Schreiben (Rechtschreibung) | 3, 4 | ja, mit Lösungsblatt |
+| Wortarten-Fabrik | Deutsch | Sprache untersuchen | 2, 3, 4 | ja, mit Lösungsblatt |
+| Buchstaben-Zoo | Deutsch | Lesen (Anlaute, Silben, Reime, erstes Lesen) | 1, 2 | ja, mit Lösungsblatt |
+| Lese-Expedition | Deutsch | Lesen | 2, 3, 4 | ja, mit Lösungsblatt |
+| Geschichten-Werkstatt | Deutsch | Schreiben | 2, 3, 4 | ja, mit Lösungsblatt |
+| Rechtschreib-Detektive | Deutsch | Schreiben (Rechtschreibung) | 2, 3, 4 | ja, mit Lösungsblatt |
 | Zeitmaschine | Deutsch | Sprache untersuchen (Zeitformen) | 3, 4 | ja, mit Lösungsblatt |
 | Satzglieder-Zug | Deutsch | Sprache untersuchen (Satzglieder) | 3, 4 | ja, mit Lösungsblatt |
 | Wortfamilien-Garten | Deutsch | Schreiben (Wortbausteine) | 3, 4 | ja, mit Lösungsblatt |
-| Hör-Rallye | Deutsch | Sprechen und Zuhören | 3, 4 | ja, Partnerblatt mit Lösungsblatt |
-| ABC-Bücherei | Deutsch | Lesen (Nachschlagen im Wörterbuch) | 3 | ja, mit Lösungsblatt |
-| Zahlen-Tresor | Mathe | Zahlen und Operationen (bis 1 000 / bis 1 Million) | 3, 4 | ja, mit Lösungsblatt |
+| Hör-Rallye | Deutsch | Sprechen und Zuhören | 1, 2, 3, 4 | ja, Partnerblatt mit Lösungsblatt |
+| ABC-Bücherei | Deutsch | Lesen (Nachschlagen im Wörterbuch) | 1, 2, 3 | ja, mit Lösungsblatt |
+| Zahlen-Tresor | Mathe | Zahlen und Operationen (bis 20, 100, 1 000 und 1 Million) | 1, 2, 3, 4 | ja, mit Lösungsblatt |
+| Rechen-Raupe | Mathe | Zahlen und Operationen (Plus, Minus, Zahlenhaus, Zahlenmauern) | 1, 2 | ja, mit Lösungsblatt |
 | Rechen-Labor | Mathe | Zahlen und Operationen (schriftlich rechnen) | 3, 4 | ja, Rechenkästchen mit Lösungsblatt |
-| Einmaleins-Rakete | Mathe | Zahlen und Operationen (Einmaleins, Teilen mit Rest) | 3 | ja, mit Lösungsblatt |
-| Formen-Baustelle | Mathe | Raum und Form | 3, 4 | ja, mit Lösungsblatt |
-| Größen-Markt | Mathe | Größen und Messen | 3, 4 | ja, mit Lösungsblatt |
-| Daten-Zoo | Mathe | Daten, Häufigkeiten und Wahrscheinlichkeiten | 3, 4 | ja, mit Lösungsblatt |
-| Forscher-Station | Sachunterricht | Natur und Leben | 3, 4 | ja, mit Lösungsblatt |
-| Strom-Werkstatt | Sachunterricht | Technik und Arbeit | 3, 4 | ja, mit Lösungsblatt |
-| Karten-Kompass | Sachunterricht | Raum, Umwelt und Mobilität | 3, 4 | ja, mit Lösungsblatt |
-| Kinder-Rat | Sachunterricht | Mensch und Gemeinschaft | 3, 4 | ja, mit Lösungsblatt |
-| Zeitleiste | Sachunterricht | Zeit und Kultur | 3, 4 | ja, mit Lösungsblatt |
+| Einmaleins-Rakete | Mathe | Zahlen und Operationen (Einmaleins, Teilen mit Rest) | 2, 3 | ja, mit Lösungsblatt |
+| Formen-Baustelle | Mathe | Raum und Form | 1, 2, 3, 4 | ja, mit Lösungsblatt |
+| Größen-Markt | Mathe | Größen und Messen | 1, 2, 3, 4 | ja, mit Lösungsblatt |
+| Daten-Zoo | Mathe | Daten, Häufigkeiten und Wahrscheinlichkeiten | 1, 2, 3, 4 | ja, mit Lösungsblatt |
+| Forscher-Station | Sachunterricht | Natur und Leben | 1, 2, 3, 4 | ja, mit Lösungsblatt |
+| Strom-Werkstatt | Sachunterricht | Technik und Arbeit | 1, 2, 3, 4 | ja, mit Lösungsblatt |
+| Karten-Kompass | Sachunterricht | Raum, Umwelt und Mobilität | 1, 2, 3, 4 | ja, mit Lösungsblatt |
+| Kinder-Rat | Sachunterricht | Mensch und Gemeinschaft | 1, 2, 3, 4 | ja, mit Lösungsblatt |
+| Zeitleiste | Sachunterricht | Zeit und Kultur | 1, 2, 3, 4 | ja, mit Lösungsblatt |
 | Listen & Click | Englisch | Hören | 3, 4 | ja, Partnerblatt mit Lösungsblatt |
 | Word Wizard | Englisch | Wörter | 3, 4 | ja, mit Lösungsblatt |
 | Sentence Builder | Englisch | Sätze und Dialoge | 3, 4 | ja, mit Lösungsblatt |
@@ -52,11 +57,12 @@ Spielcode und Inhalte sind getrennt. Für eine neue Klasse reicht meist eine neu
 ## Maskottchen: Familie Knobelkiste
 
 Hinweise, Tipps und Erklärungen erscheinen in allen Spielen als Sprechblase einer Figur. Jede Klasse hat ihre eigene Figur:
-**Kiki Knobelkiste** (Klasse 4, orange) und ihr kleiner Bruder **Kalle Knobelkiste** (Klasse 3, türkis).
+**Kiki Knobelkiste** (Klasse 4, orange), ihr kleiner Bruder **Kalle Knobelkiste** (Klasse 3, türkis),
+die Schwester **Kira Knobelkiste** (Klasse 2, lila mit Schleife) und der Jüngste, **Kuno Knobelkiste** (Klasse 1, blau mit Spross).
 Klassen ohne eigene Figur bekommen die Figur bei `standard`.
 
 - Namen, Klassen und Farben stehen in `gemeinsam/maskottchen/familie.json`. Für einen neuen Namen reicht eine Änderung dort.
-- Neue Figur (z. B. für Klasse 2): Eintrag in `familie.json` ergänzen, dann `python3 werkzeuge/maskottchen/zeichnen.py`
+- Neue Figur: Eintrag in `familie.json` ergänzen, dann `python3 werkzeuge/maskottchen/zeichnen.py`
   ausführen. Es entstehen je drei Bilder: `denkt` (Tipp nach einem Fehler), `freut` (richtig) und `erklaert` (Erklärung).
   Die neuen Bilder in `sw.js` bei `DATEIEN` eintragen.
 - Die Sprechblase hängt an jedem Kasten mit der Klasse `hinweis` oder `r-hinweis` (Aussehen in `gemeinsam/stil.css`).

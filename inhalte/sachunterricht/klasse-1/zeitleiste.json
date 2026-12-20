@@ -1,0 +1,346 @@
+{
+  "klasse": 1,
+  "proRunde": 6,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Mein Tag",
+      "beschreibung": "Morgen, Mittag, Abend, Nacht",
+      "beispiel": "Am Morgen frühstücke ich.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Der Tag hat Morgen, Vormittag, Mittag, Nachmittag, Abend und Nacht. Am Morgen stehe ich auf, am Abend gehe ich ins Bett.",
+      "blattAufgabe": "Male, was du am Morgen machst.",
+      "aufgaben": [
+        {
+          "frage": "Wann stehst du auf?",
+          "optionen": [
+            "🌅 am Morgen",
+            "🌙 in der Nacht",
+            "am Abend"
+          ],
+          "loesung": "🌅 am Morgen"
+        },
+        {
+          "frage": "Wann schläfst du?",
+          "optionen": [
+            "🌙 in der Nacht",
+            "☀️ am Mittag",
+            "am Morgen"
+          ],
+          "loesung": "🌙 in der Nacht"
+        },
+        {
+          "frage": "Wann ist es dunkel draußen?",
+          "optionen": [
+            "🌙 in der Nacht",
+            "☀️ am Mittag",
+            "am Vormittag"
+          ],
+          "loesung": "🌙 in der Nacht"
+        },
+        {
+          "frage": "Was machst du zuerst am Morgen?",
+          "optionen": [
+            "aufstehen",
+            "Abendbrot essen",
+            "schlafen gehen"
+          ],
+          "loesung": "aufstehen"
+        },
+        {
+          "frage": "Was isst du am Morgen?",
+          "optionen": [
+            "das Frühstück",
+            "das Abendbrot",
+            "den Mittagsschlaf"
+          ],
+          "loesung": "das Frühstück",
+          "bild": "🥣"
+        },
+        {
+          "frage": "Wann bist du in der Schule?",
+          "optionen": [
+            "am Vormittag",
+            "in der Nacht",
+            "um Mitternacht"
+          ],
+          "loesung": "am Vormittag",
+          "bild": "🏫"
+        },
+        {
+          "frage": "Was kommt nach dem Abend?",
+          "optionen": [
+            "die Nacht",
+            "der Morgen",
+            "der Mittag"
+          ],
+          "loesung": "die Nacht"
+        },
+        {
+          "frage": "Was kommt nach dem Morgen?",
+          "optionen": [
+            "der Vormittag",
+            "die Nacht",
+            "der Abend"
+          ],
+          "loesung": "der Vormittag"
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Die Woche",
+      "beschreibung": "Sieben Wochentage",
+      "beispiel": "Nach Montag kommt Dienstag.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Die Woche hat 7 Tage: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. Samstag und Sonntag sind das Wochenende.",
+      "blattAufgabe": "Schreibe die Wochentage der Reihe nach auf.",
+      "aufgaben": [
+        {
+          "frage": "Wie viele Tage hat eine Woche?",
+          "optionen": [
+            "7",
+            "5",
+            "12"
+          ],
+          "loesung": "7"
+        },
+        {
+          "frage": "Welcher Tag kommt nach Montag?",
+          "optionen": [
+            "Dienstag",
+            "Sonntag",
+            "Freitag"
+          ],
+          "loesung": "Dienstag"
+        },
+        {
+          "frage": "Welcher Tag kommt nach Mittwoch?",
+          "optionen": [
+            "Donnerstag",
+            "Dienstag",
+            "Montag"
+          ],
+          "loesung": "Donnerstag"
+        },
+        {
+          "frage": "Welcher Tag kommt vor Sonntag?",
+          "optionen": [
+            "Samstag",
+            "Montag",
+            "Freitag"
+          ],
+          "loesung": "Samstag"
+        },
+        {
+          "frage": "Welche Tage sind das Wochenende?",
+          "optionen": [
+            "Samstag und Sonntag",
+            "Montag und Dienstag",
+            "Mittwoch und Donnerstag"
+          ],
+          "loesung": "Samstag und Sonntag"
+        },
+        {
+          "frage": "An welchem Tag beginnt die Schulwoche?",
+          "optionen": [
+            "Montag",
+            "Sonntag",
+            "Samstag"
+          ],
+          "loesung": "Montag"
+        },
+        {
+          "frage": "Welcher Tag ist in der Mitte der Woche?",
+          "optionen": [
+            "Mittwoch",
+            "Freitag",
+            "Sonntag"
+          ],
+          "loesung": "Mittwoch"
+        },
+        {
+          "frage": "Welcher Tag kommt nach Freitag?",
+          "optionen": [
+            "Samstag",
+            "Donnerstag",
+            "Montag"
+          ],
+          "loesung": "Samstag"
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Jahreszeiten",
+      "beschreibung": "Frühling, Sommer, Herbst, Winter",
+      "beispiel": "Im Winter schneit es.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Ein Jahr hat 4 Jahreszeiten: Frühling 🌷, Sommer ☀️, Herbst 🍂, Winter ❄️. Danach beginnt alles von vorn.",
+      "blattAufgabe": "Male deine Lieblingsjahreszeit.",
+      "aufgaben": [
+        {
+          "frage": "In welcher Jahreszeit schneit es oft?",
+          "optionen": [
+            "❄️ im Winter",
+            "☀️ im Sommer",
+            "🌷 im Frühling"
+          ],
+          "loesung": "❄️ im Winter",
+          "bild": "⛄"
+        },
+        {
+          "frage": "In welcher Jahreszeit fallen die bunten Blätter?",
+          "optionen": [
+            "🍂 im Herbst",
+            "❄️ im Winter",
+            "☀️ im Sommer"
+          ],
+          "loesung": "🍂 im Herbst"
+        },
+        {
+          "frage": "In welcher Jahreszeit ist es am wärmsten?",
+          "optionen": [
+            "☀️ im Sommer",
+            "❄️ im Winter",
+            "🍂 im Herbst"
+          ],
+          "loesung": "☀️ im Sommer",
+          "bild": "🏖️"
+        },
+        {
+          "frage": "In welcher Jahreszeit blühen die ersten Blumen?",
+          "optionen": [
+            "🌷 im Frühling",
+            "🍂 im Herbst",
+            "❄️ im Winter"
+          ],
+          "loesung": "🌷 im Frühling"
+        },
+        {
+          "frage": "Was kommt nach dem Winter?",
+          "optionen": [
+            "der Frühling",
+            "der Herbst",
+            "der Sommer"
+          ],
+          "loesung": "der Frühling"
+        },
+        {
+          "frage": "Was kommt nach dem Sommer?",
+          "optionen": [
+            "der Herbst",
+            "der Winter",
+            "der Frühling"
+          ],
+          "loesung": "der Herbst"
+        },
+        {
+          "frage": "Wie viele Jahreszeiten gibt es?",
+          "optionen": [
+            "4",
+            "2",
+            "7"
+          ],
+          "loesung": "4"
+        },
+        {
+          "frage": "Was ziehst du im Winter an?",
+          "optionen": [
+            "🧤 Handschuhe und Mütze",
+            "🩳 eine kurze Hose",
+            "nur ein T-Shirt"
+          ],
+          "loesung": "🧤 Handschuhe und Mütze"
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Feste im Jahr",
+      "beschreibung": "Geburtstag, Weihnachten, Ostern und mehr",
+      "beispiel": "An Ostern suchen Kinder Eier.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Viele Feste kommen jedes Jahr wieder: der eigene Geburtstag, Karneval, Ostern, das Zuckerfest, Sankt Martin, Weihnachten. Familien feiern unterschiedliche Feste.",
+      "blattAufgabe": "Male, wie du deinen Geburtstag feierst.",
+      "aufgaben": [
+        {
+          "frage": "Was gibt es an einem Geburtstag?",
+          "optionen": [
+            "🎂 Kuchen mit Kerzen",
+            "🎃 Kürbisse",
+            "🐣 Ostereier"
+          ],
+          "loesung": "🎂 Kuchen mit Kerzen"
+        },
+        {
+          "frage": "Wann sucht man bunte Eier?",
+          "optionen": [
+            "an Ostern",
+            "an Weihnachten",
+            "an Sankt Martin"
+          ],
+          "loesung": "an Ostern",
+          "bild": "🥚"
+        },
+        {
+          "frage": "Wann schmückt man einen Tannenbaum?",
+          "optionen": [
+            "an Weihnachten",
+            "an Ostern",
+            "im Sommer"
+          ],
+          "loesung": "an Weihnachten",
+          "bild": "🎄"
+        },
+        {
+          "frage": "Wann geht man mit Laternen durch die Straßen?",
+          "optionen": [
+            "an Sankt Martin",
+            "an Ostern",
+            "am Geburtstag"
+          ],
+          "loesung": "an Sankt Martin",
+          "bild": "🏮"
+        },
+        {
+          "frage": "Wann verkleiden sich viele Kinder bunt?",
+          "optionen": [
+            "an Karneval",
+            "an Weihnachten",
+            "an Ostern"
+          ],
+          "loesung": "an Karneval",
+          "bild": "🎭"
+        },
+        {
+          "frage": "Welches Fest feiern Muslime am Ende des Fastenmonats?",
+          "optionen": [
+            "das Zuckerfest",
+            "Weihnachten",
+            "Halloween"
+          ],
+          "loesung": "das Zuckerfest"
+        },
+        {
+          "frage": "Wie oft hast du Geburtstag?",
+          "optionen": [
+            "einmal im Jahr",
+            "jeden Tag",
+            "jede Woche"
+          ],
+          "loesung": "einmal im Jahr"
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Gemischt",
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 6,
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz."
+    }
+  ]
+}

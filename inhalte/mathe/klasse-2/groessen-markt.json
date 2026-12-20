@@ -1,0 +1,223 @@
+{
+  "klasse": 2,
+  "proRunde": 8,
+  "sachaufgaben": [
+    {
+      "text": "Ein Heft kostet {a} ct. Lena kauft 2 Hefte. Wie viel Cent bezahlt sie?",
+      "a": [
+        20,
+        45,
+        5
+      ],
+      "rechnung": "a*2",
+      "einheit": "ct"
+    },
+    {
+      "text": "Tim hat {a} €. Er kauft ein Spiel für {b} €. Wie viel Geld hat er noch?",
+      "a": [
+        20,
+        50,
+        5
+      ],
+      "b": [
+        8,
+        19,
+        1
+      ],
+      "rechnung": "a-b",
+      "einheit": "€"
+    },
+    {
+      "text": "Ein Band ist {a} cm lang. Ali schneidet {b} cm ab. Wie lang ist das Band jetzt?",
+      "a": [
+        50,
+        90,
+        10
+      ],
+      "b": [
+        15,
+        35,
+        5
+      ],
+      "rechnung": "a-b",
+      "einheit": "cm"
+    },
+    {
+      "text": "Die Pause dauert {a} Minuten. Es gibt jeden Tag 2 Pausen. Wie viele Minuten Pause sind das?",
+      "a": [
+        10,
+        20,
+        5
+      ],
+      "rechnung": "a*2",
+      "einheit": "min"
+    },
+    {
+      "text": "Ein Bleistift ist {a} cm lang. Das Lineal ist 30 cm lang. Wie viel länger ist das Lineal?",
+      "a": [
+        8,
+        17,
+        1
+      ],
+      "rechnung": "30-a",
+      "einheit": "cm"
+    },
+    {
+      "text": "Ein Brötchen kostet {a} ct. Wie viel kosten 3 Brötchen?",
+      "a": [
+        20,
+        30,
+        5
+      ],
+      "rechnung": "a*3",
+      "einheit": "ct"
+    },
+    {
+      "text": "Ben hat {a} € gespart. Zum Geburtstag bekommt er {b} € dazu. Wie viel Geld hat er jetzt?",
+      "a": [
+        12,
+        40,
+        1
+      ],
+      "b": [
+        10,
+        30,
+        5
+      ],
+      "rechnung": "a+b",
+      "einheit": "€"
+    },
+    {
+      "text": "Lisa liest {a} Minuten. Danach malt sie {b} Minuten. Wie viele Minuten sind das zusammen?",
+      "a": [
+        10,
+        30,
+        5
+      ],
+      "b": [
+        15,
+        25,
+        5
+      ],
+      "rechnung": "a+b",
+      "einheit": "min"
+    }
+  ],
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Euro zählen",
+      "art": "geld",
+      "geld": [
+        100,
+        200,
+        500,
+        1000,
+        2000,
+        5000
+      ],
+      "anzahl": [
+        2,
+        5
+      ],
+      "bis": 10000,
+      "einheit": "€",
+      "beschreibung": "Scheine und Münzen bis 100 €",
+      "beispiel": "20 € + 10 € + 2 € = 32 €",
+      "tipp": "Fang beim größten Schein an und zähle weiter: 20, 30, 32.",
+      "regel": "Scheine: 5 €, 10 €, 20 €, 50 € · Münzen: 1 €, 2 €. Zähle vom größten zum kleinsten.",
+      "blattText": "Wie viel Geld ist das?",
+      "blattAnzahl": 6,
+      "blattSpalten": 1
+    },
+    {
+      "nummer": 2,
+      "name": "Cent zählen",
+      "art": "geld",
+      "geld": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        50
+      ],
+      "anzahl": [
+        3,
+        6
+      ],
+      "bis": 99,
+      "einheit": "ct",
+      "beschreibung": "Münzen bis 1 Euro",
+      "beispiel": "50 ct + 20 ct + 5 ct = 75 ct",
+      "tipp": "Fang bei der größten Münze an: 50, dann 70, dann 75.",
+      "regel": "Cent-Münzen: 1, 2, 5, 10, 20, 50 ct. 100 ct = 1 €.",
+      "blattText": "Wie viel Cent sind das?",
+      "blattAnzahl": 6,
+      "blattSpalten": 1
+    },
+    {
+      "nummer": 3,
+      "name": "Uhr: halbe und Viertel",
+      "art": "uhr",
+      "minuten": [
+        0,
+        15,
+        30,
+        45
+      ],
+      "beschreibung": "Volle, halbe und Viertelstunden",
+      "beispiel": "halb 4 = 3:30 Uhr",
+      "tipp": "Der lange Zeiger auf der 6: halb. Auf der 3: Viertel nach. Auf der 9: Viertel vor. Der kurze Zeiger zeigt die Stunde.",
+      "regel": "Langer Zeiger auf 12: volle Stunde · auf 3: Viertel nach · auf 6: halb · auf 9: Viertel vor. Halb 4 ist 3:30 Uhr.",
+      "blattText": "Wie spät ist es? Kreuze an.",
+      "blattAnzahl": 6
+    },
+    {
+      "nummer": 4,
+      "name": "Uhr: Minuten",
+      "art": "uhr",
+      "minuten": [
+        5,
+        10,
+        20,
+        25,
+        35,
+        40,
+        50,
+        55
+      ],
+      "beschreibung": "In Fünf-Minuten-Schritten",
+      "beispiel": "4:20 Uhr",
+      "tipp": "Zähle beim langen Zeiger in Fünferschritten: 1 ist 5 Minuten, 2 ist 10, 3 ist 15 …",
+      "regel": "Der lange Zeiger: Jede Zahl auf der Uhr sind 5 Minuten. Auf der 4 sind es 20 Minuten.",
+      "blattText": "Wie spät ist es? Kreuze an.",
+      "blattAnzahl": 6
+    },
+    {
+      "nummer": 5,
+      "name": "Messen mit dem Lineal",
+      "art": "lineal",
+      "bis": 15,
+      "verschoben": true,
+      "beschreibung": "Wie lang ist das?",
+      "beispiel": "Der Stift ist 9 cm lang.",
+      "tipp": "Schau, wo das Ding anfängt und wo es aufhört. Fängt es nicht bei 0 an, rechne Ende minus Anfang.",
+      "regel": "Lege das Lineal an der 0 an. Die Zahl am Ende ist die Länge in Zentimetern (cm).",
+      "blattText": "Wie lang ist es?",
+      "blattAnzahl": 4,
+      "blattSpalten": 1
+    },
+    {
+      "nummer": 6,
+      "name": "Sachaufgaben",
+      "art": "sachaufgabe",
+      "beschreibung": "Rechnen im Alltag",
+      "beispiel": "Tim hat 30 €. Er kauft ein Spiel für 12 €.",
+      "tipp": "Lies genau. Was weißt du? Was ist gesucht? Schreibe eine Rechnung auf.",
+      "regel": "Lies genau. Was weißt du? Was ist gesucht? Rechnung aufschreiben, Antwort mit Einheit.",
+      "blattSpalten": 1,
+      "blattAnzahl": 6
+    }
+  ]
+}

@@ -88,10 +88,62 @@
     };
   }
 
+  // Ebene Figuren (Klasse 1 und 2): Kreis, Dreieck, Viereck, Rechteck, Quadrat
+  const FARBEN = ["#ef5350", "#42a5f5", "#66bb6a", "#ffca28", "#ab47bc", "#ff7043"];
+  function form(id, x, y, g, farbe, drehung) {
+    const t = drehung ? ' transform="rotate(' + drehung + " " + x + " " + y + ')"' : "";
+    const st = ' fill="' + farbe + '" stroke="#263238" stroke-width="3" stroke-linejoin="round"' + t;
+    if (id === "kreis") return '<circle cx="' + x + '" cy="' + y + '" r="' + g * 0.5 + '"' + st + "/>";
+    if (id === "dreieck") return '<polygon points="' + x + "," + (y - g * 0.5) + " " + (x + g * 0.55) + "," + (y + g * 0.45) + " " + (x - g * 0.55) + "," + (y + g * 0.45) + '"' + st + "/>";
+    if (id === "quadrat") return '<rect x="' + (x - g * 0.45) + '" y="' + (y - g * 0.45) + '" width="' + g * 0.9 + '" height="' + g * 0.9 + '"' + st + "/>";
+    if (id === "rechteck") return '<rect x="' + (x - g * 0.6) + '" y="' + (y - g * 0.32) + '" width="' + g * 1.2 + '" height="' + g * 0.64 + '"' + st + "/>";
+    return "";
+  }
+  function formBild(id, r) {
+    return '<svg viewBox="0 0 200 160" width="200" role="img" aria-label="Form">' + form(id, 100, 80, 110, FARBEN[zz(r, 0, FARBEN.length - 1)], id === "kreis" ? 0 : [0, 0, 15, -20][zz(r, 0, 3)]) + "</svg>";
+  }
+
   const ARTEN = {
+    flaechenform: function (d, r) {
+      const ids = Object.keys(d.formen);
+      const id = ids[zz(r, 0, ids.length - 1)];
+      const andere = K.mischen(ids.filter(function (x) { return x !== id; }), r).slice(0, 2);
+      return { typ: "auswahl", bild: formBild(id, r), frage: "Wie heißt diese Form?", optionen: [id].concat(andere).map(function (x) { return d.formen[x].name; }),
+        loesung: d.formen[id].name, erklaerung: d.formen[id].merkmal || ("Das ist ein " + d.formen[id].name + ".") };
+    },
+    zaehlen: function (d, r) {
+      // Viele Formen durcheinander: Wie viele Dreiecke?
+      const ids = Object.keys(d.formen);
+      const ziel = ids[zz(r, 0, ids.length - 1)];
+      const n = zz(r, 2, d.zaehlenBis || 6);
+      const liste = [];
+      for (let i = 0; i < n; i++) liste.push(ziel);
+      for (let i = zz(r, 3, 6); i > 0; i--) liste.push(K.mischen(ids.filter(function (x) { return x !== ziel; }), r)[0]);
+      const gemischt = K.mischen(liste, r);
+      let svg = '<svg viewBox="0 0 470 180" width="470" role="img" aria-label="Viele Formen">';
+      gemischt.forEach(function (id, i) {
+        svg += form(id, 45 + (i % 6) * 76, 45 + Math.floor(i / 6) * 88 + (i % 2) * 6, 52, FARBEN[zz(r, 0, FARBEN.length - 1)], 0);
+      });
+      return { typ: "eingabe", bild: svg + "</svg>", frage: "Wie viele **" + d.formen[ziel].mehrzahl + "** siehst du?", loesung: String(n),
+        erklaerung: "Es sind " + n + " " + d.formen[ziel].mehrzahl + "." };
+    },
+    muster: function (d, r) {
+      // Muster fortsetzen: ABAB, AAB, ABC, ABB …
+      const zeichen = K.mischen(d.muster || ["🔴", "🔵", "🟢", "🟨", "⭐", "🔷"], r);
+      const bauplaene = d.musterArten || ["AB", "AAB", "ABC", "ABB"];
+      const plan = bauplaene[zz(r, 0, bauplaene.length - 1)];
+      const folge = [];
+      const laenge = plan.length * 2 + zz(r, 1, plan.length);
+      for (let i = 0; i < laenge; i++) folge.push(zeichen[plan.charCodeAt(i % plan.length) - 65]);
+      const loesung = zeichen[plan.charCodeAt(laenge % plan.length) - 65];
+      const optionen = [loesung].concat(zeichen.filter(function (x) { return x !== loesung; }).slice(0, 2));
+      return { typ: "auswahl", bild: '<span class="f-muster">' + folge.join(" ") + ' <b>?</b></span>', frage: "Was kommt als Nächstes?", optionen: optionen,
+        loesung: loesung, antwortenLeise: true, blattFrage: "Was kommt als Nächstes? Kreuze an.", erklaerung: "Das Muster wiederholt sich. Als Nächstes kommt " + loesung + "." };
+    },
     koerper: function (d, r) {
       const ids = Object.keys(d.koerper);
-      if (r() < 0.45) {
+      const mitZahlen = ids.some(function (id) { return d.koerper[id].ecken != null || d.koerper[id].kanten != null || d.koerper[id].flaechen != null; });
+      if (!mitZahlen || r() < 0.45) {
         const id = ids[zz(r, 0, ids.length - 1)];
         const andere = K.mischen(ids.filter(function (x) { return x !== id; }), r).slice(0, 2);
         return { typ: "auswahl", bild: koerperBild(id), frage: "Wie heißt dieser Körper?", optionen: [id].concat(andere).map(function (x) { return d.koerper[x].name; }),

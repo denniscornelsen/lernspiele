@@ -56,7 +56,7 @@
         loesung: ja ? "Ja, ein Leiter." : "Nein, ein Nichtleiter." };
     },
     magnet: function (d, r) {
-      if (r() < 0.5) {
+      if (d.magnetPole !== false && r() < 0.5) {
         const a = r() < 0.5 ? "NS" : "SN", b = r() < 0.5 ? "NS" : "SN";
         const zieht = a[1] !== b[0];
         return { typ: "auswahl", bild: magnetSvg(a, b), frage: "Was passiert, wenn du die Magnete zusammenschiebst?", optionen: ["Sie ziehen sich an.", "Sie stoßen sich ab."],

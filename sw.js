@@ -9,7 +9,7 @@
  * Sie liegen in einem eigenen Speicher, der bei neuen Versionen erhalten bleibt
  * (gemeinsam/app.js lädt sie im Hintergrund vor), und kommen zuerst aus dem Speicher.
  */
-const VERSION = "knobelkiste-v18";
+const VERSION = "knobelkiste-v19";
 const AUDIO = "knobelkiste-audio";
 const DATEIEN = [
   "./",
@@ -155,7 +155,50 @@ const DATEIEN = [
   "inhalte/englisch/klasse-3/listen-and-click.json",
   "inhalte/englisch/klasse-3/word-wizard.json",
   "inhalte/englisch/klasse-3/sentence-builder.json",
-  "inhalte/englisch/klasse-3/woerter.json"
+  "inhalte/englisch/klasse-3/woerter.json",
+  "gemeinsam/maskottchen/kira-denkt.svg",
+  "gemeinsam/maskottchen/kira-erklaert.svg",
+  "gemeinsam/maskottchen/kira-freut.svg",
+  "gemeinsam/maskottchen/kuno-denkt.svg",
+  "gemeinsam/maskottchen/kuno-erklaert.svg",
+  "gemeinsam/maskottchen/kuno-freut.svg",
+  "spiele/buchstaben-zoo/arbeitsblatt.html",
+  "spiele/buchstaben-zoo/buchstaben.js",
+  "spiele/buchstaben-zoo/index.html",
+  "spiele/rechen-raupe/arbeitsblatt.html",
+  "spiele/rechen-raupe/index.html",
+  "spiele/rechen-raupe/raupe.js",
+  "inhalte/deutsch/klasse-1/abc-buecherei.json",
+  "inhalte/deutsch/klasse-1/buchstaben-zoo.json",
+  "inhalte/deutsch/klasse-1/hoer-rallye.json",
+  "inhalte/deutsch/klasse-2/abc-buecherei.json",
+  "inhalte/deutsch/klasse-2/buchstaben-zoo.json",
+  "inhalte/deutsch/klasse-2/geschichten-werkstatt.json",
+  "inhalte/deutsch/klasse-2/hoer-rallye.json",
+  "inhalte/deutsch/klasse-2/lese-expedition.json",
+  "inhalte/deutsch/klasse-2/rechtschreib-detektive.json",
+  "inhalte/deutsch/klasse-2/wortarten.json",
+  "inhalte/mathe/klasse-1/daten-zoo.json",
+  "inhalte/mathe/klasse-1/formen-baustelle.json",
+  "inhalte/mathe/klasse-1/groessen-markt.json",
+  "inhalte/mathe/klasse-1/rechen-raupe.json",
+  "inhalte/mathe/klasse-1/zahlen-tresor.json",
+  "inhalte/mathe/klasse-2/daten-zoo.json",
+  "inhalte/mathe/klasse-2/einmaleins-rakete.json",
+  "inhalte/mathe/klasse-2/formen-baustelle.json",
+  "inhalte/mathe/klasse-2/groessen-markt.json",
+  "inhalte/mathe/klasse-2/rechen-raupe.json",
+  "inhalte/mathe/klasse-2/zahlen-tresor.json",
+  "inhalte/sachunterricht/klasse-1/forscher-station.json",
+  "inhalte/sachunterricht/klasse-1/karten-kompass.json",
+  "inhalte/sachunterricht/klasse-1/kinder-rat.json",
+  "inhalte/sachunterricht/klasse-1/strom-werkstatt.json",
+  "inhalte/sachunterricht/klasse-1/zeitleiste.json",
+  "inhalte/sachunterricht/klasse-2/forscher-station.json",
+  "inhalte/sachunterricht/klasse-2/karten-kompass.json",
+  "inhalte/sachunterricht/klasse-2/kinder-rat.json",
+  "inhalte/sachunterricht/klasse-2/strom-werkstatt.json",
+  "inhalte/sachunterricht/klasse-2/zeitleiste.json"
 ];
 
 self.addEventListener("install", function (event) {

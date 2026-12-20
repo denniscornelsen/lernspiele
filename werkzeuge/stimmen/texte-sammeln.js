@@ -21,7 +21,8 @@ const RUNDE_SPIELE = [
   ["daten-zoo", "fragen", "de"], ["formen-baustelle", "fragen", "de"], ["forscher-station", "fragen", "de"],
   ["groessen-markt", "fragen", "de"], ["karten-kompass", "fragen", "de"], ["kinder-rat", "fragen", "de"],
   ["satzglieder-zug", "fragen", "de"], ["strom-werkstatt", "fragen", "de"], ["wortfamilien-garten", "fragen", "de"],
-  ["zahlen-tresor", "fragen", "de"], ["zeitleiste", "fragen", "de"], ["zeitmaschine", "fragen", "de"], ["abc-buecherei", "fragen", "de"], ["hoer-rallye", "text", "de", "alle"],
+  ["zahlen-tresor", "fragen", "de"], ["zeitleiste", "fragen", "de"], ["zeitmaschine", "fragen", "de"], ["abc-buecherei", "fragen", "de"],
+  ["buchstaben-zoo", "fragen", "de", "alle"], ["rechen-raupe", "fragen", "de"], ["hoer-rallye", "text", "de", "alle"],
   ["listen-and-click", "sagen", "en"], ["word-wizard", "englisch", "en"], ["sentence-builder", "satz", "en"]
 ];
 // Ältere Spiele ohne runde.js (ihre Texte werden oben direkt aus den Inhalten gelesen)
@@ -96,7 +97,9 @@ function lies(datei) {
         for (let d = 0; d < MAX_DURCHGAENGE && !(fertig && hinweiseFertig); d++) {
           const runde = await seite.evaluate(([s, r]) => __rundeFragen(s, r), [s, RUNDEN]);
           const vorher = gefunden.size, vorherH = hinweise.size;
-          (feld ? runde[feld] : []).forEach(function (t) { gefunden.add(normal(t)); });
+          // "fragen": dazu die Antworten (Klasse 1 und 2) und Wörter zum Anhören (Buchstaben-Zoo)
+          (feld ? runde[feld] : []).concat(feld === "fragen" ? (runde.antworten || []).concat(runde.wort || []) : [])
+            .forEach(function (t) { gefunden.add(normal(t)); });
           runde.tipp.forEach(function (t) { hinweisDazu(hinweise, "Noch nicht. " + t); hinweisDazu(hinweise, t); });
           runde.erklaerung.forEach(function (t) { hinweisDazu(hinweise, t); });
           fertig = d > 0 && gefunden.size === vorher;

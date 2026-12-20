@@ -1,0 +1,56 @@
+{
+  "klasse": 1,
+  "proRunde": 8,
+  "tiere": [
+    "Affen",
+    "Löwen",
+    "Elefanten",
+    "Giraffen",
+    "Pinguine",
+    "Zebras"
+  ],
+  "diagrammAnzahl": 4,
+  "diagramm": {
+    "max": 10,
+    "linie": 1,
+    "zahl": 1,
+    "faktor": 1,
+    "bis": 9,
+    "fragen": [
+      0,
+      1
+    ]
+  },
+  "strichliste": [
+    2,
+    15
+  ],
+  "farben": {
+    "rot": "#e53935",
+    "blau": "#1e88e5",
+    "grün": "#43a047",
+    "gelb": "#fdd835"
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Strichlisten",
+      "art": "strichliste",
+      "beschreibung": "Striche zählen",
+      "beispiel": "Vier Striche und ein Querstrich sind 5.",
+      "tipp": "Ein Bündel mit Querstrich sind 5. Zähle die Bündel: 5, 10, 15. Dann die einzelnen Striche dazu.",
+      "regel": "Jeder Strich ist 1. Der fünfte Strich geht quer durch die anderen vier: Das Bündel ist 5.",
+      "blattText": "Welche Zahl zeigt die Strichliste?"
+    },
+    {
+      "nummer": 2,
+      "name": "Diagramme lesen",
+      "art": "diagramm",
+      "beschreibung": "Lieblingstiere der Klasse 1a",
+      "beispiel": "",
+      "tipp": "Fahre mit dem Finger oben an der Säule waagerecht nach links. Dort steht die Zahl.",
+      "regel": "Im Säulendiagramm zeigt jede Säule eine Anzahl. Je höher die Säule, desto mehr Kinder.",
+      "blattText": "Lies das Diagramm ab."
+    }
+  ]
+}

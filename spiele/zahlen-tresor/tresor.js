@@ -9,13 +9,15 @@
 
   function zufallsZahl(r, min, max) { return min + Math.floor(r() * (max - min + 1)); }
   function stellenAnzahl(d) { return String(d.max - 1).length; }
+  // Kleinste Zahl für Vergleiche und Nachbarn (Klasse 1: ab 0, sonst ab der ersten mehrstelligen Zahl)
+  function untergrenze(d) { return d.min != null ? d.min : Math.pow(10, stellenAnzahl(d) - 1); }
 
   const ARTEN = {
     stellenwert: function (d, r) {
       const st = stellenAnzahl(d);
       let n, pos, ziffer;
       do {
-        n = zufallsZahl(r, Math.pow(10, st - 1), Math.pow(10, st) - 1);
+        n = zufallsZahl(r, Math.pow(10, st - 1), Math.min(Math.pow(10, st), d.max) - 1);
         pos = zufallsZahl(r, 0, st - 1);
         ziffer = Math.floor(n / Math.pow(10, pos)) % 10;
       } while (ziffer === 0 || String(n).split(String(ziffer)).length !== 2);
@@ -23,16 +25,19 @@
         return { typ: "eingabe", frage: "Welche Ziffer steht in **" + Z(n) + "** an der " + d.stellen[pos] + "stelle?", loesung: String(ziffer) };
       }
       const wert = ziffer * Math.pow(10, pos);
-      const optionen = [wert, wert * 10, wert / 10].filter(function (x) { return x >= 1 && x < d.max; }).map(Z);
+      const optionen = [wert].concat([wert * 10, wert / 10].filter(function (x) { return x >= 1 && x < Math.max(d.max, 100); })).map(Z);
       if (optionen.length < 3) optionen.push(Z(wert * 100));
       return { typ: "auswahl", frage: "Welchen Wert hat die Ziffer **" + ziffer + "** in **" + Z(n) + "**?", optionen: optionen, loesung: Z(wert) };
     },
     zusammensetzen: function (d, r) {
       const st = stellenAnzahl(d);
-      const ziffern = [];
-      for (let i = 0; i < st; i++) ziffern.push(i === st - 1 ? zufallsZahl(r, 1, 9) : (r() < 0.3 ? 0 : zufallsZahl(r, 1, 9)));
-      let n = 0;
-      ziffern.forEach(function (z, i) { n += z * Math.pow(10, i); });
+      let ziffern, n;
+      do { // Klasse 1: höchstens bis 20
+        ziffern = [];
+        for (let i = 0; i < st; i++) ziffern.push(i === st - 1 ? zufallsZahl(r, 1, 9) : (r() < 0.3 ? 0 : zufallsZahl(r, 1, 9)));
+        n = 0;
+        ziffern.forEach(function (z, i) { n += z * Math.pow(10, i); });
+      } while (n >= d.max);
       const teile = [];
       for (let i = st - 1; i >= 0; i--) {
         if (ziffern[i] === 0) continue;
@@ -42,11 +47,12 @@
     },
     nachbarn: function (d, r) {
       const st = stellenAnzahl(d);
-      const art = zufallsZahl(r, 0, 3);
       // Nachbarzahlen: Klasse 4 Tausender/Zehntausender, kleinere Klassen z. B. Zehner/Hunderter (d.nachbarn)
+      // Klasse 1: "nachbarn": [] → nur Vorgänger und Nachfolger
       const stufen = d.nachbarn || [1000, 10000];
-      const uebergang = stufen[0];
-      let n = zufallsZahl(r, Math.pow(10, st - 2), d.max - 2);
+      const art = zufallsZahl(r, 0, 1 + stufen.length);
+      const uebergang = stufen[0] || 10;
+      let n = zufallsZahl(r, Math.max(d.min != null ? d.min + 1 : 1, Math.pow(10, st - 2)), d.max - 2);
       if (r() < 0.4) n = Math.round(n / uebergang) * uebergang + (r() < 0.5 ? 0 : -1); // Übergänge üben
       if (n < 1) n = 1;
       if (n > d.max - 2) n = d.max - 2;
@@ -71,19 +77,20 @@
     },
     vergleichen: function (d, r) {
       const st = stellenAnzahl(d);
-      const a = zufallsZahl(r, Math.pow(10, st - 1), d.max - 1);
+      const a = zufallsZahl(r, untergrenze(d), d.max - 1);
       let b;
       const art = r();
       if (art < 0.1) b = a;
-      else if (art < 0.55) {
+      else if (art < 0.55 && a >= 10) {
         // zwei Ziffern tauschen
         const t = String(a).split("");
         const i = zufallsZahl(r, 0, t.length - 2);
         const x = t[i]; t[i] = t[i + 1]; t[i + 1] = x;
         b = Number(t.join(""));
         if (b < Math.pow(10, st - 1)) b = a + 1000;
-      } else b = a + (r() < 0.5 ? -1 : 1) * Math.pow(10, zufallsZahl(r, 0, st - 2)) * zufallsZahl(r, 1, 9);
+      } else b = a + (r() < 0.5 ? -1 : 1) * Math.pow(10, zufallsZahl(r, 0, Math.max(0, st - 2))) * zufallsZahl(r, 1, d.max <= 20 ? 5 : 9);
       if (b >= d.max) b = a - 1;
+      if (b < untergrenze(d)) b = a + 1;
       const zeichen = a < b ? "<" : a > b ? ">" : "=";
       return { typ: "auswahl", frage: "**" + Z(a) + "**   ?   **" + Z(b) + "**", optionen: ["<", ">", "="], festeReihenfolge: true, loesung: zeichen,
         blattFrage: Z(a) + " ☐ " + Z(b) };
@@ -92,7 +99,7 @@
       // Schrittweiten: in Klasse 4 1 000 bis 100 000, bis 1 000 dann 1, 10 und 100
       const schritte = [1, 10, 100, 1000, 10000, 100000].filter(function (s) { return s * 10 <= d.max && s * 1000 >= d.max; });
       const schritt = schritte[zufallsZahl(r, 0, schritte.length - 1)];
-      const start = schritt * 10 === d.max ? 0 : zufallsZahl(r, 0, d.max / schritt / 10 - 1) * schritt * 10;
+      const start = schritt * 10 >= d.max - 1 ? 0 : zufallsZahl(r, 0, Math.floor(d.max / schritt / 10) - 1) * schritt * 10;
       let k;
       do { k = zufallsZahl(r, 1, 9); } while (k === 5);
       const loesung = start + k * schritt;

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arbeitsblatt Buchstaben-Zoo · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/blatt.css">
+  <style>
+    .b-liste > li { margin-bottom: 4mm; font-size: 1.25rem; }
+    .b-emoji { font-size: 2.8rem; }
+    .b-kaestchen li { font-size: 1.3rem; }
+  </style>
+</head>
+<body>
+  <div id="blatt-raum"></div>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="buchstaben.js"></script>
+  <script>
+    (function () {
+      const K = window.Knobelkiste;
+      K.starteStufenBlatt({
+        titel: "Buchstaben-Zoo",
+        fach: "deutsch",
+        datei: "buchstaben-zoo.json",
+        spalten: 2,
+        // Auf dem Blatt: nur das Bild, ohne Lautsprecher
+        erzeugen: function (stufe, d, anzahl, zufall) {
+          return window.BuchstabenZoo.aufgaben(stufe, d, stufe.blattAnzahl || 10, zufall).map(function (a) {
+            return Object.assign({}, a, { bild: a.blattEmoji || null });
+          });
+        },
+        ueberschrift: function (stufe) { return stufe.blattText || "Löse die Aufgaben."; }
+      });
+    })();
+  </script>
+</body>
+</html>

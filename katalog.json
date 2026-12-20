@@ -55,6 +55,22 @@
   },
   "spiele": [
     {
+      "id": "buchstaben-zoo",
+      "titel": "Buchstaben-Zoo",
+      "beschreibung": "Anlaute hören, Silben klatschen, Reime finden und erste Wörter lesen.",
+      "fach": "deutsch",
+      "bereich": "lesen",
+      "ordner": "spiele/buchstaben-zoo/",
+      "klassen": [
+        1,
+        2
+      ],
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "2": "Sch, St und Sp, Silben trennen, Reime und genau lesen."
+      }
+    },
+    {
       "id": "lese-expedition",
       "titel": "Lese-Expedition",
       "beschreibung": "Reise von Station zu Station. Wer genau liest, findet alle Antworten.",
@@ -62,6 +78,7 @@
       "bereich": "lesen",
       "ordner": "spiele/lese-expedition/",
       "klassen": [
+        2,
         3,
         4
       ],
@@ -75,10 +92,14 @@
       "bereich": "schreiben",
       "ordner": "spiele/geschichten-werkstatt/",
       "klassen": [
+        2,
         3,
         4
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "2": "Geschichten ordnen, Satzzeichen setzen und treffende Wörter finden."
+      }
     },
     {
       "id": "wortarten-fabrik",
@@ -88,6 +109,7 @@
       "bereich": "sprache-untersuchen",
       "ordner": "spiele/wortarten-fabrik/",
       "klassen": [
+        2,
         3,
         4
       ],
@@ -101,10 +123,14 @@
       "bereich": "schreiben",
       "ordner": "spiele/rechtschreib-detektive/",
       "klassen": [
+        2,
         3,
         4
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "2": "Löse Fälle mit Rechtschreib-Werkzeugen: groß oder klein, genau hinhören, verlängern."
+      }
     },
     {
       "id": "zeitmaschine",
@@ -153,10 +179,15 @@
       "bereich": "sprechen-zuhoeren",
       "ordner": "spiele/hoer-rallye/",
       "klassen": [
+        1,
+        2,
         3,
         4
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "1": "Kopfhörer auf! Hör genau hin: Welche Farbe, welche Form, wo liegt es?"
+      }
     },
     {
       "id": "abc-buecherei",
@@ -166,9 +197,15 @@
       "bereich": "lesen",
       "ordner": "spiele/abc-buecherei/",
       "klassen": [
+        1,
+        2,
         3
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "2": "Das Abc üben und Wörter nach dem Abc ordnen.",
+        "1": "Das Abc kennenlernen: Nachbarbuchstaben und Wörter nach dem Abc."
+      }
     },
     {
       "id": "zahlen-tresor",
@@ -178,10 +215,33 @@
       "bereich": "zahlen-operationen",
       "ordner": "spiele/zahlen-tresor/",
       "klassen": [
+        1,
+        2,
         3,
         4
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "1": "Knacke den Tresor: Zahlen bis 20, Vorgänger, Nachfolger und Zahlenstrahl.",
+        "2": "Knacke den Tresor: Zehner und Einer, Nachbarzehner und Zahlen bis 100."
+      }
+    },
+    {
+      "id": "rechen-raupe",
+      "titel": "Rechen-Raupe",
+      "beschreibung": "Plus und Minus, Zahlenhaus, Verdoppeln und Zahlenmauern.",
+      "fach": "mathe",
+      "bereich": "zahlen-operationen",
+      "ordner": "spiele/rechen-raupe/",
+      "klassen": [
+        1,
+        2
+      ],
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "1": "Punkte zählen, Zahlenhaus, Plus und Minus bis 20, Verdoppeln und Zahlenmauern.",
+        "2": "Plus und Minus bis 100, Ergänzen, Verdoppeln und Zahlenmauern."
+      }
     },
     {
       "id": "rechen-labor",
@@ -204,9 +264,13 @@
       "bereich": "zahlen-operationen",
       "ordner": "spiele/einmaleins-rakete/",
       "klassen": [
+        2,
         3
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "2": "Das Einmaleins entdecken: Zweier, Fünfer, Zehner und mehr, dazu Teilen."
+      }
     },
     {
       "id": "formen-baustelle",
@@ -216,10 +280,16 @@
       "bereich": "raum-form",
       "ordner": "spiele/formen-baustelle/",
       "klassen": [
+        1,
+        2,
         3,
         4
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "1": "Kreis, Dreieck, Quadrat und Rechteck, Muster und Körper.",
+        "2": "Formen, Muster, Körper, Kästchen zählen und Symmetrie."
+      }
     },
     {
       "id": "groessen-markt",
@@ -229,10 +299,16 @@
       "bereich": "groessen-messen",
       "ordner": "spiele/groessen-markt/",
       "klassen": [
+        1,
+        2,
         3,
         4
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "1": "Geld zählen, volle Stunden auf der Uhr und Einkaufen.",
+        "2": "Euro und Cent zählen, Uhrzeiten lesen und mit dem Lineal messen."
+      }
     },
     {
       "id": "daten-zoo",
@@ -242,10 +318,16 @@
       "bereich": "daten",
       "ordner": "spiele/daten-zoo/",
       "klassen": [
+        1,
+        2,
         3,
         4
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "1": "Strichlisten zählen und Säulendiagramme lesen.",
+        "2": "Strichlisten, Diagramme, sicher oder unmöglich und Kombinieren."
+      }
     },
     {
       "id": "forscher-station",
@@ -255,10 +337,16 @@
       "bereich": "natur-leben",
       "ordner": "spiele/forscher-station/",
       "klassen": [
+        1,
+        2,
         3,
         4
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "1": "Sinne, gesundes Essen, Tiere und Pflanzen.",
+        "2": "Körper, Ernährung, Tiere, Pflanzen und Wasser."
+      }
     },
     {
       "id": "strom-werkstatt",
@@ -268,10 +356,16 @@
       "bereich": "technik-arbeit",
       "ordner": "spiele/strom-werkstatt/",
       "klassen": [
+        1,
+        2,
         3,
         4
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "1": "Strom und Sicherheit, Magnete, Werkzeuge und Berufe.",
+        "2": "Strom im Haus, Magnete, Bauen mit Werkzeug und Berufe."
+      }
     },
     {
       "id": "karten-kompass",
@@ -281,10 +375,16 @@
       "bereich": "raum-umwelt",
       "ordner": "spiele/karten-kompass/",
       "klassen": [
+        1,
+        2,
         3,
         4
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "1": "Sicher zur Schule, Verkehrszeichen und Müll trennen.",
+        "2": "Sicher unterwegs, Verkehrszeichen, Pläne lesen und Müll trennen."
+      }
     },
     {
       "id": "kinder-rat",
@@ -294,10 +394,16 @@
       "bereich": "mensch-gemeinschaft",
       "ordner": "spiele/kinder-rat/",
       "klassen": [
+        1,
+        2,
         3,
         4
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "1": "Gefühle, Klassenregeln, Freundschaft und Familie.",
+        "2": "Gefühle, Klassenrat, Streit lösen, Kinderrechte und Zusammenleben."
+      }
     },
     {
       "id": "zeitleiste",
@@ -307,10 +413,16 @@
       "bereich": "zeit-kultur",
       "ordner": "spiele/zeitleiste/",
       "klassen": [
+        1,
+        2,
         3,
         4
       ],
-      "arbeitsblatt": true
+      "arbeitsblatt": true,
+      "beschreibungKlasse": {
+        "1": "Tageszeiten, Wochentage, Jahreszeiten und Feste.",
+        "2": "Monate, Kalender, früher und heute, Feste und mein Leben."
+      }
     },
     {
       "id": "listen-and-click",

@@ -7,13 +7,23 @@
   const K = window.Knobelkiste;
   function zz(r, von, bis) { return von + Math.floor(r() * (bis - von + 1)); }
 
-  function diagrammSvg(namen, werte) {
-    const max = 60, h = 200, breite = 70 * namen.length + 60;
+  // Diagramm-Maßstab: Klasse 3/4 bis 60 in Fünferschritten, kleinere Klassen über "diagramm" in der Inhaltsdatei
+  function massstab(d) { return Object.assign({ max: 60, linie: 5, zahl: 10, faktor: 5, bis: 12, fragen: [0, 1, 2, 3] }, d.diagramm || {}); }
+  function diagrammWerte(d, r, n) {
+    const m = massstab(d);
+    let werte;
+    do { werte = []; for (let i = 0; i < n; i++) werte.push(zz(r, 1, m.bis) * m.faktor); } while (new Set(werte).size < n);
+    return werte;
+  }
+
+  function diagrammSvg(namen, werte, d) {
+    const m = massstab(d || {});
+    const max = m.max, h = 200, breite = 70 * namen.length + 60;
     let svg = '<svg viewBox="0 0 ' + breite + ' 260" width="' + breite + '" role="img" aria-label="Säulendiagramm Lieblingstiere">';
-    for (let v = 0; v <= max; v += 5) {
+    for (let v = 0; v <= max; v += m.linie) {
       const y = 220 - v / max * h;
-      svg += '<line x1="45" y1="' + y + '" x2="' + (breite - 5) + '" y2="' + y + '" stroke="' + (v % 10 ? "#e0e0e0" : "#b0bec5") + '" stroke-width="1"/>';
-      if (v % 10 === 0) svg += '<text x="38" y="' + (y + 5) + '" text-anchor="end" font-size="14" fill="#263238">' + v + "</text>";
+      svg += '<line x1="45" y1="' + y + '" x2="' + (breite - 5) + '" y2="' + y + '" stroke="' + (v % m.zahl ? "#e0e0e0" : "#b0bec5") + '" stroke-width="1"/>';
+      if (v % m.zahl === 0) svg += '<text x="38" y="' + (y + 5) + '" text-anchor="end" font-size="14" fill="#263238">' + v + "</text>";
     }
     namen.forEach(function (n, i) {
       const x = 60 + i * 70, hoehe = werte[i] / max * h;
@@ -51,13 +61,15 @@
     diagramm: function (d, r, vorlage, fest) {
       let namen, werte;
       if (fest) { namen = fest.namen; werte = fest.werte; } else {
-        namen = K.mischen(d.tiere, r).slice(0, 5);
-        do { werte = namen.map(function () { return zz(r, 1, 12) * 5; }); } while (new Set(werte).size < 5);
+        namen = K.mischen(d.tiere, r).slice(0, d.diagrammAnzahl || 5);
+        werte = diagrammWerte(d, r, namen.length);
       }
-      const bild = diagrammSvg(namen, werte);
-      const art = zz(r, 0, 3);
-      const i = zz(r, 0, 4);
-      let j = zz(r, 0, 4); if (j === i) j = (i + 1) % 5;
+      const bild = diagrammSvg(namen, werte, d);
+      const fragen = massstab(d).fragen;
+      const art = fragen[zz(r, 0, fragen.length - 1)];
+      const n = namen.length;
+      const i = zz(r, 0, n - 1);
+      let j = zz(r, 0, n - 1); if (j === i) j = (i + 1) % n;
       if (art === 0) return { typ: "eingabe", bild: bild, frage: "Wie viele Kinder mögen die **" + namen[i] + "** am liebsten?", loesung: String(werte[i]) };
       if (art === 1) {
         const groesst = werte.indexOf(Math.max.apply(null, werte));
@@ -70,7 +82,8 @@
       return { typ: "eingabe", bild: bild, frage: "Wie viele Kinder wurden insgesamt gefragt?", loesung: String(werte.reduce(function (a, b) { return a + b; }, 0)) };
     },
     strichliste: function (d, r) {
-      const n = zz(r, 6, 34);
+      const bereich = d.strichliste || [6, 34];
+      const n = zz(r, bereich[0], bereich[1]);
       return { typ: "eingabe", bild: strichSvg(n), frage: "Welche Zahl zeigt die Strichliste?", loesung: String(n) };
     },
     wahrscheinlichkeit: function (d, r) {
@@ -103,13 +116,11 @@
   // einDiagramm: alle Fragen zu demselben Diagramm (fürs Arbeitsblatt)
   function aufgaben(stufe, d, anzahl, zufall, einDiagramm) {
     const r = zufall || Math.random;
-    const vorlagen = K.mischen(d.kombinieren, r);
+    const vorlagen = K.mischen(d.kombinieren || [], r);
     let fest = null;
     if (einDiagramm && stufe.art === "diagramm") {
-      const namen = K.mischen(d.tiere, r).slice(0, 5);
-      let werte;
-      do { werte = namen.map(function () { return zz(r, 1, 12) * 5; }); } while (new Set(werte).size < 5);
-      fest = { namen: namen, werte: werte };
+      const namen = K.mischen(d.tiere, r).slice(0, d.diagrammAnzahl || 5);
+      fest = { namen: namen, werte: diagrammWerte(d, r, namen.length) };
     }
     const liste = [], fragen = {};
     for (let i = 0; i < anzahl; i++) {

@@ -21,6 +21,26 @@
       "koerperDunkel": "#1d7268",
       "deckel": "#e4572e",
       "merkmal": "bueschel"
+    },
+    "kira": {
+      "name": "Kira",
+      "vollerName": "Kira Knobelkiste",
+      "klassen": [2],
+      "beschreibung": "Die mittlere Schwester. Lila Kiste, hellblauer Deckel mit rosa Schleife.",
+      "koerper": "#8e5fc7",
+      "koerperDunkel": "#6a3f9e",
+      "deckel": "#5bc0eb",
+      "merkmal": "schleife"
+    },
+    "kuno": {
+      "name": "Kuno",
+      "vollerName": "Kuno Knobelkiste",
+      "klassen": [1],
+      "beschreibung": "Der Jüngste. Blaue Kiste, gelber Deckel, aus dem ein kleiner Spross wächst.",
+      "koerper": "#3a86ff",
+      "koerperDunkel": "#2563c4",
+      "deckel": "#ffbe0b",
+      "merkmal": "spross"
     }
   }
 }

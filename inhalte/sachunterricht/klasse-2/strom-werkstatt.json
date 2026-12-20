@@ -1,0 +1,307 @@
+{
+  "klasse": 2,
+  "proRunde": 8,
+  "magnetPole": false,
+  "magnet": {
+    "ja": [
+      "ein Eisennagel",
+      "eine Büroklammer aus Stahl",
+      "eine Schraube aus Eisen",
+      "eine Stecknadel",
+      "ein Kronkorken",
+      "ein Schlüssel aus Eisen"
+    ],
+    "nein": [
+      "Alufolie",
+      "ein Holzstab",
+      "ein Glas",
+      "ein Lineal aus Plastik",
+      "ein Blatt Papier",
+      "ein Kupferdraht",
+      "ein Radiergummi",
+      "ein Korken"
+    ]
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Strom im Haus",
+      "beschreibung": "Geräte, Schalter und Sicherheit",
+      "beispiel": "Der Schalter macht die Lampe an.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Strom kommt aus der Steckdose oder aus Batterien. Ein Schalter schließt oder öffnet den Stromkreis. Strom aus der Steckdose ist gefährlich: nichts hineinstecken, nie mit nassen Händen.",
+      "blattAufgabe": "Schreibe zwei Regeln auf, wie man sicher mit Strom umgeht.",
+      "aufgaben": [
+        {
+          "frage": "Welches Gerät braucht Strom aus der Steckdose?",
+          "optionen": [
+            "der Kühlschrank",
+            "das Fahrrad",
+            "die Gießkanne"
+          ],
+          "loesung": "der Kühlschrank"
+        },
+        {
+          "frage": "Was ist ein Stromkreis ohne Lücke?",
+          "optionen": [
+            "ein geschlossener Stromkreis",
+            "ein offener Stromkreis",
+            "eine Batterie ohne Kabel"
+          ],
+          "loesung": "ein geschlossener Stromkreis"
+        },
+        {
+          "frage": "Warum darf man nicht auf Strommasten klettern?",
+          "optionen": [
+            "Dort fließt sehr gefährlicher Strom.",
+            "Weil sie wackeln.",
+            "Weil dort Vögel wohnen."
+          ],
+          "loesung": "Dort fließt sehr gefährlicher Strom."
+        },
+        {
+          "frage": "Was macht ein Schalter?",
+          "optionen": [
+            "Er schaltet den Strom ein und aus.",
+            "Er macht Wasser warm.",
+            "Er speichert Musik."
+          ],
+          "loesung": "Er schaltet den Strom ein und aus."
+        },
+        {
+          "frage": "Welches Gerät läuft mit einer Batterie?",
+          "optionen": [
+            "die Taschenlampe",
+            "der Herd",
+            "die Waschmaschine"
+          ],
+          "loesung": "die Taschenlampe"
+        },
+        {
+          "frage": "Was machst du mit leeren Batterien?",
+          "optionen": [
+            "In die Sammelbox im Geschäft bringen",
+            "In den Restmüll werfen",
+            "In den Garten legen"
+          ],
+          "loesung": "In die Sammelbox im Geschäft bringen"
+        },
+        {
+          "frage": "Wie kannst du Strom sparen?",
+          "optionen": [
+            "Licht aus, wenn ich den Raum verlasse",
+            "Den Fernseher immer anlassen",
+            "Die Kühlschranktür offen lassen"
+          ],
+          "loesung": "Licht aus, wenn ich den Raum verlasse"
+        },
+        {
+          "frage": "Was darf man mit nassen Händen nicht anfassen?",
+          "optionen": [
+            "einen Stecker an der Steckdose",
+            "ein Handtuch",
+            "einen Apfel"
+          ],
+          "loesung": "einen Stecker an der Steckdose"
+        },
+        {
+          "frage": "Woher kommt Strom zum Beispiel?",
+          "optionen": [
+            "aus Windrädern und Solaranlagen",
+            "aus dem Kühlschrank",
+            "aus der Lampe"
+          ],
+          "loesung": "aus Windrädern und Solaranlagen"
+        }
+      ],
+      "art": "quiz"
+    },
+    {
+      "nummer": 2,
+      "name": "Magnete",
+      "beschreibung": "Was zieht der Magnet an?",
+      "beispiel": "Eisen ja, Holz nein",
+      "tipp": "Ist das Ding aus Eisen oder Stahl? Dann zieht der Magnet es an. Achtung: Nicht jedes Metall ist magnetisch, Alufolie und Kupfer zum Beispiel nicht.",
+      "regel": "Magnete ziehen Dinge aus Eisen und Stahl an: Nägel, Büroklammern, Schrauben. Holz, Papier, Plastik, Glas, Alufolie und Kupfer zieht ein Magnet nicht an.",
+      "art": "magnet"
+    },
+    {
+      "nummer": 3,
+      "name": "Bauen und Werkzeug",
+      "beschreibung": "Stabil bauen, richtig arbeiten",
+      "beispiel": "Unten breit, oben schmal",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Ein Turm steht sicher, wenn er unten breit ist. Werkzeuge: Hammer, Säge, Schraubenzieher, Zollstock. Bei der Arbeit schützen Brille und Handschuhe.",
+      "blattAufgabe": "Baue aus Papier eine Brücke zwischen zwei Büchern. Was hast du gemacht, damit sie hält?",
+      "aufgaben": [
+        {
+          "frage": "Welcher Turm aus Bauklötzen steht am sichersten?",
+          "optionen": [
+            "unten breit, oben schmal",
+            "unten schmal, oben breit",
+            "ganz schief"
+          ],
+          "loesung": "unten breit, oben schmal"
+        },
+        {
+          "frage": "Womit sägt man ein Brett durch?",
+          "optionen": [
+            "mit der Säge",
+            "mit dem Hammer",
+            "mit dem Pinsel"
+          ],
+          "loesung": "mit der Säge"
+        },
+        {
+          "frage": "Womit dreht man eine Schraube hinein?",
+          "optionen": [
+            "mit dem Schraubenzieher",
+            "mit der Schere",
+            "mit dem Lineal"
+          ],
+          "loesung": "mit dem Schraubenzieher"
+        },
+        {
+          "frage": "Was ziehst du bei der Arbeit mit der Säge an?",
+          "optionen": [
+            "Schutzbrille und Handschuhe",
+            "Badehose",
+            "Hausschuhe"
+          ],
+          "loesung": "Schutzbrille und Handschuhe"
+        },
+        {
+          "frage": "Womit misst man, wie lang etwas ist?",
+          "optionen": [
+            "mit dem Zollstock oder Lineal",
+            "mit der Waage",
+            "mit der Uhr"
+          ],
+          "loesung": "mit dem Zollstock oder Lineal"
+        },
+        {
+          "frage": "Was macht ein Brückenbauer?",
+          "optionen": [
+            "Er baut Brücken über Flüsse und Straßen.",
+            "Er backt Brötchen.",
+            "Er repariert Zähne."
+          ],
+          "loesung": "Er baut Brücken über Flüsse und Straßen."
+        },
+        {
+          "frage": "Woraus baut man ein Haus?",
+          "optionen": [
+            "aus Steinen, Holz und Beton",
+            "aus Papier",
+            "aus Schokolade"
+          ],
+          "loesung": "aus Steinen, Holz und Beton"
+        },
+        {
+          "frage": "Was hilft, ein Papier stabiler zu machen?",
+          "optionen": [
+            "Es falten wie eine Ziehharmonika.",
+            "Es nass machen.",
+            "Es zerreißen."
+          ],
+          "loesung": "Es falten wie eine Ziehharmonika."
+        }
+      ],
+      "art": "quiz"
+    },
+    {
+      "nummer": 4,
+      "name": "Berufe",
+      "beschreibung": "Wer arbeitet wo?",
+      "beispiel": "Die Tierärztin hilft kranken Tieren.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Es gibt viele Berufe: Bäckerin, Arzt, Tischlerin, Polizist, Landwirtin … Jeder Beruf braucht andere Werkzeuge.",
+      "blattAufgabe": "Frage einen Erwachsenen nach seinem Beruf. Schreibe auf, was er dort macht.",
+      "aufgaben": [
+        {
+          "frage": "Wer repariert ein Auto?",
+          "optionen": [
+            "die Mechanikerin",
+            "der Bäcker",
+            "die Lehrerin"
+          ],
+          "loesung": "die Mechanikerin"
+        },
+        {
+          "frage": "Wer kümmert sich um kranke Tiere?",
+          "optionen": [
+            "die Tierärztin",
+            "der Koch",
+            "der Pilot"
+          ],
+          "loesung": "die Tierärztin"
+        },
+        {
+          "frage": "Wer fliegt ein Flugzeug?",
+          "optionen": [
+            "die Pilotin",
+            "der Gärtner",
+            "die Friseurin"
+          ],
+          "loesung": "die Pilotin"
+        },
+        {
+          "frage": "Wer schneidet Haare?",
+          "optionen": [
+            "der Friseur",
+            "die Ärztin",
+            "der Bauer"
+          ],
+          "loesung": "der Friseur"
+        },
+        {
+          "frage": "Wer baut Möbel aus Holz?",
+          "optionen": [
+            "die Tischlerin",
+            "der Busfahrer",
+            "der Postbote"
+          ],
+          "loesung": "die Tischlerin"
+        },
+        {
+          "frage": "Wer arbeitet auf dem Bauernhof?",
+          "optionen": [
+            "der Landwirt",
+            "die Pilotin",
+            "der Zahnarzt"
+          ],
+          "loesung": "der Landwirt"
+        },
+        {
+          "frage": "Wer passt auf, dass im Straßenverkehr alles sicher ist?",
+          "optionen": [
+            "die Polizei",
+            "der Bäcker",
+            "die Gärtnerin"
+          ],
+          "loesung": "die Polizei"
+        },
+        {
+          "frage": "Welche Nummer rufst du bei einem Notfall an?",
+          "optionen": [
+            "112",
+            "123",
+            "555"
+          ],
+          "loesung": "112"
+        }
+      ],
+      "art": "quiz"
+    },
+    {
+      "nummer": 5,
+      "name": "Gemischt",
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 8,
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "art": "quiz"
+    }
+  ]
+}

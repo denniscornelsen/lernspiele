@@ -1,0 +1,117 @@
+{
+  "klasse": 2,
+  "proRunde": 10,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Zweier, Fünfer, Zehner",
+      "art": "mal",
+      "reihen": [
+        2,
+        5,
+        10
+      ],
+      "beschreibung": "Die ersten Reihen",
+      "beispiel": "5 · 4 = 20",
+      "tipp": "Zähle in Schritten: 5, 10, 15, 20. Mal 2 ist das Doppelte.",
+      "regel": "Malnehmen ist Plus mit gleichen Zahlen: 4 · 5 = 5 + 5 + 5 + 5 = 20",
+      "blattText": "Rechne.",
+      "blattAufgabe": "Schreibe die Zweierreihe auf: 2, 4, …",
+      "blattLoesung": "2, 4, 6, 8, 10, 12, 14, 16, 18, 20"
+    },
+    {
+      "nummer": 2,
+      "name": "Einer- und Dreierreihe",
+      "art": "mal",
+      "reihen": [
+        1,
+        3,
+        4
+      ],
+      "beschreibung": "Neue Reihen: 1, 3 und 4",
+      "beispiel": "3 · 6 = 18",
+      "tipp": "Nimm eine leichte Aufgabe zu Hilfe: 3 · 6 ist 3 · 5 plus noch einmal 3.",
+      "regel": "Mal 4 ist das Doppelte von mal 2: 4 · 6 = 2 · 6 + 2 · 6 = 24",
+      "blattText": "Rechne.",
+      "blattAufgabe": "Schreibe die Dreierreihe auf: 3, 6, …",
+      "blattLoesung": "3, 6, 9, 12, 15, 18, 21, 24, 27, 30"
+    },
+    {
+      "nummer": 3,
+      "name": "Alle Reihen",
+      "art": "mal",
+      "reihen": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "beschreibung": "Das ganze Einmaleins",
+      "beispiel": "7 · 8 = 56",
+      "tipp": "Nimm eine Kernaufgabe zu Hilfe: 7 · 8 ist 5 · 8 plus 2 · 8.",
+      "regel": "Schwere Aufgaben aus leichten: 6 · 7 = 5 · 7 + 1 · 7 = 35 + 7 = 42",
+      "blattText": "Rechne."
+    },
+    {
+      "nummer": 4,
+      "name": "Teilen",
+      "art": "geteilt",
+      "reihen": [
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "beschreibung": "Gerecht verteilen",
+      "beispiel": "20 : 5 = 4",
+      "tipp": "Denke an die Malaufgabe: Wie viel mal 5 ergibt 20?",
+      "regel": "Teilen ist die Umkehraufgabe: 20 : 5 = 4, denn 4 · 5 = 20.",
+      "blattText": "Rechne.",
+      "blattAufgabe": "12 Kekse werden an 3 Kinder verteilt. Wie viele bekommt jedes Kind?",
+      "blattLoesung": "12 : 3 = 4. Jedes Kind bekommt 4 Kekse."
+    },
+    {
+      "nummer": 5,
+      "name": "Lücken",
+      "art": "luecke",
+      "reihen": [
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "beschreibung": "Welche Zahl fehlt?",
+      "beispiel": "5 · ? = 35",
+      "tipp": "Gehe die Reihe durch: 5, 10, 15, … Wie oft brauchst du die 5?",
+      "regel": "Lückenaufgabe: 5 · ☐ = 35. Zähle in Fünferschritten bis 35: 7 Schritte.",
+      "blattText": "Welche Zahl fehlt?"
+    },
+    {
+      "nummer": 6,
+      "name": "Große Mission: gemischt",
+      "art": "gemischt",
+      "arten": [
+        "mal",
+        "geteilt",
+        "luecke"
+      ],
+      "reihen": [
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "blattText": "Rechne."
+    }
+  ]
+}

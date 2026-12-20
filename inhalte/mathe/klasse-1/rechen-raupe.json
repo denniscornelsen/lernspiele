@@ -1,0 +1,189 @@
+{
+  "klasse": 1,
+  "proRunde": 8,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Punkte zählen",
+      "art": "mengen",
+      "max": 10,
+      "beschreibung": "Wie viele Punkte sind im Zehnerfeld?",
+      "beispiel": "●●●●● ●●",
+      "tipp": "Eine volle Reihe hat 5 Punkte. Zähle von 5 aus weiter.",
+      "regel": "Im Zehnerfeld hat jede Reihe 5 Kästchen. Eine volle Reihe sind 5, beide Reihen sind 10.",
+      "blattText": "Wie viele Punkte sind es? Schreibe die Zahl."
+    },
+    {
+      "nummer": 2,
+      "name": "Zahlenhaus",
+      "art": "zerlegen",
+      "ziel": [
+        4,
+        10
+      ],
+      "beschreibung": "Zerlege die Zahl in zwei Teile",
+      "beispiel": "7 = 3 + 4",
+      "regel": "Im Zahlenhaus wohnt oben eine Zahl. Unten stehen zwei Zahlen, die zusammen die obere ergeben: 7 = 3 + 4.",
+      "blattText": "Welche Zahl fehlt im Zahlenhaus?"
+    },
+    {
+      "nummer": 3,
+      "name": "Plus bis 10",
+      "art": "plus",
+      "max": 10,
+      "a": [
+        0,
+        10
+      ],
+      "b": [
+        0,
+        10
+      ],
+      "beschreibung": "Plus rechnen im Zahlenraum bis 10",
+      "beispiel": "4 + 3 = 7",
+      "tipp": "Nimm die größere Zahl in den Kopf und zähle weiter. Die Finger helfen.",
+      "regel": "Plus heißt: dazu tun. 4 + 3 = 7. Tauschaufgabe: 3 + 4 = 7.",
+      "blattText": "Rechne."
+    },
+    {
+      "nummer": 4,
+      "name": "Minus bis 10",
+      "art": "minus",
+      "max": 10,
+      "a": [
+        1,
+        10
+      ],
+      "b": [
+        0,
+        10
+      ],
+      "beschreibung": "Minus rechnen im Zahlenraum bis 10",
+      "beispiel": "9 − 4 = 5",
+      "tipp": "Minus heißt: weg nehmen. Zähle zurück oder überlege: Wie viel fehlt von der kleinen zur großen Zahl?",
+      "regel": "Minus heißt: weg nehmen. 9 − 4 = 5, denn 5 + 4 = 9.",
+      "blattText": "Rechne."
+    },
+    {
+      "nummer": 5,
+      "name": "Verliebte Zahlen",
+      "art": "ergaenzen",
+      "ziel": 10,
+      "beschreibung": "Was fehlt bis zur 10?",
+      "beispiel": "6 + ? = 10",
+      "tipp": "Zeige die erste Zahl mit den Fingern. Wie viele Finger fehlen noch bis 10?",
+      "regel": "Verliebte Zahlen ergeben zusammen 10: 1 + 9 · 2 + 8 · 3 + 7 · 4 + 6 · 5 + 5",
+      "blattText": "Ergänze bis 10.",
+      "blattAufgabe": "Schreibe alle verliebten Zahlen auf.",
+      "blattLoesung": "0 + 10, 1 + 9, 2 + 8, 3 + 7, 4 + 6, 5 + 5"
+    },
+    {
+      "nummer": 6,
+      "name": "Punkte bis 20",
+      "art": "mengen",
+      "max": 20,
+      "beschreibung": "Wie viele Punkte sind im Zwanzigerfeld?",
+      "beispiel": "10 und 4 sind 14",
+      "tipp": "Ein volles Zehnerfeld sind 10. Zähle dann im zweiten Feld weiter: 11, 12, 13 …",
+      "regel": "Ein volles Feld sind 10. 10 und 4 sind 14.",
+      "blattText": "Wie viele Punkte sind es?"
+    },
+    {
+      "nummer": 7,
+      "name": "Plus und Minus bis 20",
+      "art": "gemischt",
+      "beschreibung": "Ohne Zehnerübergang",
+      "beispiel": "13 + 4 = 17, 18 − 5 = 13",
+      "tipp": "Rechne zuerst nur mit den Einern: 3 + 4 = 7. Dann ist 13 + 4 = 17.",
+      "regel": "Schau auf die kleine Aufgabe: 3 + 4 = 7, also 13 + 4 = 17. 8 − 5 = 3, also 18 − 5 = 13.",
+      "blattText": "Rechne.",
+      "teile": [
+        {
+          "art": "plus",
+          "max": 20,
+          "a": [
+            10,
+            19
+          ],
+          "b": [
+            1,
+            9
+          ],
+          "uebergang": "ohne"
+        },
+        {
+          "art": "minus",
+          "max": 20,
+          "a": [
+            11,
+            20
+          ],
+          "b": [
+            1,
+            9
+          ],
+          "uebergang": "ohne"
+        }
+      ]
+    },
+    {
+      "nummer": 8,
+      "name": "Über die 10",
+      "art": "gemischt",
+      "beschreibung": "Mit Zehnerübergang",
+      "beispiel": "8 + 5 = 13, 14 − 6 = 8",
+      "regel": "Erst bis 10 rechnen, dann den Rest: 8 + 5 = 8 + 2 + 3 = 13. 14 − 6 = 14 − 4 − 2 = 8.",
+      "blattText": "Rechne. Gehe in zwei Schritten über die 10.",
+      "teile": [
+        {
+          "art": "plus",
+          "max": 20,
+          "a": [
+            2,
+            9
+          ],
+          "b": [
+            2,
+            9
+          ],
+          "uebergang": "mit"
+        },
+        {
+          "art": "minus",
+          "max": 20,
+          "a": [
+            11,
+            18
+          ],
+          "b": [
+            2,
+            9
+          ],
+          "uebergang": "mit"
+        }
+      ]
+    },
+    {
+      "nummer": 9,
+      "name": "Verdoppeln",
+      "art": "verdoppeln",
+      "max": 20,
+      "beschreibung": "Doppelt und halb so viel",
+      "beispiel": "Das Doppelte von 6 ist 12.",
+      "tipp": "Verdoppeln: die Zahl plus die gleiche Zahl. Halbieren: Welche Zahl zweimal ergibt die große Zahl?",
+      "regel": "Verdoppeln: 6 + 6 = 12. Halbieren: Die Hälfte von 12 ist 6.",
+      "blattText": "Verdopple oder halbiere."
+    },
+    {
+      "nummer": 10,
+      "name": "Zahlenmauer",
+      "art": "zahlenmauer",
+      "max": 20,
+      "beschreibung": "Zwei Steine ergeben den Stein darüber",
+      "beispiel": "2 und 3 ergeben 5",
+      "tipp": "Zwei Steine nebeneinander ergeben zusammen den Stein darüber. Rechne erst die Mitte aus.",
+      "regel": "In der Zahlenmauer ist jeder Stein die Summe der beiden Steine darunter.",
+      "blattText": "Rechne die Zahlenmauer aus. Welche Zahl steht oben?"
+    }
+  ]
+}

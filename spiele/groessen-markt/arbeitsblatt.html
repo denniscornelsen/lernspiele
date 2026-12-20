@@ -28,7 +28,7 @@
         datei: "groessen-markt.json",
         anzahl: 14,
         erzeugen: function (stufe, d, anzahl, zufall) { return window.Groessen.aufgaben(stufe, d, anzahl, zufall); },
-        ueberschrift: function () { return "Rechne um und schreibe das Ergebnis ins Kästchen."; },
+        ueberschrift: function (stufe) { return stufe.blattText || "Rechne um und schreibe das Ergebnis ins Kästchen."; },
         darstellen: function (aufgaben, loesung, stufe) {
           if (stufe.art !== "sachaufgabe") return "";
           let html = '<section class="aufgabe"><h2><span class="nr">1</span>Löse die Sachaufgaben. Schreibe die Rechnung und einen Antwortsatz.</h2><ol class="b-liste sach">';

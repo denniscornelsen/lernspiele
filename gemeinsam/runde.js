@@ -43,7 +43,28 @@
     return zahl.test(a) && zahl.test(b) && Number(a) === Number(b);
   }
 
-  function bildHtml(a) { return a.bild ? '<div class="r-bild">' + a.bild + "</div>" : ""; }
+  // Bild über der Frage: fertiges SVG/HTML oder einfach ein Emoji (z. B. "🦔" in Klasse 1 und 2)
+  function bildHtml(a) {
+    if (!a.bild) return "";
+    const html = String(a.bild).charAt(0) === "<" ? a.bild : '<span class="r-emoji" aria-hidden="true">' + escape(a.bild) + "</span>";
+    return '<div class="r-bild">' + html + "</div>";
+  }
+
+  // Text zum Vorlesen: ohne Emojis und ohne Formatierungszeichen
+  function sprechText(text) {
+    return String(text == null ? "" : text).replace(/\p{Extended_Pictographic}|[\u{1F1E6}-\u{1F1FF}\u{1F3FB}-\u{1F3FF}\uFE0F\u200D\u20E3]/gu, "")
+      .replace(/\*\*|[\[\]]/g, "").replace(/\s+/g, " ").trim();
+  }
+
+  // Was "Vorlesen" sagt: a.sprechen (falls gesetzt) oder der Fragetext.
+  // In Klasse 1 und 2 werden bei Auswahlaufgaben auch die Antworten vorgelesen (außer a.antwortenLeise).
+  function vorleseTexte(a, klasse, frageEl) {
+    const texte = [sprechText(a.sprechen || (frageEl ? frageEl.textContent : a.frage))];
+    if (klasse <= 2 && a.optionen && !a.antwortenLeise && (a.typ || "auswahl") === "auswahl") {
+      a.optionen.forEach(function (o) { const t = sprechText(o); if (t) texte.push(t); });
+    }
+    return texte.filter(Boolean);
+  }
 
   // ---------- eingebaute Aufgabentypen ----------
 
@@ -53,7 +74,8 @@
         (a.optionen.length <= 2 ? " zwei" : "") + '">';
       const optionen = a.festeReihenfolge ? a.optionen : K.mischen(a.optionen);
       optionen.forEach(function (o) {
-        html += '<button type="button" class="r-option" data-wert="' + escape(o) + '">' + format(o) + "</button>";
+        const nurBild = /^[\p{Extended_Pictographic}\uFE0F\u200D\s]+$/u.test(String(o));
+        html += '<button type="button" class="r-option' + (nurBild ? " r-bildoption" : "") + '" data-wert="' + escape(o) + '">' + format(o) + "</button>";
       });
       el.innerHTML = html + "</div>";
       const knoepfe = el.querySelectorAll(".r-option");
@@ -267,7 +289,7 @@
       hinweis(tipp, "erklaerung");
       // Die Figur liest die Aufgabe noch einmal vor und sagt dann den Tipp
       const f = document.querySelector("#r-inhalt .r-frage");
-      K.vorlesenFolge([f ? f.textContent : "", tipp]);
+      K.vorlesenFolge([sprechText(a.sprechen || (f ? f.textContent : "")), tipp]);
     });
 
     // Vorlesen: liest die Frage vor (nur wenn das Spiel es erlaubt)
@@ -275,7 +297,7 @@
       K.vorlesenPruefen(function (ok) { $("r-vorlesen").classList.toggle("versteckt", !ok); });
       $("r-vorlesen").addEventListener("click", function () {
         const f = document.querySelector("#r-inhalt .r-frage");
-        if (f) K.vorlesen(f.textContent);
+        if (f && zustand) K.vorlesenFolge(vorleseTexte(zustand.aufgaben[zustand.index], klasse, f));
       });
     }
 
@@ -288,7 +310,8 @@
       if (K.parameter("test", "") === "1") {
         window.__rundeFragen = function (stufeNr, runden) {
           const stufe = o.stufen(daten)[stufeNr];
-          const texte = {}, felder = { text: {}, sagen: {}, englisch: {}, satz: {}, tipp: {}, erklaerung: {} };
+          const texte = {}, felder = { text: {}, sagen: {}, englisch: {}, satz: {}, tipp: {}, erklaerung: {}, wort: {} };
+          const antworten = {};
           if (typeof stufe.tipp === "string") felder.tipp[stufe.tipp] = true;
           for (let i = 0; i < runden; i++) {
             zustand = { stufe: stufe, aufgaben: o.aufgabenFuer(stufe, daten, 8), index: 0, fehlerGesamt: 0, geloest: 0 };
@@ -297,11 +320,12 @@
               const typ = typen[a.typ || o.standardTyp || "auswahl"];
               typ(a, $("r-inhalt"), api, { daten: daten, stufe: stufe, klasse: klasse });
               const f = document.querySelector("#r-inhalt .r-frage");
-              if (f) texte[f.textContent] = true;
+              // Vorlesen: Frage (oder a.sprechen) und in Klasse 1 und 2 auch die Antworten
+              if (f) vorleseTexte(a, klasse, f).forEach(function (t, i) { (i === 0 ? texte : antworten)[t] = true; });
               Object.keys(felder).forEach(function (k) { if (typeof a[k] === "string") felder[k][a[k]] = true; });
             });
           }
-          const ergebnis = { fragen: Object.keys(texte) };
+          const ergebnis = { fragen: Object.keys(texte), antworten: Object.keys(antworten) };
           Object.keys(felder).forEach(function (k) { ergebnis[k] = Object.keys(felder[k]); });
           return ergebnis;
         };
@@ -416,7 +440,7 @@
     let html = '<section class="aufgabe"><h2><span class="nr">' + (nr || 1) + "</span>" + escape(ueberschrift) + '</h2><ol class="b-liste' +
       (spalten === 2 ? " zwei-spalten" : "") + '">';
     aufgaben.forEach(function (a) {
-      html += "<li>" + (a.bild && a.blattBild !== false ? '<div class="b-bild">' + a.bild + "</div>" : "");
+      html += "<li>" + (a.bild && a.blattBild !== false ? '<div class="b-bild">' + (String(a.bild).charAt(0) === "<" ? a.bild : '<span class="b-emoji">' + escape(a.bild) + "</span>") + "</div>" : "");
       // Lücke ☐ in blattFrage: Antwort wird direkt ins Kästchen geschrieben
       if (a.blattFrage && a.blattFrage.indexOf("☐") >= 0) {
         const teile = a.blattFrage.split("☐");
@@ -503,4 +527,5 @@
   K.format = format;
   K.escape = escape;
   K.passt = passt;
+  K.sprechText = sprechText;
 })();

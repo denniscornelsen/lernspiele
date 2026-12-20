@@ -1,0 +1,168 @@
+{
+  "klasse": 1,
+  "proRunde": 6,
+  "orte": [
+    "Schule",
+    "Park",
+    "Spielplatz",
+    "Bäckerei",
+    "Bücherei"
+  ],
+  "zeichen": {
+    "fussgaengerueberweg": "Zebrastreifen: Hier dürfen Fußgänger über die Straße",
+    "gehweg": "Gehweg: Hier gehen Fußgänger",
+    "radweg": "Radweg: Hier fahren Fahrräder",
+    "stopp": "Stopp: Anhalten!",
+    "achtung-kinder": "Achtung, Kinder!"
+  },
+  "muell": {
+    "🟡 Gelbe Tonne": [
+      "🥤 ein leerer Joghurtbecher",
+      "eine leere Konservendose",
+      "eine Chipstüte",
+      "eine Plastikflasche ohne Pfand"
+    ],
+    "🔵 Papiertonne": [
+      "📰 eine alte Zeitung",
+      "📦 ein Pappkarton",
+      "ein altes Malheft"
+    ],
+    "🟤 Biotonne": [
+      "🍌 eine Bananenschale",
+      "🍎 ein Apfelrest",
+      "🥚 Eierschalen",
+      "🥔 Kartoffelschalen"
+    ],
+    "⚫ Restmüll": [
+      "eine benutzte Windel",
+      "ein kaputter Buntstift",
+      "Staub vom Fegen"
+    ]
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Sicher zur Schule",
+      "beschreibung": "Ampel, Zebrastreifen, Gehweg",
+      "beispiel": "Bei Rot bleibe ich stehen.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Am Bordstein stehen bleiben · links, rechts, links schauen · bei Rot stehen, bei Grün gehen · im Dunkeln helle Kleidung tragen.",
+      "blattAufgabe": "Male deinen Schulweg. Wo musst du besonders aufpassen?",
+      "aufgaben": [
+        {
+          "frage": "Was machst du an einer roten Ampel?",
+          "optionen": [
+            "🛑 stehen bleiben",
+            "🏃 schnell rennen",
+            "langsam gehen"
+          ],
+          "loesung": "🛑 stehen bleiben",
+          "bild": "🚦"
+        },
+        {
+          "frage": "Wann darfst du über die Fußgängerampel gehen?",
+          "optionen": [
+            "bei Grün",
+            "bei Rot",
+            "immer"
+          ],
+          "loesung": "bei Grün"
+        },
+        {
+          "frage": "Wohin schaust du, bevor du über die Straße gehst?",
+          "optionen": [
+            "links, rechts, links",
+            "nur nach oben",
+            "nur auf den Boden"
+          ],
+          "loesung": "links, rechts, links"
+        },
+        {
+          "frage": "Wo gehst du am sichersten über die Straße?",
+          "optionen": [
+            "am Zebrastreifen oder an der Ampel",
+            "zwischen parkenden Autos",
+            "in der Kurve"
+          ],
+          "loesung": "am Zebrastreifen oder an der Ampel"
+        },
+        {
+          "frage": "Wo gehst du auf dem Weg zur Schule?",
+          "optionen": [
+            "auf dem Gehweg",
+            "mitten auf der Straße",
+            "auf dem Radweg"
+          ],
+          "loesung": "auf dem Gehweg"
+        },
+        {
+          "frage": "Was ziehst du an, wenn es draußen dunkel ist?",
+          "optionen": [
+            "helle Kleidung mit Reflektoren",
+            "ganz schwarze Kleidung",
+            "nichts Besonderes"
+          ],
+          "loesung": "helle Kleidung mit Reflektoren"
+        },
+        {
+          "frage": "Wo sitzt du im Auto?",
+          "optionen": [
+            "hinten im Kindersitz, angeschnallt",
+            "vorne auf dem Schoß",
+            "im Kofferraum"
+          ],
+          "loesung": "hinten im Kindersitz, angeschnallt",
+          "bild": "🚗"
+        },
+        {
+          "frage": "Was machst du, wenn dein Ball auf die Straße rollt?",
+          "optionen": [
+            "stehen bleiben und einen Erwachsenen fragen",
+            "sofort hinterherrennen",
+            "die Augen zumachen"
+          ],
+          "loesung": "stehen bleiben und einen Erwachsenen fragen",
+          "bild": "⚽"
+        },
+        {
+          "frage": "Was hat ein Bus, damit du sicher aussteigen kannst?",
+          "optionen": [
+            "eine Tür zum Gehweg",
+            "eine Rutsche",
+            "ein Fenster"
+          ],
+          "loesung": "eine Tür zum Gehweg"
+        }
+      ],
+      "art": "quiz"
+    },
+    {
+      "nummer": 2,
+      "name": "Verkehrszeichen",
+      "beschreibung": "Was bedeutet das Schild?",
+      "beispiel": "Zebrastreifen",
+      "tipp": "Schau auf die Farbe und das Bild auf dem Schild: Mensch, Fahrrad oder Kinder?",
+      "regel": "Blaue Schilder zeigen, wo du gehen oder fahren darfst. Rote Dreiecke warnen. Das rote Achteck heißt Stopp.",
+      "art": "zeichen"
+    },
+    {
+      "nummer": 3,
+      "name": "Müll trennen",
+      "beschreibung": "Wohin gehört der Müll?",
+      "beispiel": "🍌 Bananenschale → Biotonne",
+      "tipp": "Ist es Papier? Blaue Tonne. Ist es eine Verpackung aus Plastik oder eine Dose? Gelbe Tonne. Ist es ein Essensrest? Biotonne.",
+      "regel": "Gelbe Tonne: Verpackungen aus Plastik und Dosen · Papiertonne: Papier und Pappe · Biotonne: Obst- und Gemüsereste · Restmüll: alles andere",
+      "art": "muell"
+    },
+    {
+      "nummer": 4,
+      "name": "Gemischt",
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 6,
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "art": "quiz"
+    }
+  ]
+}

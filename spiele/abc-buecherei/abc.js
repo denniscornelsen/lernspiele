@@ -87,7 +87,8 @@
 
   // Stufen ohne gleiche Aufgabe doppelt; "gemischt" nimmt reihum aus allen Arten
   function aufgaben(stufe, d, anzahl, zufall) {
-    const arten = stufe.art === "gemischt" ? Object.keys(ARTEN) : [stufe.art];
+    // "gemischt": alle Arten oder nur die bei stufe.arten genannten (Klasse 2 ohne Grundform)
+    const arten = stufe.art === "gemischt" ? (stufe.arten || Object.keys(ARTEN)) : [stufe.art];
     const liste = [], gesehen = {};
     for (let versuch = 0; liste.length < anzahl && versuch < anzahl * 30; versuch++) {
       const art = arten[liste.length % arten.length];

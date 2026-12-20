@@ -1,0 +1,227 @@
+{
+  "klasse": 2,
+  "raeume": [
+    {
+      "nummer": 1,
+      "typ": "reihenfolge",
+      "name": "Geschichten ordnen",
+      "beschreibung": "Bringe die Sätze in die richtige Reihenfolge.",
+      "tipp": "Was passiert zuerst? Achte auf Wörter wie zuerst, dann und am Ende.",
+      "proRunde": 3,
+      "aufgaben": [
+        {
+          "titel": "Der Schneemann",
+          "saetze": [
+            "Am Morgen liegt viel Schnee.",
+            "Zuerst rollen Ali und Lea drei große Kugeln.",
+            "Dann bekommt der Schneemann eine Möhre als Nase.",
+            "Am Ende sind beide stolz auf ihren Schneemann."
+          ]
+        },
+        {
+          "titel": "Der Geburtstag",
+          "saetze": [
+            "Heute hat Ben Geburtstag.",
+            "Zuerst kommen seine Freunde zur Feier.",
+            "Dann packt Ben die Geschenke aus.",
+            "Am Abend sind alle satt und müde."
+          ]
+        },
+        {
+          "titel": "Im Garten",
+          "saetze": [
+            "Mila steckt einen Samen in die Erde.",
+            "Jeden Tag gießt sie ihn mit Wasser.",
+            "Bald wächst eine kleine Pflanze.",
+            "Im Sommer blüht eine schöne Blume."
+          ]
+        },
+        {
+          "titel": "Der Ausflug",
+          "saetze": [
+            "Die Klasse 2a fährt mit dem Bus in den Wald.",
+            "Dort suchen die Kinder Blätter und Zapfen.",
+            "Danach machen sie ein Picknick.",
+            "Am Nachmittag fahren alle wieder zur Schule."
+          ]
+        },
+        {
+          "titel": "Der Kakao",
+          "saetze": [
+            "Tom hat Lust auf einen Kakao.",
+            "Zuerst macht er die Milch warm.",
+            "Dann rührt er das Kakaopulver hinein.",
+            "Zum Schluss trinkt er den Kakao aus."
+          ]
+        },
+        {
+          "titel": "Die Katze im Baum",
+          "saetze": [
+            "Die Katze Mimi klettert auf einen Baum.",
+            "Oben bekommt sie Angst und miaut laut.",
+            "Papa holt eine Leiter.",
+            "Er trägt Mimi vorsichtig wieder herunter."
+          ]
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "typ": "rede",
+      "symbol": ". ? !",
+      "name": "Satzzeichen am Ende",
+      "beschreibung": "Punkt, Fragezeichen oder Ausrufezeichen?",
+      "tipp": "Erzählsatz: Punkt. Fragesatz: Fragezeichen. Ausruf, Befehl oder starkes Gefühl: Ausrufezeichen.",
+      "proRunde": 6,
+      "zeichen": [
+        ".",
+        "?",
+        "!"
+      ],
+      "aufgaben": [
+        {
+          "satz": "Heute scheint die Sonne{.}"
+        },
+        {
+          "satz": "Wie heißt du{?}"
+        },
+        {
+          "satz": "Hilfe{!}"
+        },
+        {
+          "satz": "Ich spiele gern Fußball{.}"
+        },
+        {
+          "satz": "Wo ist mein Ball{?}"
+        },
+        {
+          "satz": "Pass auf{!}"
+        },
+        {
+          "satz": "Meine Katze heißt Mimi{.}"
+        },
+        {
+          "satz": "Kommst du mit{?}"
+        },
+        {
+          "satz": "Wir gehen in den Park{.}"
+        },
+        {
+          "satz": "Hast du Hunger{?}"
+        },
+        {
+          "satz": "Komm schnell her{!}"
+        },
+        {
+          "satz": "Der Hund bellt{.}"
+        },
+        {
+          "satz": "Magst du Eis{?}"
+        },
+        {
+          "satz": "Das Brot ist lecker{.}"
+        },
+        {
+          "satz": "Wann kommt Oma{?}"
+        },
+        {
+          "satz": "Juhu, Ferien{!}"
+        }
+      ],
+      "blattAufgabe": {
+        "text": "Schreibe zwei eigene Sätze: einen Erzählsatz und einen Fragesatz.",
+        "loesung": "Eigene Lösung, z. B.: Ich habe einen Hund. Hast du ein Haustier?"
+      }
+    },
+    {
+      "nummer": 3,
+      "typ": "woerter",
+      "name": "Treffende Wörter",
+      "beschreibung": "Ersetze das langweilige Wort durch ein besseres.",
+      "tipp": "Lies den ganzen Satz. Welches Wort passt genau zu dem, was passiert?",
+      "proRunde": 6,
+      "aufgaben": [
+        {
+          "satz": "Die Katze [macht]: Miau!",
+          "optionen": [
+            "miaut",
+            "bellt",
+            "brummt"
+          ]
+        },
+        {
+          "satz": "Der Hund [macht]: Wau, wau!",
+          "optionen": [
+            "bellt",
+            "miaut",
+            "piept"
+          ]
+        },
+        {
+          "satz": "Ich [mache] ein Bild mit Buntstiften.",
+          "optionen": [
+            "male",
+            "koche",
+            "schwimme"
+          ]
+        },
+        {
+          "satz": "Der Vogel [macht] ein schönes Lied.",
+          "optionen": [
+            "singt",
+            "bellt",
+            "rennt"
+          ]
+        },
+        {
+          "satz": "Mama [macht] eine Suppe.",
+          "optionen": [
+            "kocht",
+            "malt",
+            "liest"
+          ]
+        },
+        {
+          "satz": "Wir [machen] eine Burg aus Sand.",
+          "optionen": [
+            "bauen",
+            "trinken",
+            "schlafen"
+          ]
+        },
+        {
+          "satz": "Das Baby [macht] laut, weil es Hunger hat.",
+          "optionen": [
+            "weint",
+            "lacht",
+            "singt"
+          ]
+        },
+        {
+          "satz": "Die Kinder [gehen] schnell zum Bus.",
+          "optionen": [
+            "rennen",
+            "kriechen",
+            "schlafen"
+          ]
+        },
+        {
+          "satz": "Tim [sagt] leise: „Psst, das Baby schläft.“",
+          "optionen": [
+            "flüstert",
+            "brüllt",
+            "bellt"
+          ]
+        },
+        {
+          "satz": "Der Frosch [macht] über den Stein.",
+          "optionen": [
+            "hüpft",
+            "schläft",
+            "kocht"
+          ]
+        }
+      ]
+    }
+  ]
+}

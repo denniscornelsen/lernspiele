@@ -1,0 +1,127 @@
+{
+  "klasse": 1,
+  "proRunde": 8,
+  "sachaufgaben": [
+    {
+      "text": "Lena hat {a} €. Oma schenkt ihr noch {b} €. Wie viel Geld hat Lena jetzt?",
+      "a": [
+        2,
+        10,
+        1
+      ],
+      "b": [
+        1,
+        8,
+        1
+      ],
+      "rechnung": "a+b",
+      "einheit": "€"
+    },
+    {
+      "text": "Ein Ball kostet {b} €. Tim bezahlt mit {a} €. Wie viel Geld bekommt er zurück?",
+      "a": [
+        10,
+        10,
+        1
+      ],
+      "b": [
+        2,
+        9,
+        1
+      ],
+      "rechnung": "a-b",
+      "einheit": "€"
+    },
+    {
+      "text": "Ein Eis kostet 2 €. Mia kauft {a} Eis. Wie viel muss sie bezahlen?",
+      "a": [
+        2,
+        5,
+        1
+      ],
+      "rechnung": "a*2",
+      "einheit": "€"
+    },
+    {
+      "text": "Ali hat {a} € in seiner Spardose. Er kauft ein Heft für {b} €. Wie viel Geld bleibt übrig?",
+      "a": [
+        6,
+        15,
+        1
+      ],
+      "b": [
+        1,
+        5,
+        1
+      ],
+      "rechnung": "a-b",
+      "einheit": "€"
+    },
+    {
+      "text": "Ein Buch kostet {a} €, ein Stift kostet {b} €. Wie viel kostet beides zusammen?",
+      "a": [
+        5,
+        12,
+        1
+      ],
+      "b": [
+        1,
+        5,
+        1
+      ],
+      "rechnung": "a+b",
+      "einheit": "€"
+    }
+  ],
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Euro zählen",
+      "art": "geld",
+      "geld": [
+        100,
+        200,
+        500,
+        1000
+      ],
+      "anzahl": [
+        2,
+        4
+      ],
+      "bis": 2000,
+      "einheit": "€",
+      "beschreibung": "Münzen und Scheine",
+      "beispiel": "5 € + 2 € + 1 € = 8 €",
+      "tipp": "Fang beim größten Geld an und zähle dann weiter: 5, 7, 8.",
+      "regel": "Münzen: 1 € und 2 € · Scheine: 5 €, 10 €, 20 € …  Zähle vom größten zum kleinsten Geld.",
+      "blattText": "Wie viel Geld ist das?",
+      "blattAnzahl": 6,
+      "blattSpalten": 1
+    },
+    {
+      "nummer": 2,
+      "name": "Volle Stunden",
+      "art": "uhr",
+      "minuten": [
+        0
+      ],
+      "beschreibung": "Wie spät ist es?",
+      "beispiel": "3 Uhr",
+      "tipp": "Der lange Zeiger zeigt nach oben auf die 12. Dann zeigt der kurze Zeiger die Stunde.",
+      "regel": "Der kurze Zeiger zeigt die Stunde. Zeigt der lange Zeiger auf die 12, ist es genau eine volle Stunde, zum Beispiel 3 Uhr.",
+      "blattText": "Wie spät ist es? Kreuze an.",
+      "blattAnzahl": 6
+    },
+    {
+      "nummer": 3,
+      "name": "Rechnen mit Geld",
+      "art": "sachaufgabe",
+      "beschreibung": "Einkaufen und bezahlen",
+      "beispiel": "Ein Eis kostet 2 €. Mia kauft 3 Eis.",
+      "tipp": "Lies genau oder lass es dir vorlesen. Kommt Geld dazu (plus) oder wird Geld ausgegeben (minus)?",
+      "regel": "Was weißt du? Was ist gesucht? Kommt etwas dazu: plus. Wird etwas weggenommen oder ausgegeben: minus.",
+      "blattSpalten": 1,
+      "blattAnzahl": 5
+    }
+  ]
+}

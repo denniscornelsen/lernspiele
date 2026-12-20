@@ -192,7 +192,8 @@
             karte.className = "kachel";
             const adresse = s.ordner + "?klasse=" + k;
             karte.innerHTML = '<span class="titel">' + s.titel + "</span>" +
-              '<span class="info">' + s.beschreibung + "</span>" +
+              // Beschreibung passend zur Klasse (z. B. Zahlen bis 20 in Klasse 1), sonst die allgemeine
+              '<span class="info">' + ((s.beschreibungKlasse && s.beschreibungKlasse[k]) || s.beschreibung) + "</span>" +
               '<span class="spiel-links"><a class="knopf haupt" href="' + adresse + '">Spielen</a>' +
               (s.arbeitsblatt ? '<a class="knopf klein" href="' + s.ordner + "arbeitsblatt.html?klasse=" + k + '">Arbeitsblatt</a>' : "") +
               "</span>";
