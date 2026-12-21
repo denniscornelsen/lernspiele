@@ -359,7 +359,7 @@
   function stimmeSuchen(sprache) {
     sprache = sprache || "de";
     if (!("speechSynthesis" in window)) return null;
-    // Natürlich klingende Stimmen (Google, Microsoft "Natural", Apple) vor einfachen wie eSpeak
+    // Natürlich klingende Stimmen (Microsoft "Natural", Apple) vor einfachen wie eSpeak; Online-Stimmen nur, wenn es keine andere gibt
     const stimmen = speechSynthesis.getVoices().filter(function (s) { return s.lang && s.lang.toLowerCase().replace("_", "-").indexOf(sprache) === 0; });
     const bevorzugt = { de: ["de-DE"], en: ["en-GB", "en-US"] }[sprache] || [];
     function punkte(s) {
@@ -369,6 +369,8 @@
       if (l >= 0) p += 10 - l;
       if (/natural|online|neural|premium|enhanced|google|siri|anna|helena|katja|hedda/i.test(name)) p += 20;
       if (/espeak|festival|mbrola|pico/i.test(name)) p -= 20;
+      // Stimmen auf dem Gerät vor Online-Stimmen (Chrome/Edge): sonst geht der Text an Google bzw. Microsoft
+      if (s.localService === false) p -= 100;
       return p;
     }
     const stimme = stimmen.slice().sort(function (a, b) { return punkte(b) - punkte(a); })[0] || null;
@@ -523,14 +525,14 @@
   }
 
   // ---------- Impressum und Datenschutz ----------
-  // Jede Seite bekommt unten die beiden Links, außer sie hat schon eigene (data-rechtliches).
+  // Jede Seite bekommt unten die Links (Infos für Erwachsene, Impressum, Datenschutz), außer sie hat schon eigene (data-rechtliches).
 
   function rechtlichesEinfuegen() {
     if (document.querySelector("[data-rechtliches]")) return;
     const fuss = document.createElement("footer");
     fuss.className = "rechtliches nicht-drucken";
     fuss.setAttribute("data-rechtliches", "");
-    fuss.innerHTML = '<a href="' + BASE + 'impressum.html">Impressum</a> · <a href="' + BASE + 'datenschutz.html">Datenschutz</a>';
+    fuss.innerHTML = '<a href="' + BASE + 'willkommen.html">Infos für Erwachsene</a> · <a href="' + BASE + 'impressum.html">Impressum</a> · <a href="' + BASE + 'datenschutz.html">Datenschutz</a>';
     document.body.appendChild(fuss);
   }
 

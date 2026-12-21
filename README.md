@@ -51,6 +51,7 @@ Neue Spiele mit `starteSpiel` schreiben automatisch mit; eigene Aufgabentypen ru
 
 ```
 index.html                 Startseite: Klasse wählen, dann Spiel
+willkommen.html            Willkommensseite (beim ersten Besuch), Infos für Erwachsene, Browser-Empfehlung
 impressum.html             Impressum (Angaben nach § 5 DDG)
 datenschutz.html           Datenschutzerklärung (was die Seite speichert und überträgt)
 katalog.json               Liste aller Spiele (Klasse, Fach, Bereich)
