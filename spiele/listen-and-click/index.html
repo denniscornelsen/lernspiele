@@ -58,6 +58,7 @@
         }
         knoepfe.forEach(function (b) {
           b.addEventListener("click", function () {
+            api.antwort(b.dataset.wert);
             if (b.dataset.wert === a.loesung) { sperren(); api.richtig("Right! " + a.sagen + (a.deutsch ? " = " + a.deutsch : "")); return; }
             b.classList.add("falsch"); b.disabled = true;
             if (api.falsch(null, "Richtig ist: " + (a.deutsch || a.loesung) + ". Du hast gehört: " + a.sagen)) sperren();
@@ -77,6 +78,7 @@
         stufen: function (d) { return d.stufen; },
         aufgabenFuer: function (stufe, d, anzahl) { return window.Hoeren.aufgaben(stufe, d, anzahl); },
         typen: { hoeren: hoeren },
+        protokoll: function (a) { return { frage: "Gehört: „" + a.sagen + "“. Was passt?", loesung: a.loesung + (a.deutsch && a.deutsch !== a.loesung ? " (" + a.deutsch + ")" : "") }; },
         deko: function (el) {
           return function (z) {
             if (!z) { el.innerHTML = ""; return; }

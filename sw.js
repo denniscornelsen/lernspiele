@@ -14,6 +14,10 @@ const AUDIO = "knobelkiste-audio";
 const DATEIEN = [
   "./",
   "index.html",
+  "antworten.html",
+  "gemeinsam/antworten.js",
+  "gemeinsam/antworten.css",
+  "gemeinsam/jspdf/jspdf.umd.min.js",
   "katalog.json",
   "audio/index.json",
   "gemeinsam/stil.css",

@@ -118,6 +118,7 @@
       fehlerAktuell: 0,
       gesperrt: false
     };
+    zustand.protokoll = K.protokollRunde({ spiel: SPIEL_ID, klasse: klasse, stufe: stufe.nummer, stufeName: stufe.name });
     $("stufenwahl").classList.add("versteckt");
     $("ergebnis").classList.add("versteckt");
     $("spiel").classList.remove("versteckt");
@@ -166,6 +167,8 @@
       $("frage").textContent = "Welche Wortart ist das?";
     }
 
+    zustand.protokoll.aufgabe($("frage").textContent + " " + (a.satz || a.wort), wortarten[a.wortart].name);
+
     // Band läuft, Karte fährt herein
     void karte.offsetWidth;
     karte.classList.add("kommt");
@@ -183,6 +186,7 @@
     const a = zustand.aufgaben[zustand.index];
     const karte = $("karte");
     const hinweis = $("hinweis");
+    zustand.protokoll.versuch(wortarten[art].name, art === a.wortart);
 
     if (art === a.wortart) {
       zustand.gesperrt = true;
@@ -227,6 +231,7 @@
     const sterne = fehler === 0 ? 3 : fehler <= 2 ? 2 : 1;
     const vorher = K.sterneLesen(SPIEL_ID, klasse, zustand.stufe.nummer);
     K.sterneSpeichern(SPIEL_ID, klasse, zustand.stufe.nummer, sterne);
+    zustand.protokoll.ende(sterne);
 
     $("spiel").classList.add("versteckt");
     $("ergebnis").classList.remove("versteckt");

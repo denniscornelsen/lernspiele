@@ -188,3 +188,6 @@ dialog::backdrop { background: rgba(0, 0, 0, 0.35); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Link "Meine Antworten als PDF" auf dem Ergebnis-Bildschirm der Spiele */
+.antworten-link, .r-antworten-link { margin: 14px 0 0; font-size: 0.9rem; text-align: center; }

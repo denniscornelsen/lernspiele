@@ -102,6 +102,7 @@
           const werte = [].map.call(erg, function (f) { return f.value; });
           if (!werte.join("")) return;
           const eingabe = werte.join("|").replace(/^\|+/, "").split("|");
+          api.antwort(werte.join("").trim() ? K.zahlText(Number(werte.join(""))) : "");
           const stimmt = eingabe.join("") === e && eingabe.length === e.length && eingabe.every(function (x) { return x !== ""; });
           if (stimmt) { fertig(); api.richtig("Richtig gerechnet! " + K.zahlText(a.a) + " " + window.Rechnen.ZEICHEN[a.op] + " " + K.zahlText(a.b) + " = " + K.zahlText(a.ergebnis)); return; }
           // falsche Ziffern markieren (rechtsbündig verglichen)

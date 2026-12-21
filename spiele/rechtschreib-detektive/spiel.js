@@ -66,6 +66,7 @@
       index: 0,
       fehlerGesamt: 0
     };
+    zustand.protokoll = K.protokollRunde({ spiel: SPIEL_ID, klasse: klasse, stufe: akte.nummer, stufeName: akte.name });
     $("aktenwahl").classList.add("versteckt");
     $("ergebnis").classList.add("versteckt");
     $("fall").classList.remove("versteckt");
@@ -97,6 +98,7 @@
     $("fall-nr").textContent = "Fall " + (zustand.index + 1) + " von " + zustand.faelle.length;
     $("fall-text").className = "fall-text" + (fall.text.length > 24 ? " satz" : "");
     $("fall-text").innerHTML = fallText(fall, false);
+    zustand.protokoll.aufgabe("Welcher Buchstabe fehlt? " + fall.text, window.Faelle.ganzesWort(fall));
 
     if (zustand.akte.gemischt) {
       $("schritt-werkzeug").classList.remove("versteckt");
@@ -126,6 +128,7 @@
           probeZeigen(fall);
           return;
         }
+        zustand.protokoll.versuch("Werkzeug: " + w.name, false);
         zustand.fehlerWerkzeug++;
         zustand.fehlerGesamt++;
         b.classList.add("falsch");
@@ -171,6 +174,7 @@
   }
 
   function buchstabeGewaehlt(fall, o, b) {
+    zustand.protokoll.versuch(fall.text.replace("_", o), o === fall.loesung);
     if (o === fall.loesung) {
       const ok = zustand.fehlerBuchstabe === 0 && zustand.fehlerWerkzeug === 0;
       fallGeloest(fall, (ok ? "Fall gelöst! " : "Richtig! ") + "Es heißt: " + window.Faelle.ganzesWort(fall));
@@ -183,6 +187,7 @@
     if (zustand.fehlerBuchstabe === 1 && fall.optionen.length > 2) {
       hinweis("Noch nicht. Lies die Probe im blauen Kasten noch einmal.");
     } else {
+      zustand.protokoll.aufgeloest();
       fallGeloest(fall, "Es heißt: " + window.Faelle.ganzesWort(fall) + ". " + werkzeuge[fall.werkzeug].regel, "erklaerung");
     }
   }
@@ -198,6 +203,7 @@
     const sterne = f === 0 ? 3 : f <= 2 ? 2 : 1;
     const vorher = K.sterneLesen(SPIEL_ID, klasse, zustand.akte.nummer);
     K.sterneSpeichern(SPIEL_ID, klasse, zustand.akte.nummer, sterne);
+    zustand.protokoll.ende(sterne);
     $("fall").classList.add("versteckt");
     $("ergebnis").classList.remove("versteckt");
     $("ergebnis-sterne").innerHTML = K.sterneHtml(sterne);
