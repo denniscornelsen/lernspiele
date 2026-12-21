@@ -522,6 +522,24 @@
     figurZeigen();
   }
 
+  // ---------- Impressum und Datenschutz ----------
+  // Jede Seite bekommt unten die beiden Links, außer sie hat schon eigene (data-rechtliches).
+
+  function rechtlichesEinfuegen() {
+    if (document.querySelector("[data-rechtliches]")) return;
+    const fuss = document.createElement("footer");
+    fuss.className = "rechtliches nicht-drucken";
+    fuss.setAttribute("data-rechtliches", "");
+    fuss.innerHTML = '<a href="' + BASE + 'impressum.html">Impressum</a> · <a href="' + BASE + 'datenschutz.html">Datenschutz</a>';
+    document.body.appendChild(fuss);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", rechtlichesEinfuegen);
+  } else {
+    rechtlichesEinfuegen();
+  }
+
   // ---------- Offline-Betrieb ----------
 
   if ("serviceWorker" in navigator && location.protocol === "https:") {

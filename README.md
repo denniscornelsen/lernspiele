@@ -51,6 +51,8 @@ Neue Spiele mit `starteSpiel` schreiben automatisch mit; eigene Aufgabentypen ru
 
 ```
 index.html                 Startseite: Klasse wählen, dann Spiel
+impressum.html             Impressum (Angaben nach § 5 DDG)
+datenschutz.html           Datenschutzerklärung (was die Seite speichert und überträgt)
 katalog.json               Liste aller Spiele (Klasse, Fach, Bereich)
 sw.js                      Offline-Speicher, damit die Spiele auch bei schwachem WLAN laufen
 gemeinsam/                 Design, Schrift (Andika), Sterne, Vorlesen, Farbeinstellungen, Maskottchen
