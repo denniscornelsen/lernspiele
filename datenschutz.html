@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datenschutz · Knobelkiste</title>
+  <link rel="icon" href="gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="gemeinsam/stil.css">
+</head>
+<body>
+  <main class="seite textseite">
+    <header class="kopf">
+      <a class="logo" href="index.html">← Knobelkiste</a>
+      <h1>Datenschutz</h1>
+    </header>
+
+    <!-- PLATZHALTER: Alle gelb markierten Angaben vor dem Livegang durch die echten Daten ersetzen. -->
+
+    <section class="kinder" aria-labelledby="kinder-titel">
+      <h2 id="kinder-titel">Kurz erklärt für Kinder</h2>
+      <ul>
+        <li>Du musst dich nicht anmelden. Wir wollen nicht wissen, wer du bist.</li>
+        <li>Deine Sterne und Antworten bleiben auf diesem Computer. Wir bekommen sie nicht.</li>
+        <li>Es gibt keine Werbung und niemand schaut heimlich zu, was du spielst.</li>
+        <li>Wenn du deinen Namen für das PDF eintippst, bleibt auch der nur auf diesem Computer.</li>
+      </ul>
+    </section>
+
+    <h2>1. Wer ist verantwortlich?</h2>
+    <p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:<br>
+      <span class="platzhalter">[Vorname Nachname]</span>, <span class="platzhalter">[Straße Hausnummer]</span>, <span class="platzhalter">[PLZ Ort]</span><br>
+      E-Mail: <span class="platzhalter">[E-Mail-Adresse]</span></p>
+
+    <h2>2. Das Wichtigste in Kürze</h2>
+    <ul>
+      <li>Es gibt keine Benutzerkonten, keine Anmeldung und keine Formulare, die etwas an uns schicken.</li>
+      <li>Es gibt keine Cookies, keine Werbung, keine Analyse- oder Statistikdienste (kein Google Analytics o. Ä.) und keine Social-Media-Knöpfe.</li>
+      <li>Alles, was die Seite braucht (Schrift, PDF-Werkzeug, Sprachaufnahmen, Bilder), kommt von unserem eigenen Server. Es werden keine Inhalte von fremden Servern nachgeladen.</li>
+      <li>Spielstände und Antworten werden nur im Browser auf dem jeweiligen Gerät gespeichert und nicht übertragen.</li>
+      <li>Beim Aufruf der Seite fallen beim Webhoster technische Zugriffsdaten an (siehe Abschnitt 3).</li>
+    </ul>
+
+    <h2>3. Hosting und Server-Logdateien</h2>
+    <p>Die Knobelkiste liegt bei folgendem Webhoster:<br>
+      <span class="platzhalter">[Name des Hosters, Anschrift]</span></p>
+    <p>Wenn Sie eine Seite aufrufen, schickt Ihr Browser technisch bedingt Daten an den Server. Der Hoster speichert dabei üblicherweise in Logdateien:</p>
+    <ul>
+      <li>IP-Adresse des aufrufenden Geräts,</li>
+      <li>Datum und Uhrzeit des Zugriffs,</li>
+      <li>aufgerufene Datei bzw. Adresse und übertragene Datenmenge,</li>
+      <li>Statuscode (z. B. ob die Datei gefunden wurde),</li>
+      <li>die zuvor besuchte Seite (Referrer), falls der Browser sie mitschickt,</li>
+      <li>Browser und Betriebssystem (User-Agent).</li>
+    </ul>
+    <p>Diese Daten werden nur benötigt, um die Seite auszuliefern, ihre Sicherheit zu gewährleisten und Fehler zu finden.
+      Sie werden nicht mit anderen Daten zusammengeführt und nicht ausgewertet, um einzelne Personen zu erkennen.
+      Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und funktionierenden Angebot).
+      Die Logdateien werden nach <span class="platzhalter">[Speicherdauer laut Hoster, z. B. 7 Tagen]</span> gelöscht oder anonymisiert.</p>
+    <p>Mit dem Hoster besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO. <span class="platzhalter">[bitte prüfen]</span></p>
+    <p>Die Verbindung ist per HTTPS verschlüsselt.</p>
+
+    <h2>4. Was im Browser auf dem Gerät gespeichert wird</h2>
+    <p>Damit die Spiele funktionieren, speichert die Knobelkiste einige Dinge im Speicher des Browsers (Local Storage, Session Storage und Cache).
+      Diese Daten bleiben auf dem Gerät und werden nicht an uns oder Dritte übertragen. Gespeichert werden:</p>
+    <ul>
+      <li><b>Sterne</b> für gespielte Stufen, damit man sieht, was man schon geschafft hat.</li>
+      <li><b>Farbeinstellungen</b>, falls jemand die Darstellung angepasst hat.</li>
+      <li><b>Antworten</b> aus den gespielten Runden (Aufgabe, gegebene Antworten, richtige Lösung, Zeitpunkt; höchstens die letzten 300 Runden).
+        Daraus kann unter „Meine Antworten“ ein PDF für Lehrkräfte erstellt werden.</li>
+      <li>Den <b>Namen</b>, den ein Kind auf der Seite „Meine Antworten“ für das PDF eintippt. Ein Name ist freiwillig; ein Vorname genügt.</li>
+      <li>Eine Markierung für die aktuelle Sitzung, ob die Sprachaufnahmen schon vorgeladen sind.</li>
+      <li>Eine <b>Offline-Kopie</b> der Seiten und Sprachaufnahmen (Service Worker), damit die Spiele auch bei schwachem WLAN laufen.
+        Sie enthält nur die Dateien der Knobelkiste, keine persönlichen Daten.</li>
+    </ul>
+    <p>Das PDF wird direkt im Browser erzeugt und auf dem Gerät gespeichert. Es wird nicht hochgeladen.
+      Wer es weitergibt (z. B. an eine Lehrkraft), entscheidet selbst.</p>
+    <p>Diese Speicherung ist für die Funktionen, die man beim Spielen ausdrücklich nutzt, unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG);
+      eine Einwilligung ist dafür nicht nötig. Soweit dabei personenbezogene Daten anfallen, ist die Rechtsgrundlage Art. 6 Abs. 1 lit. f DSGVO.</p>
+    <h3>So löschen Sie die Daten</h3>
+    <ul>
+      <li>Antworten und Name: auf der Seite <a href="antworten.html">Meine Antworten</a> den Knopf „Liste leeren (nächstes Kind)“ drücken.
+        Auf gemeinsam genutzten Geräten empfehlen wir das vor jedem neuen Kind.</li>
+      <li>Alles: in den Browser-Einstellungen die Website-Daten für <b>knobelkiste.vediki.de</b> löschen.</li>
+      <li>In einem privaten bzw. Inkognito-Fenster wird beim Schließen alles automatisch gelöscht.</li>
+    </ul>
+
+    <h2>5. Vorlesen</h2>
+    <p>Die meisten Texte werden mit Sprachaufnahmen vorgelesen, die auf unserem Server liegen. Dabei werden keine Daten an Dritte übertragen.</p>
+    <p>Wenn es für einen Text keine Aufnahme gibt (zum Beispiel bei zufällig erzeugten Rechenaufgaben), nutzt die Seite die Vorlesefunktion des Browsers.
+      Je nach Browser und Betriebssystem kann diese Stimme vom Hersteller online erzeugt werden (zum Beispiel einige „Google“-Stimmen in Chrome oder „Online“-Stimmen von Microsoft in Edge).
+      Dann schickt der Browser den vorzulesenden Aufgabentext an diesen Hersteller. Das liegt außerhalb unseres Einflusses; es werden dabei nur Aufgabentexte vorgelesen, keine Namen oder Antworten.
+      Wer das vermeiden möchte, nutzt einen Browser mit eingebauter Stimme (z. B. Firefox unter Linux) oder verzichtet bei diesen Aufgaben auf „Vorlesen“.</p>
+
+    <h2>6. Kinder</h2>
+    <p>Die Knobelkiste richtet sich an Grundschulkinder. Deshalb sammeln wir bewusst keine Daten über sie: Es gibt keine Konten, kein Tracking und keine Weitergabe.
+      Wir empfehlen, dass Kinder die Spiele gemeinsam mit Eltern, Betreuerinnen und Betreuern oder Lehrkräften nutzen.</p>
+
+    <h2>7. Links zu anderen Seiten</h2>
+    <p>Im Impressum steht ein Link zum Quelltext auf GitHub. Erst wenn Sie ihn anklicken, gelten die Datenschutzregeln von GitHub.</p>
+
+    <h2>8. Ihre Rechte</h2>
+    <p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18),
+      Datenübertragbarkeit (Art. 20) und Widerspruch gegen die Verarbeitung (Art. 21). Schreiben Sie dazu einfach an die oben genannte E-Mail-Adresse.
+      Da wir außer den Server-Logdateien beim Hoster keine Daten haben, können wir Sie in der Regel nicht einer Person zuordnen.</p>
+    <p>Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der
+      <a href="https://www.ldi.nrw.de/">Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen</a>.</p>
+
+    <p class="stand">Stand: Dezember 2026</p>
+    <p><a href="impressum.html">Zum Impressum</a></p>
+  </main>
+  <footer class="rechtliches" data-rechtliches><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></footer>
+</body>
+</html>

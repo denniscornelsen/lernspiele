@@ -9,12 +9,14 @@
  * Sie liegen in einem eigenen Speicher, der bei neuen Versionen erhalten bleibt
  * (gemeinsam/app.js lädt sie im Hintergrund vor), und kommen zuerst aus dem Speicher.
  */
-const VERSION = "knobelkiste-v21";
+const VERSION = "knobelkiste-v22";
 const AUDIO = "knobelkiste-audio";
 const DATEIEN = [
   "./",
   "index.html",
   "antworten.html",
+  "impressum.html",
+  "datenschutz.html",
   "gemeinsam/antworten.js",
   "gemeinsam/antworten.css",
   "gemeinsam/jspdf/jspdf.umd.min.js",
