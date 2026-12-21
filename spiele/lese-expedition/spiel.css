@@ -72,6 +72,14 @@
 
 #weiter { margin-top: 14px; }
 
+/* Lesephase: erst der Text, dann die Fragen */
+.lese-auftrag { display: none; font-size: 1.1rem; font-weight: 700; margin: 0 0 12px; }
+.lese-ende { display: none; text-align: center; margin-top: 8px; }
+.lese-phase .lese-auftrag, .lese-phase .lese-ende { display: block; }
+.lese-phase .fragen-karte { display: none; }
+.lese-phase .station-raster { grid-template-columns: minmax(0, 1fr); max-width: 780px; margin: 0 auto; }
+.lese-phase .lesetext p { font-size: 1.1rem; }
+
 /* Ergebnis */
 .ergebnis-karte {
   background: var(--flaeche); border: 3px solid var(--rand); border-radius: var(--radius);

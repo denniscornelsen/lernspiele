@@ -18,7 +18,7 @@
 
     <!-- Karte -->
     <section id="karte">
-      <p class="anleitung">Reise von Station zu Station. Lies den Text genau, dann findest du alle Antworten. Wähle eine Station:</p>
+      <p class="anleitung">Reise von Station zu Station. Lies an jeder Station zuerst den ganzen Text. Danach kommen die Fragen. Die Antworten stehen alle im Text. Wähle eine Station:</p>
       <div class="landkarte" id="landkarte"></div>
       <div class="kacheln" id="stationen"></div>
     </section>
@@ -29,13 +29,17 @@
         <span id="station-name"></span>
         <button class="knopf klein" id="zur-karte" type="button">Zur Karte</button>
       </div>
+      <p class="lese-auftrag" id="lese-auftrag">Lies zuerst den ganzen Text in Ruhe. Die Fragen kommen danach, und die Antworten stehen alle im Text.</p>
       <div class="station-raster">
         <article class="lesetext" id="lesetext" aria-label="Lesetext">
           <span class="art" id="text-art"></span>
           <h2 id="text-titel"></h2>
           <div id="text-absaetze"></div>
+          <div class="lese-ende" id="lese-ende">
+            <button class="knopf haupt" id="fertig-gelesen" type="button">Fertig gelesen: zu den Fragen</button>
+          </div>
         </article>
-        <aside class="fragen-karte" aria-live="polite">
+        <aside class="fragen-karte" id="fragen-karte" aria-live="polite">
           <div class="fragen-kopf">
             <span id="fragen-fortschritt"></span>
             <button class="knopf klein versteckt" id="vorlesen" type="button" aria-label="Frage vorlesen"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg> Frage</button>

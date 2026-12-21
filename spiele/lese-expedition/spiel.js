@@ -152,9 +152,21 @@
       span.addEventListener("click", function () { satzGeklickt(span); });
     });
 
-    frageZeigen();
+    // Erst lesen, dann Fragen: die Fragen erscheinen erst nach "Fertig gelesen".
+    $("station").classList.add("lese-phase");
+    $("fragen-karte").setAttribute("aria-hidden", "true");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
+
+  function fragenStarten() {
+    $("station").classList.remove("lese-phase");
+    $("fragen-karte").removeAttribute("aria-hidden");
+    frageZeigen();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    $("frage").setAttribute("tabindex", "-1");
+    $("frage").focus({ preventScroll: true });
+  }
+  $("fertig-gelesen").addEventListener("click", fragenStarten);
 
   function aktuelleFrage() { return zustand.station.fragen[zustand.frage]; }
 

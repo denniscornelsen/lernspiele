@@ -73,7 +73,7 @@
     });
     if (st.schreibaufgabe) {
       fragen += '<li><div class="frage-text">' + escape(st.schreibaufgabe) + "</div>" +
-        (loesung ? '<p class="loesung-text">Eigene Antwort. Achte auf ganze Sätze und Großschreibung.</p>'
+        (loesung ? '<p class="loesung-text">' + escape(st.schreibLoesung ? "Zum Beispiel: " + st.schreibLoesung : "Eigene Antwort. Achte auf ganze Sätze und Großschreibung.") + "</p>"
           : '<div class="schreib-linien"><div></div><div></div><div></div><div></div></div>') + "</li>";
     }
     fragen += "</ol>";
@@ -84,7 +84,7 @@
       '<div class="klein">Knobelkiste · Deutsch Klasse ' + klasse + "<br>Station " + st.nummer + ": " + escape(st.ort) + "</div></header>" +
       (loesung ? "" : '<div class="name-zeile"><span>Name:</span><span>Datum:</span></div>') +
       '<section class="lese-text"><span class="art-text">' + escape(st.art) + "</span><h2>" + escape(st.titel) + "</h2>" + text + "</section>" +
-      '<section class="aufgabe"><h2>Lies den Text genau und beantworte die Fragen.</h2>' + fragen + "</section>";
+      '<section class="aufgabe"><h2>Lies zuerst den ganzen Text. Beantworte dann die Fragen. Die Antworten findest du im Text.</h2>' + fragen + "</section>";
   }
 
   $("station").addEventListener("change", zeichnen);

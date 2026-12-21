@@ -4,50 +4,62 @@
     {
       "nummer": 1,
       "ort": "Wald",
-      "titel": "Das Eichhörnchen",
+      "titel": "Flitzi im Stadtpark",
       "art": "Sachtext",
       "absaetze": [
-        "Das Eichhörnchen lebt im Wald und in großen Parks. Es hat ein rotbraunes Fell und einen langen, buschigen Schwanz. Mit seinen scharfen Krallen kann es sehr gut klettern.",
-        "Eichhörnchen fressen gerne Nüsse, Samen und Beeren. Im Herbst sammeln sie Vorräte und verstecken sie in der Erde. Manche Verstecke finden sie nicht wieder. Dann wächst dort im Frühling ein neuer Baum.",
-        "Das Eichhörnchen baut sich ein rundes Nest aus Zweigen und Moos. Dieses Nest heißt Kobel. Im Winter schläft es viel, aber es hält keinen richtigen Winterschlaf."
+        "Im Stadtpark lebt ein Eichhörnchen. Die Kinder aus der Nachbarschaft nennen es Flitzi. Es hat ein dunkelbraunes Fell und einen langen, buschigen Schwanz. Mit seinen scharfen Krallen klettert es blitzschnell die alte Buche hinauf.",
+        "Im Herbst sammelt Flitzi Haselnüsse und Bucheckern. Es versteckt sie in kleinen Löchern in der Erde. Lea hat einmal beobachtet, wie Flitzi an einem Vormittag elf Nüsse vergraben hat. Manche Verstecke findet es nicht wieder. Dann wächst dort im Frühling ein neuer Baum.",
+        "Flitzi wohnt in einem runden Nest aus Zweigen und Moos. Dieses Nest heißt Kobel. Es sitzt hoch oben in der alten Buche. Im Winter schläft Flitzi viel, aber es hält keinen richtigen Winterschlaf."
       ],
       "fragen": [
         {
           "typ": "auswahl",
-          "frage": "Wo lebt das Eichhörnchen?",
+          "frage": "Welche Farbe hat Flitzis Fell?",
           "antworten": [
-            "Im Wald und in Parks",
-            "Im Wasser",
-            "In der Wüste"
+            "Rotbraun",
+            "Grau",
+            "Dunkelbraun"
           ],
-          "richtig": 0,
+          "richtig": 2,
           "absatz": 0
         },
         {
           "typ": "auswahl",
-          "frage": "Was sammelt das Eichhörnchen im Herbst?",
+          "frage": "Wie viele Nüsse hat Flitzi an einem Vormittag vergraben?",
           "antworten": [
-            "Steine",
-            "Vorräte wie Nüsse",
-            "Blätter für sein Bett"
+            "Elf",
+            "Zwölf",
+            "Zwanzig"
           ],
-          "richtig": 1,
+          "richtig": 0,
           "absatz": 1
         },
         {
+          "typ": "auswahl",
+          "frage": "Wo ist Flitzis Kobel?",
+          "antworten": [
+            "Hoch oben in der alten Buche",
+            "In einem Loch in der Erde",
+            "In einem Vogelhäuschen"
+          ],
+          "richtig": 0,
+          "absatz": 2
+        },
+        {
           "typ": "richtigfalsch",
-          "aussage": "Das Eichhörnchen hält einen richtigen Winterschlaf.",
+          "aussage": "Flitzi hält einen richtigen Winterschlaf.",
           "richtig": false,
           "absatz": 2
         },
         {
           "typ": "finden",
-          "auftrag": "Finde den Satz, der sagt, wie das Nest heißt.",
-          "loesung": "Dieses Nest heißt Kobel",
-          "absatz": 2
+          "auftrag": "Finde den Satz, der sagt, was passiert, wenn Flitzi ein Versteck nicht wiederfindet.",
+          "loesung": "Dann wächst dort im Frühling ein neuer Baum",
+          "absatz": 1
         }
       ],
-      "schreibaufgabe": "Was frisst das Eichhörnchen? Schreibe einen Satz."
+      "schreibaufgabe": "Was sammelt Flitzi im Herbst? Schreibe einen Satz.",
+      "schreibLoesung": "Flitzi sammelt Haselnüsse und Bucheckern."
     },
     {
       "nummer": 2,
@@ -75,17 +87,28 @@
           "typ": "auswahl",
           "frage": "Was passiert, als das Floß schwimmt?",
           "antworten": [
-            "Es geht unter.",
             "Die Strömung zieht es weg.",
+            "Es geht unter.",
             "Ein Vogel setzt sich darauf."
           ],
-          "richtig": 1,
+          "richtig": 0,
           "absatz": 1
         },
         {
+          "typ": "auswahl",
+          "frage": "Woran bleibt das Floß hängen?",
+          "antworten": [
+            "An einem Ast",
+            "An einer Brücke",
+            "An einem Stein"
+          ],
+          "richtig": 2,
+          "absatz": 2
+        },
+        {
           "typ": "richtigfalsch",
-          "aussage": "Ben holt das Floß mit einem langen Stock heraus.",
-          "richtig": true,
+          "aussage": "Ayla holt das Floß mit einem langen Stock heraus.",
+          "richtig": false,
           "absatz": 2
         },
         {
@@ -95,55 +118,68 @@
           "absatz": 2
         }
       ],
-      "schreibaufgabe": "Was würdest du auf ein Floß mitnehmen? Schreibe zwei Dinge auf."
+      "schreibaufgabe": "Warum laufen Ben und Ayla am Ufer entlang? Schreibe einen Satz.",
+      "schreibLoesung": "Die Strömung zieht das Floß weg, darum laufen sie hinterher."
     },
     {
       "nummer": 3,
       "ort": "Dorf",
-      "titel": "Auf dem Bauernhof",
+      "titel": "Besuch auf Hof Meyer",
       "art": "Sachtext",
       "absaetze": [
-        "Auf einem Bauernhof leben viele Tiere. Kühe geben Milch, Hühner legen Eier und Schafe geben Wolle. Die Bäuerin und der Bauer kümmern sich jeden Tag um sie.",
-        "Schon früh am Morgen werden die Kühe gemolken. Dafür gibt es heute oft eine Melkmaschine. Die Milch kommt in einen großen Tank und wird kühl gehalten.",
-        "Danach holt ein Lastwagen die Milch ab und bringt sie in die Molkerei. Dort wird aus der Milch auch Käse, Butter und Joghurt gemacht."
+        "Die Klasse 3b besucht den Hof von Familie Meyer. Dort leben 40 Kühe, 25 Hühner und vier Schafe. Bäuerin Meyer zeigt den Kindern zuerst den Hühnerstall. Jedes Kind darf ein Ei einsammeln.",
+        "Danach gehen alle in den Kuhstall. Die Kühe werden jeden Morgen um fünf Uhr gemolken. Dafür gibt es eine Melkmaschine. Die Milch kommt in einen großen Tank und wird kühl gehalten.",
+        "Jeden zweiten Tag holt ein Lastwagen die Milch ab. Er bringt sie in die Molkerei. Zum Schluss bekommt jedes Kind ein Glas frische Milch. Nur Emre trinkt lieber Apfelsaft."
       ],
       "fragen": [
         {
           "typ": "auswahl",
-          "frage": "Welches Tier gibt Wolle?",
+          "frage": "Was zeigt Bäuerin Meyer den Kindern zuerst?",
           "antworten": [
-            "Das Huhn",
-            "Die Kuh",
-            "Das Schaf"
+            "Den Kuhstall",
+            "Den Hühnerstall",
+            "Die Schafweide"
           ],
-          "richtig": 2,
+          "richtig": 1,
+          "absatz": 0
+        },
+        {
+          "typ": "auswahl",
+          "frage": "Wie viele Schafe leben auf dem Hof?",
+          "antworten": [
+            "Vier",
+            "Vierzig",
+            "Fünfundzwanzig"
+          ],
+          "richtig": 0,
           "absatz": 0
         },
         {
           "typ": "auswahl",
           "frage": "Wann werden die Kühe gemolken?",
           "antworten": [
-            "Früh am Morgen",
-            "Nur am Sonntag",
-            "Mitten in der Nacht"
+            "Am Abend um sechs Uhr",
+            "Um fünf Uhr am Morgen",
+            "Am Mittag"
           ],
-          "richtig": 0,
+          "richtig": 1,
           "absatz": 1
         },
         {
           "typ": "richtigfalsch",
-          "aussage": "In der Molkerei wird aus Milch Käse gemacht.",
-          "richtig": true,
+          "aussage": "Der Lastwagen holt die Milch jeden Tag ab.",
+          "richtig": false,
           "absatz": 2
         },
         {
           "typ": "finden",
-          "auftrag": "Finde den Satz, der sagt, wohin die Milch kommt.",
-          "loesung": "Die Milch kommt in einen großen Tank",
-          "absatz": 1
+          "auftrag": "Finde den Satz, der sagt, was Emre lieber trinkt.",
+          "loesung": "Nur Emre trinkt lieber Apfelsaft",
+          "absatz": 2
         }
       ],
-      "schreibaufgabe": "Welches Tier vom Bauernhof magst du am liebsten? Schreibe, warum."
+      "schreibaufgabe": "Was darf jedes Kind im Hühnerstall machen? Schreibe einen Satz.",
+      "schreibLoesung": "Jedes Kind darf ein Ei einsammeln."
     },
     {
       "nummer": 4,
@@ -161,19 +197,30 @@
           "frage": "Was baut die Familie am Nachmittag?",
           "antworten": [
             "Eine Hütte",
-            "Einen Schneemann",
-            "Eine Rodelbahn"
+            "Eine Rodelbahn",
+            "Einen Schneemann"
           ],
-          "richtig": 1,
+          "richtig": 2,
           "absatz": 0
         },
         {
           "typ": "auswahl",
           "frage": "Welche Farbe hat Mias Handschuh?",
           "antworten": [
-            "Blau",
+            "Rot",
             "Grün",
-            "Rot"
+            "Blau"
+          ],
+          "richtig": 0,
+          "absatz": 1
+        },
+        {
+          "typ": "auswahl",
+          "frage": "Wem erzählt Mia, dass der Handschuh weg ist?",
+          "antworten": [
+            "Mama",
+            "Ihrem Bruder",
+            "Papa"
           ],
           "richtig": 2,
           "absatz": 1
@@ -191,55 +238,68 @@
           "absatz": 2
         }
       ],
-      "schreibaufgabe": "Wie fühlt sich Mia am Ende? Schreibe einen Satz."
+      "schreibaufgabe": "Wo finden sie den Handschuh am nächsten Morgen? Schreibe einen Satz.",
+      "schreibLoesung": "Der Handschuh steckt auf der Nase des Schneemanns."
     },
     {
       "nummer": 5,
       "ort": "Meer",
-      "titel": "Die Robbe",
+      "titel": "In der Robbenstation",
       "art": "Sachtext",
       "absaetze": [
-        "Robben leben im Meer und an der Küste. An Land bewegen sie sich langsam und robben über den Sand. Im Wasser sind sie aber schnelle Schwimmer.",
-        "Robben fressen vor allem Fische. Sie können lange tauchen, ohne Luft zu holen. Eine dicke Fettschicht unter der Haut hält sie im kalten Wasser warm.",
-        "Junge Robben heißen Heuler, weil sie laut rufen, wenn sie ihre Mutter suchen. Findet man am Strand einen Heuler, soll man ihn nicht anfassen. Die Mutter kommt meistens zurück."
+        "An der Nordseeküste gibt es eine Station für junge Robben. Dort arbeitet Frau Hansen. Im Sommer finden Spaziergänger oft junge Robben am Strand, die ihre Mutter verloren haben. Dann rufen sie Frau Hansen an.",
+        "Junge Robben heißen Heuler, weil sie laut rufen, wenn sie ihre Mutter suchen. Im Moment wohnen acht Heuler in der Station. Der kleinste heißt Fiete und wiegt nur neun Kilogramm.",
+        "Frau Hansen füttert die Heuler fünfmal am Tag. Zuerst bekommen sie einen Brei aus Fisch, später ganze Heringe. Wenn ein Heuler 25 Kilogramm wiegt, ist er stark genug. Dann bringt Frau Hansen ihn zurück ins Meer."
       ],
       "fragen": [
         {
           "typ": "auswahl",
-          "frage": "Was fressen Robben vor allem?",
+          "frage": "Wie viele Heuler wohnen gerade in der Station?",
           "antworten": [
-            "Gras",
-            "Fische",
-            "Muscheln aus Sand"
+            "Fünf",
+            "Sechs",
+            "Acht"
           ],
-          "richtig": 1,
+          "richtig": 2,
           "absatz": 1
         },
         {
           "typ": "auswahl",
-          "frage": "Was hält Robben im kalten Wasser warm?",
+          "frage": "Wie oft am Tag füttert Frau Hansen die Heuler?",
           "antworten": [
-            "Ein dickes Fell",
-            "Eine Fettschicht",
-            "Die Sonne"
+            "Einmal",
+            "Dreimal",
+            "Fünfmal"
           ],
-          "richtig": 1,
-          "absatz": 1
+          "richtig": 2,
+          "absatz": 2
+        },
+        {
+          "typ": "auswahl",
+          "frage": "Was machen Spaziergänger, wenn sie einen Heuler finden?",
+          "antworten": [
+            "Sie rufen Frau Hansen an.",
+            "Sie nehmen ihn mit nach Hause.",
+            "Sie bringen ihn ins Wasser."
+          ],
+          "richtig": 0,
+          "absatz": 0
         },
         {
           "typ": "richtigfalsch",
-          "aussage": "Einen Heuler am Strand soll man streicheln.",
-          "richtig": false,
-          "absatz": 2
+          "aussage": "Fiete wiegt nur neun Kilogramm.",
+          "richtig": true,
+          "absatz": 1
         },
         {
           "typ": "finden",
-          "auftrag": "Finde den Satz, der sagt, wie junge Robben heißen.",
-          "loesung": "Junge Robben heißen Heuler",
+          "auftrag": "Finde den Satz, der sagt, wann ein Heuler stark genug ist.",
+          "loesung": "Wenn ein Heuler 25 Kilogramm wiegt",
           "absatz": 2
         }
       ],
-      "schreibaufgabe": "Warum heißen junge Robben Heuler? Schreibe es mit eigenen Worten."
+      "schreibaufgabe": "Was fressen die Heuler zuerst und was später? Schreibe zwei Sätze.",
+      "schreibLoesung": "Zuerst bekommen sie einen Brei aus Fisch. Später bekommen sie ganze Heringe."
     },
     {
       "nummer": 6,
@@ -248,7 +308,7 @@
       "art": "Geschichte",
       "absaetze": [
         "Heute geht die Klasse 3b in die Stadtbücherei. Die Bücherei ist ein großes Haus voller Bücher. Frau Becker arbeitet dort und begrüßt die Kinder.",
-        "Frau Becker zeigt ihnen, wie man Bücher findet. Die Bücher stehen nach dem Abc in den Regalen. Jedes Kind darf sich ein Buch aussuchen.",
+        "Frau Becker zeigt ihnen, wie man Bücher findet. Die Geschichten stehen nach dem Abc in den Regalen. Die Bücher über Tiere stehen im ersten Stock. Jedes Kind darf sich zwei Bücher aussuchen.",
         "Mit dem Büchereiausweis kann man Bücher drei Wochen lang ausleihen. Jonas nimmt ein Buch über Dinosaurier mit. Er freut sich schon auf das Lesen."
       ],
       "fragen": [
@@ -265,11 +325,22 @@
         },
         {
           "typ": "auswahl",
-          "frage": "Wie stehen die Bücher in den Regalen?",
+          "frage": "Wo stehen die Bücher über Tiere?",
           "antworten": [
-            "Nach der Farbe",
-            "Nach dem Abc",
-            "Nach der Größe"
+            "Im ersten Stock",
+            "Im Keller",
+            "Gleich neben der Tür"
+          ],
+          "richtig": 0,
+          "absatz": 1
+        },
+        {
+          "typ": "auswahl",
+          "frage": "Wie viele Bücher darf sich jedes Kind aussuchen?",
+          "antworten": [
+            "Eins",
+            "Zwei",
+            "Fünf"
           ],
           "richtig": 1,
           "absatz": 1
@@ -287,7 +358,8 @@
           "absatz": 2
         }
       ],
-      "schreibaufgabe": "Über welches Thema würdest du dir ein Buch ausleihen? Schreibe einen Satz."
+      "schreibaufgabe": "Was braucht man, um Bücher auszuleihen? Schreibe einen Satz.",
+      "schreibLoesung": "Man braucht einen Büchereiausweis."
     }
   ]
 }
