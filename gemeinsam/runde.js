@@ -66,6 +66,25 @@
     return texte.filter(Boolean);
   }
 
+  // Frage und Lösung als Text für "Meine Antworten".
+  // Spiele mit eigenen Aufgabentypen können o.protokoll(a, daten) => { frage, loesung } angeben.
+  function protokollText(a, o, daten) {
+    const eigen = o.protokoll ? o.protokoll(a, daten) || {} : {};
+    const f = document.querySelector("#r-inhalt .r-frage");
+    let frage = eigen.frage || (f ? f.textContent : "") || a.frage || a.text || "";
+    // Bild-Aufgaben (Emoji, z. B. Klasse 1): Bild mit aufschreiben, sonst fehlt die Hälfte der Frage
+    if (!eigen.frage && a.bild && String(a.bild).charAt(0) !== "<") frage = a.bild + " " + frage;
+    let loesung = eigen.loesung;
+    if (loesung == null) {
+      const l = [].concat(a.loesungText || a.loesung);
+      // Eine Liste aus Zahlen ist eine Klick-Reihenfolge (z. B. Hör-Rallye), keine lesbare Lösung
+      const nurNummern = Array.isArray(a.loesung) && !a.loesungText && a.loesung.every(function (x) { return typeof x === "number"; });
+      loesung = nurNummern || l[0] == null || typeof l[0] === "object" ? "" : loesungAnzeige({ loesung: l[0] });
+    }
+    function sauber(t) { return String(t == null ? "" : t).replace(/\*\*|[\[\]]/g, "").replace(/\s+/g, " ").trim(); }
+    return { frage: sauber(frage), loesung: sauber(loesung) };
+  }
+
   // ---------- eingebaute Aufgabentypen ----------
 
   const TYPEN = {
@@ -87,6 +106,7 @@
       }
       knoepfe.forEach(function (b) {
         b.addEventListener("click", function () {
+          api.antwort(b.dataset.wert);
           if (b.dataset.wert === String(a.loesung)) { sperren(); api.richtig(); return; }
           b.classList.add("falsch");
           b.disabled = true;
@@ -107,6 +127,7 @@
       form.addEventListener("submit", function (e) {
         e.preventDefault();
         if (feld.disabled || !feld.value.trim()) return;
+        api.antwort(feld.value.trim() + (a.einheit ? " " + a.einheit : ""));
         if (loesungen.some(function (l) { return passt(feld.value, l); })) {
           feld.classList.add("richtig");
           feld.disabled = true;
@@ -164,7 +185,8 @@
       '<section id="r-ergebnis" class="versteckt"><div class="r-ergebnis"><div class="r-sterne" id="r-sterne"></div>' +
       '<h2 id="r-ergebnis-titel"></h2><p id="r-ergebnis-text"></p><p class="r-knoepfe mittig">' +
       '<button class="knopf haupt" id="r-nochmal" type="button">Nochmal</button>' +
-      '<button class="knopf" id="r-andere" type="button">Andere Stufe</button></p></div></section>' +
+      '<button class="knopf" id="r-andere" type="button">Andere Stufe</button></p>' +
+      '<p class="r-antworten-link"><a href="../../antworten.html?klasse=' + klasse + '">Meine Antworten als PDF</a></p></div></section>' +
       '<p class="r-fehler versteckt" id="r-fehler"></p>';
 
     const $ = function (id) { return document.getElementById(id); };
@@ -205,6 +227,7 @@
     function starten(stufe) {
       const anzahl = stufe.proRunde || daten.proRunde || o.anzahl || 8;
       zustand = { stufe: stufe, aufgaben: o.aufgabenFuer(stufe, daten, anzahl), index: 0, fehlerGesamt: 0, geloest: 0 };
+      zustand.protokoll = K.protokollRunde({ spiel: o.spielId, klasse: klasse, stufe: stufe.nummer, stufeName: stufe.name });
       zeigeNur("r-aufgabe");
       aufgabeZeigen();
     }
@@ -220,7 +243,10 @@
       const typ = typen[a.typ || o.standardTyp || "auswahl"];
       // Nur für automatische Tests (?test=1): Lösung an der Seite vermerken
       if (K.parameter("test", "") === "1") raum.dataset.loesung = JSON.stringify(a.loesung);
+      zustand.antwort = null;
       typ(a, $("r-inhalt"), api, { daten: daten, stufe: zustand.stufe, klasse: klasse });
+      const p = protokollText(a, o, daten);
+      zustand.protokoll.aufgabe(p.frage, p.loesung);
       if (deko) deko(zustand);
     }
 
@@ -234,8 +260,14 @@
     }
 
     const api = {
+      // Antwort des Kindes merken (für "Meine Antworten"), vor richtig()/falsch() aufrufen
+      antwort: function (wert) {
+        if (zustand) zustand.antwort = wert;
+      },
       richtig: function (text) {
         if (zustand.fertig) return;
+        zustand.protokoll.versuch(zustand.antwort, true);
+        zustand.antwort = null;
         zustand.geloest++;
         fertig(text || (zustand.fehler === 0 ? "Super, richtig!" : "Richtig!"), "gut");
         if (deko) deko(zustand, "richtig");
@@ -244,6 +276,8 @@
       falsch: function (tipp, erklaerung) {
         if (zustand.fertig) return true;
         const a = zustand.aufgaben[zustand.index];
+        zustand.protokoll.versuch(zustand.antwort, false);
+        zustand.antwort = null;
         zustand.fehler++;
         zustand.fehlerGesamt++;
         if (zustand.fehler === 1) {
@@ -251,6 +285,7 @@
           return false;
         }
         const loesung = [].concat(a.loesung)[0];
+        zustand.protokoll.aufgeloest();
         fertig((erklaerung || a.erklaerung || ("Richtig ist: " + loesung + ".")), "erklaerung");
         if (deko) deko(zustand, "aufgeloest");
         return true;
@@ -265,6 +300,7 @@
       const sterne = f === 0 ? 3 : f <= 2 ? 2 : 1;
       const vorher = K.sterneLesen(o.spielId, klasse, zustand.stufe.nummer);
       K.sterneSpeichern(o.spielId, klasse, zustand.stufe.nummer, sterne);
+      zustand.protokoll.ende(sterne);
       zeigeNur("r-ergebnis");
       $("r-sterne").innerHTML = K.sterneHtml(sterne);
       $("r-ergebnis-titel").textContent = sterne === 3 ? "Großartig!" : sterne === 2 ? "Sehr gut gemacht!" : "Geschafft!";

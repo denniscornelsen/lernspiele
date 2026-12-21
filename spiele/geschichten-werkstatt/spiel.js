@@ -68,6 +68,7 @@
       fehlerGesamt: 0,
       fehlerAktuell: 0
     };
+    zustand.protokoll = K.protokollRunde({ spiel: SPIEL_ID, klasse: klasse, stufe: raum.nummer, stufeName: raum.name });
     $("raumwahl").classList.add("versteckt");
     $("ergebnis").classList.add("versteckt");
     $("aufgabe").classList.remove("versteckt");
@@ -91,6 +92,10 @@
     if (typ === "reihenfolge") ordnenZeigen(a);
     else if (typ === "rede") redeZeigen(a);
     else woerterZeigen(a);
+    // Für "Meine Antworten"
+    if (typ === "reihenfolge") zustand.protokoll.aufgabe("Ordne die Geschichte „" + a.titel + "“.", a.saetze.join(" / "));
+    else if (typ === "rede") zustand.protokoll.aufgabe("Setze die Satzzeichen: " + a.satz.replace(/\{[^}]*\}/g, "_"), a.satz.replace(/[{}]/g, ""));
+    else zustand.protokoll.aufgabe("Welches Wort passt besser? " + a.satz, a.satz.replace(/\[.+?\]/, a.optionen[0]));
   }
 
   function geschafft(text) {
@@ -189,6 +194,8 @@
 
   function ordnenPruefen() {
     const markierung = zustand.plaetze.map(function (satzIndex, i) { return satzIndex === i; });
+    const a = zustand.aufgaben[zustand.index];
+    zustand.protokoll.versuch(zustand.plaetze.map(function (i) { return a.saetze[i]; }).join(" / "), markierung.every(Boolean));
     if (markierung.every(Boolean)) {
       zustand.gesperrt = zustand.gesperrt.map(function () { return true; });
       ordnenZeichnen();
@@ -284,6 +291,9 @@
   function redePruefen() {
     const soll = zustand.teile.filter(function (t) { return t.luecke !== undefined; }).map(function (t) { return t.luecke; });
     let alleRichtig = true;
+    let n = 0;
+    zustand.protokoll.versuch(zustand.teile.map(function (t) { return t.text !== undefined ? t.text : (zustand.eingaben[n++] || "_"); }).join(""),
+      zustand.eingaben.every(function (e, i) { return e === soll[i]; }));
     luecken().forEach(function (b, i) {
       if (zustand.eingaben[i] === soll[i]) {
         b.classList.add("richtig");
@@ -307,6 +317,7 @@
     if (zustand.fehlerAktuell === 1) hinweis("Die roten Kästchen stimmen noch nicht. Tipp: " + zustand.raum.tipp);
     else {
       // Lösung zeigen
+      zustand.protokoll.aufgeloest();
       luecken().forEach(function (b, i) {
         zustand.eingaben[i] = soll[i];
         b.textContent = soll[i];
@@ -338,6 +349,7 @@
     $("inhalt").innerHTML = html;
     $("inhalt").querySelectorAll(".option").forEach(function (b) {
       b.addEventListener("click", function () {
+        zustand.protokoll.versuch(b.dataset.wort, b.dataset.wort === richtig);
         if (b.dataset.wort === richtig) {
           b.classList.add("richtig");
           $("neu").textContent = richtig;
@@ -375,6 +387,7 @@
     const sterne = f === 0 ? 3 : f <= 2 ? 2 : 1;
     const vorher = K.sterneLesen(SPIEL_ID, klasse, zustand.raum.nummer);
     K.sterneSpeichern(SPIEL_ID, klasse, zustand.raum.nummer, sterne);
+    zustand.protokoll.ende(sterne);
     $("aufgabe").classList.add("versteckt");
     $("ergebnis").classList.remove("versteckt");
     $("ergebnis-sterne").innerHTML = K.sterneHtml(sterne);

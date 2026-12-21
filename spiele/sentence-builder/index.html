@@ -77,6 +77,7 @@
           if (englischOk) el.querySelector("#sb-hoeren").classList.remove("versteckt");
         }
         function pruefen() {
+          api.antwort(text().join(" "));
           if (text().join(" ") === a.ziel.join(" ")) { ende(); api.richtig("Great! " + a.satz); if (englischOk) K.vorlesen(a.satz, "en"); return; }
           zeile.classList.add("falsch");
           if (api.falsch("Schau auf den Anfang: Wer tut etwas? Danach kommt das Verb. Klicke auf ein Wort in der Zeile, um es zurückzulegen.", "So heißt der Satz: " + a.satz)) ende();
@@ -110,6 +111,7 @@
         stufen: function (d) { return d.stufen; },
         aufgabenFuer: function (stufe, d, anzahl) { return window.Saetze.aufgaben(stufe, d, anzahl); },
         typen: { satzbau: satzbau },
+        protokoll: function (a) { return { frage: "Bau den Satz aus den Wörtern: " + a.karten.join(" | "), loesung: a.satz }; },
         deko: function (el) {
           return function (z) {
             if (!z) { el.innerHTML = ""; return; }

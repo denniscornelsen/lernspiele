@@ -56,6 +56,9 @@
         stufenWort: "Etappe",
         stufen: function (d) { return d.stufen; },
         aufgabenFuer: function (stufe, d, anzahl) { return window.Hoer.aufgaben(stufe, d, anzahl); },
+        protokoll: function (a, d) {
+          return { frage: "Auftrag: " + a.text, loesung: a.loesung.map(function (i) { const x = a.feld[i]; return d.farbWoerter[x.farbe] + " " + d.formen[x.form].name; }).join(", dann ") };
+        },
         typen: {
           hoeren: function (a, el, api, ctx) {
             const d = ctx.daten;
@@ -95,6 +98,7 @@
             knoepfe.forEach(function (b) {
               b.addEventListener("click", function () {
                 const i = Number(b.dataset.i);
+                api.antwort(a.loesung.slice(0, schritt).concat([i]).map(function (n) { return knoepfe[n].getAttribute("aria-label"); }).join(", dann "));
                 if (i === a.loesung[schritt]) {
                   b.classList.add("richtig");
                   b.disabled = true;

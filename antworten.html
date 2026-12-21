@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meine Antworten · Knobelkiste</title>
+  <link rel="icon" href="gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="gemeinsam/stil.css">
+  <link rel="stylesheet" href="gemeinsam/antworten.css">
+</head>
+<body>
+  <main class="seite" id="antworten-seite">
+    <header class="kopf nicht-drucken">
+      <a class="logo" id="zurueck" href="index.html">← Knobelkiste</a>
+      <h1>Meine Antworten</h1>
+    </header>
+
+    <section class="an-einstieg nicht-drucken">
+      <img class="figur-bild" data-figur-bild="erklaert" src="gemeinsam/maskottchen/kiki-erklaert.svg" alt="Kiki Knobelkiste">
+      <div>
+        <p><b>Hier stehen alle Aufgaben, die du in den Spielen gelöst hast.</b>
+          Schreib deinen Namen in das Feld und drück auf <b>PDF herunterladen</b>.
+          Die Datei kannst du deiner Lehrerin oder deinem Lehrer geben.</p>
+        <div class="an-steuerung">
+          <label>Dein Name <input id="an-name" type="text" autocomplete="off" maxlength="40" placeholder="Vorname"></label>
+          <label>Zeitraum
+            <select id="an-zeitraum">
+              <option value="heute">Heute</option>
+              <option value="woche">Letzte 7 Tage</option>
+              <option value="alle">Alles</option>
+            </select>
+          </label>
+          <label>Fach <select id="an-fach"><option value="">Alle Fächer</option></select></label>
+        </div>
+        <p class="an-knoepfe">
+          <button class="knopf haupt" id="an-pdf" type="button">PDF herunterladen</button>
+          <button class="knopf" id="an-drucken" type="button">Drucken</button>
+        </p>
+      </div>
+    </section>
+
+    <article class="an-bericht" id="an-bericht" aria-live="polite"></article>
+
+    <section class="an-leeren nicht-drucken">
+      <h2>Für Erwachsene</h2>
+      <p>Die Antworten werden nur auf diesem Gerät gespeichert und nirgendwohin geschickt.
+        Wenn ein anderes Kind an diesem Computer weiterspielt, löscht die Liste vorher, damit sich die Antworten nicht mischen.</p>
+      <p id="an-leeren-frage">
+        <button class="knopf klein" id="an-leeren" type="button">Liste leeren (nächstes Kind)</button>
+      </p>
+      <p id="an-leeren-sicher" class="versteckt">
+        <b>Wirklich alle Antworten auf diesem Gerät löschen?</b>
+        <button class="knopf klein an-gefahr" id="an-leeren-ja" type="button">Ja, löschen</button>
+        <button class="knopf klein" id="an-leeren-nein" type="button">Abbrechen</button>
+      </p>
+    </section>
+  </main>
+
+  <script src="gemeinsam/app.js"></script>
+  <script src="gemeinsam/antworten.js"></script>
+</body>
+</html>

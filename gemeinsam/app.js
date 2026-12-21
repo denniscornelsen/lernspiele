@@ -92,6 +92,74 @@
     return html + "</span>";
   }
 
+  // ---------- Antworten mitschreiben (für "Meine Antworten" / PDF für Lehrkräfte) ----------
+  // Jede gespielte Runde wird nur auf diesem Gerät gespeichert (localStorage "antworten"):
+  // { id, spiel, klasse, stufe, stufeName, start, ende, sterne, aufgaben: [{ frage, loesung, versuche: [{ antwort, richtig }], aufgeloest }] }
+  // Gespeichert wird nach jedem Schritt, damit auch abgebrochene Runden in der Liste stehen.
+
+  const PROTOKOLL_MAX = 300;
+
+  function protokollLesen() {
+    const liste = speicherLesen("antworten", []);
+    return Array.isArray(liste) ? liste : [];
+  }
+
+  function protokollLeeren() {
+    speicherSchreiben("antworten", []);
+  }
+
+  function kurz(text, max) {
+    const t = String(text == null ? "" : text).replace(/\s+/g, " ").trim();
+    return t.length > (max || 400) ? t.slice(0, (max || 400) - 1) + "…" : t;
+  }
+
+  // Startet eine Runde. info: { spiel, klasse, stufe, stufeName }
+  function protokollRunde(info) {
+    const runde = {
+      id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+      spiel: info.spiel,
+      klasse: Number(info.klasse),
+      stufe: info.stufe,
+      stufeName: kurz(info.stufeName || "", 80),
+      start: new Date().toISOString(),
+      ende: null,
+      sterne: null,
+      aufgaben: []
+    };
+    function sichern() {
+      const liste = protokollLesen().filter(function (r) { return r.id !== runde.id; });
+      // Leere, abgebrochene Runden nicht aufheben
+      if (runde.aufgaben.length || runde.ende) liste.push(runde);
+      speicherSchreiben("antworten", liste.slice(-PROTOKOLL_MAX));
+    }
+    function aktuelle() { return runde.aufgaben[runde.aufgaben.length - 1]; }
+    return {
+      // Neue Aufgabe: Fragetext und richtige Lösung (als Text)
+      aufgabe: function (frage, loesung) {
+        runde.aufgaben.push({ frage: kurz(frage), loesung: kurz(loesung == null ? "" : loesung, 600), versuche: [], aufgeloest: false });
+        sichern();
+      },
+      // Ein Versuch des Kindes; antwort darf fehlen (dann nur richtig/falsch)
+      versuch: function (antwort, richtig) {
+        const a = aktuelle();
+        if (!a) return;
+        a.versuche.push({ antwort: antwort == null ? null : kurz(antwort, 600), richtig: !!richtig });
+        sichern();
+      },
+      // Nach dem zweiten Fehler wurde die Lösung gezeigt
+      aufgeloest: function () {
+        const a = aktuelle();
+        if (a) { a.aufgeloest = true; sichern(); }
+      },
+      // Runde fertig gespielt
+      ende: function (sterne) {
+        runde.ende = new Date().toISOString();
+        runde.sterne = sterne;
+        sichern();
+      }
+    };
+  }
+
   // ---------- Farben der Wortarten (je Schule verschieden, daher einstellbar) ----------
 
   const FARBPALETTE = [
@@ -358,6 +426,10 @@
 
   function figurZeigen(klasse) {
     if (klasse) figurKlasse = Number(klasse);
+    // Links zu "Meine Antworten" bekommen die Klasse mit (für den Zurück-Link)
+    document.querySelectorAll("a[data-antworten]").forEach(function (a) {
+      a.href = BASE + "antworten.html?klasse=" + figurKlasse;
+    });
     return familieBereit.then(function (familie) {
       const f = figurFuer(familie, figurKlasse);
       const wurzel = document.documentElement.style;
@@ -403,6 +475,10 @@
     sterneLesen: sterneLesen,
     sterneSpeichern: sterneSpeichern,
     sterneHtml: sterneHtml,
+    protokollRunde: protokollRunde,
+    protokollLesen: protokollLesen,
+    protokollLeeren: protokollLeeren,
+    textNormal: textNormal,
     farbenLesen: farbenLesen,
     farbName: farbName,
     standardFarben: standardFarben,

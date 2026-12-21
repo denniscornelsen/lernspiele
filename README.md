@@ -37,6 +37,16 @@ In Klasse 1 und 2 liest „Vorlesen“ auch die Antworten vor, und viele Aufgabe
 | Word Wizard | Englisch | Wörter | 3, 4 | ja, mit Lösungsblatt |
 | Sentence Builder | Englisch | Sätze und Dialoge | 3, 4 | ja, mit Lösungsblatt |
 
+## Meine Antworten (PDF für Lehrkräfte)
+
+Jede gespielte Runde wird auf dem Gerät mitgeschrieben: Aufgabe, jede Antwort des Kindes, richtige Lösung und ob die Aufgabe
+sofort, später oder gar nicht (Lösung gezeigt) richtig war. Unter `antworten.html` (Knopf „Meine Antworten (PDF)“ auf der Klassenseite
+und am Ende jeder Runde) trägt das Kind seinen Namen ein und lädt alles als PDF herunter. Das PDF enthält eine Übersicht mit Punkten
+(2 = sofort richtig, 1 = später richtig, 0 = Lösung gezeigt) und eine Liste aller Aufgaben mit den Antworten.
+Nichts wird verschickt. Bei geteilten Laptops vor dem nächsten Kind „Liste leeren“ drücken.
+Das PDF erstellt [jsPDF](https://github.com/parallax/jsPDF) (MIT-Lizenz, `gemeinsam/jspdf/`).
+Neue Spiele mit `starteSpiel` schreiben automatisch mit; eigene Aufgabentypen rufen `api.antwort(wert)` vor `api.richtig()`/`api.falsch()` auf.
+
 ## So ist das Projekt aufgebaut
 
 ```

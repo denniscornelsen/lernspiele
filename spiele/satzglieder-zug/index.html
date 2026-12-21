@@ -50,6 +50,10 @@
         stufenWort: "Strecke",
         stufen: function (d) { return d.stufen; },
         aufgabenFuer: function (stufe, d, anzahl) { return window.Zug.aufgaben(stufe, d, anzahl); },
+        protokoll: function (a, d) {
+          const satz = a.satz.map(function (g, i) { return i === 0 ? window.Zug.gross(g.text) : g.text; }).join(" ") + ".";
+          return { frage: d.rollen[a.rolle].frage + " Satz: " + satz };
+        },
         typen: {
           // Satz als Zug: Lok + ein Waggon pro Satzglied
           waggon: function (a, el, api, ctx) {
@@ -73,6 +77,7 @@
             }
             waggons.forEach(function (b) {
               b.addEventListener("click", function () {
+                api.antwort(a.satz[b.dataset.i].text);
                 if (a.satz[b.dataset.i].rolle === a.rolle) { sperren(); api.richtig("Richtig! „" + a.loesung + "“ ist das " + rolle.name + "."); return; }
                 b.classList.add("falsch");
                 b.disabled = true;

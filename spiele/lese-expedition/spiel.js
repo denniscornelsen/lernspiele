@@ -129,6 +129,7 @@
   function stationStarten(nummer) {
     const st = stationen.find(function (s) { return s.nummer === nummer; });
     zustand = { station: st, frage: 0, fehlerGesamt: 0, fehlerAktuell: 0, fertig: false };
+    zustand.protokoll = K.protokollRunde({ spiel: SPIEL_ID, klasse: klasse, stufe: st.nummer, stufeName: st.titel });
 
     $("karte").classList.add("versteckt");
     $("ergebnis").classList.add("versteckt");
@@ -178,6 +179,7 @@
     $("weiter").classList.add("versteckt");
     $("fragen-fortschritt").textContent = "Frage " + (zustand.frage + 1) + " von " + zustand.station.fragen.length;
     $("frage").textContent = frageText(f);
+    zustand.protokoll.aufgabe(frageText(f), f.typ === "richtigfalsch" ? (f.richtig ? "Richtig" : "Falsch") : f.typ === "auswahl" ? f.antworten[f.richtig] : f.loesung);
 
     const antworten = $("antworten");
     antworten.innerHTML = "";
@@ -254,6 +256,7 @@
       return false;
     }
     // Zweiter Fehler: Lösung zeigen
+    zustand.protokoll.aufgeloest();
     if (f.typ === "finden") {
       const s = richtigerSatz(f);
       if (s) s.classList.add("richtig");
@@ -271,6 +274,7 @@
   function antworten_(wert, knopf) {
     if (!zustand || zustand.fertig) return;
     const f = aktuelleFrage();
+    zustand.protokoll.versuch(knopf.textContent, istRichtig(f, wert));
     if (istRichtig(f, wert)) {
       knopf.classList.add("richtig");
       document.querySelectorAll(".antwort").forEach(function (b) { b.disabled = true; });
@@ -288,6 +292,7 @@
     if (!zustand || zustand.fertig) return;
     const f = aktuelleFrage();
     if (f.typ !== "finden") return;
+    zustand.protokoll.versuch(span.textContent, span === richtigerSatz(f));
     if (span === richtigerSatz(f)) {
       markierungenLoeschen();
       span.classList.add("richtig");
@@ -310,6 +315,7 @@
     const sterne = f === 0 ? 3 : f <= 2 ? 2 : 1;
     const vorher = K.sterneLesen(SPIEL_ID, klasse, st.nummer);
     K.sterneSpeichern(SPIEL_ID, klasse, st.nummer, sterne);
+    zustand.protokoll.ende(sterne);
 
     $("station").classList.add("versteckt");
     $("ergebnis").classList.remove("versteckt");

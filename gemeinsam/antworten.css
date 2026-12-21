@@ -1,0 +1,65 @@
+/* Knobelkiste – Seite "Meine Antworten" */
+
+.an-einstieg {
+  display: flex; gap: 18px; align-items: flex-start;
+  background: var(--flaeche); border: 3px solid var(--rand); border-radius: var(--radius);
+  padding: 16px 20px; margin-bottom: 20px;
+}
+.an-einstieg p { margin: 0 0 12px; }
+@media (max-width: 560px) { .an-einstieg .figur-bild { width: 64px; } }
+.an-steuerung { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; }
+.an-steuerung label { display: flex; flex-direction: column; font-weight: 700; font-size: 0.9rem; gap: 4px; }
+.an-steuerung input, .an-steuerung select {
+  font: inherit; font-size: 1rem; padding: 8px 10px; border: 2px solid var(--rand); border-radius: 10px; background: #fff; min-height: 46px;
+}
+.an-steuerung input:focus-visible, .an-steuerung select:focus-visible { outline: 3px solid var(--akzent); outline-offset: 1px; }
+.an-knoepfe { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 !important; }
+.an-knoepfe .knopf:disabled { opacity: 0.5; cursor: default; }
+
+.an-bericht { background: var(--flaeche); border: 3px solid var(--rand); border-radius: var(--radius); padding: 16px 20px; }
+.an-kopf h2 { margin: 0 0 4px; color: var(--akzent-dunkel); }
+.an-kopf p { margin: 0 0 12px; }
+.an-leer { color: var(--text-leise); }
+
+.an-summe { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 8px 0 16px; }
+.an-summe > div { background: var(--hintergrund); border-radius: 12px; padding: 10px 12px; font-size: 0.9rem; }
+.an-summe .zahl { display: block; font-size: 1.5rem; font-weight: 700; }
+.an-summe .gut { color: var(--gut); }
+.an-summe .schlecht { color: var(--fehler); }
+
+.an-bericht h3 { margin: 22px 0 8px; }
+.an-tabelle-rahmen { overflow-x: auto; }
+.an-tabelle { width: 100%; border-collapse: collapse; font-size: 0.8rem; line-height: 1.3; }
+.an-tabelle th { background: #fdf0de; text-align: left; padding: 6px; vertical-align: bottom; }
+.an-tabelle td { padding: 6px; border-bottom: 1px solid var(--rand); vertical-align: top; }
+.an-tabelle tbody tr:nth-child(even) td { background: #faf7f0; }
+.an-tabelle .z { text-align: right; }
+.an-tabelle .sterne { white-space: nowrap; }
+.an-fach { border-left: 6px solid var(--fachfarbe); padding-left: 6px; }
+.an-legende { color: var(--text-leise); font-size: 0.8rem; }
+
+.an-runde { margin: 16px 0 22px; break-inside: avoid-page; }
+.an-runde h4 { margin: 0; font-size: 1rem; }
+.an-runde-info { margin: 2px 0 6px; color: var(--text-leise); font-size: 0.8rem; }
+.an-details td:nth-child(2) { width: 38%; }
+.an-versuch { display: block; }
+.an-versuch.gut, .an-erg.sofort { color: var(--gut); }
+.an-versuch.schlecht, .an-erg.loesung { color: var(--fehler); }
+.an-erg { white-space: nowrap; font-weight: 700; }
+
+.an-notiz { margin-top: 20px; }
+.an-notiz .linie { border-bottom: 1px solid #999; height: 28px; }
+
+.an-leeren { margin-top: 28px; color: var(--text-leise); font-size: 0.9rem; }
+.an-leeren h2 { font-size: 1.1rem; margin-bottom: 4px; }
+.an-gefahr { border-color: var(--fehler); color: var(--fehler); }
+
+@media print {
+  html, body { background: #fff; font-size: 14px; }
+  .nicht-drucken { display: none !important; }
+  .seite { padding: 0; max-width: none; }
+  .an-bericht { border: 0; padding: 0; }
+  .an-tabelle-rahmen { overflow: visible; }
+  .an-summe > div { border: 1px solid #ccc; }
+  .an-tabelle a { color: inherit; text-decoration: none; }
+}
