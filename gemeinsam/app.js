@@ -198,7 +198,13 @@
     return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
   }
 
-  function textNormal(text) { return String(text == null ? "" : text).replace(/\s+/g, " ").trim(); }
+  // Emojis (Bilder im Text, z. B. "🏠 Haus") werden nicht mitgesprochen
+  const EMOJI = /\p{Extended_Pictographic}|[\u{1F1E6}-\u{1F1FF}\u{1F3FB}-\u{1F3FF}\uFE0F\u200D\u20E3]/gu;
+  function textNormal(text) {
+    let t = String(text == null ? "" : text);
+    if (t.search(EMOJI) >= 0) t = t.replace(EMOJI, "").replace(/\s+([.,!?:])/g, "$1");
+    return t.replace(/\s+/g, " ").trim();
+  }
 
   // Verzeichnis der Aufnahmen: { de: Set, en: Set }
   let aufnahmen = null;

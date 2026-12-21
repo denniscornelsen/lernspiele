@@ -12,6 +12,7 @@
   font: inherit; font-size: 1.15rem; font-weight: 700; background: #fff; color: var(--text); cursor: pointer;
   border: 3px solid var(--rand); border-radius: 12px; padding: 14px; box-shadow: var(--schatten); min-height: 56px;
 }
+.r-option.r-bildoption { font-size: 2.6rem; line-height: 1.2; padding: 8px; }
 .r-option:hover { border-color: var(--akzent); }
 .r-option:focus-visible { outline: 3px solid var(--akzent); outline-offset: 2px; }
 .r-option.richtig { border-color: var(--gut); background: #e6f4ea; }
@@ -31,6 +32,7 @@
 
 .r-bild { display: flex; justify-content: center; margin: 0 0 14px; }
 .r-bild svg { max-width: 100%; height: auto; }
+.r-emoji { font-size: 5rem; line-height: 1.1; }
 .r-knoepfe { margin: 16px 0 0; display: flex; gap: 12px; flex-wrap: wrap; }
 .r-knoepfe.mittig { justify-content: center; }
 .r-ergebnis { background: var(--flaeche); border: 3px solid var(--rand); border-radius: var(--radius); padding: 32px 16px; text-align: center; }

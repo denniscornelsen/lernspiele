@@ -1,0 +1,453 @@
+{
+  "klasse": 2,
+  "proRunde": 8,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Woche und Monate",
+      "beschreibung": "Wochentage und die zwölf Monate",
+      "beispiel": "Nach Mai kommt Juni.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "1 Woche = 7 Tage · 1 Jahr = 12 Monate: Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember",
+      "blattAufgabe": "Schreibe die zwölf Monate der Reihe nach auf.",
+      "aufgaben": [
+        {
+          "frage": "Wie viele Monate hat ein Jahr?",
+          "optionen": [
+            "12",
+            "7",
+            "4"
+          ],
+          "loesung": "12"
+        },
+        {
+          "frage": "Welcher Monat ist der erste im Jahr?",
+          "optionen": [
+            "Januar",
+            "Dezember",
+            "März"
+          ],
+          "loesung": "Januar"
+        },
+        {
+          "frage": "Welcher Monat kommt nach April?",
+          "optionen": [
+            "Mai",
+            "März",
+            "Juni"
+          ],
+          "loesung": "Mai"
+        },
+        {
+          "frage": "Welcher Monat ist der letzte im Jahr?",
+          "optionen": [
+            "Dezember",
+            "November",
+            "Januar"
+          ],
+          "loesung": "Dezember"
+        },
+        {
+          "frage": "Welcher Monat kommt vor August?",
+          "optionen": [
+            "Juli",
+            "September",
+            "Juni"
+          ],
+          "loesung": "Juli"
+        },
+        {
+          "frage": "Welcher Tag kommt zwei Tage nach Montag?",
+          "optionen": [
+            "Mittwoch",
+            "Dienstag",
+            "Freitag"
+          ],
+          "loesung": "Mittwoch"
+        },
+        {
+          "frage": "Heute ist Freitag. Was war gestern?",
+          "optionen": [
+            "Donnerstag",
+            "Samstag",
+            "Mittwoch"
+          ],
+          "loesung": "Donnerstag"
+        },
+        {
+          "frage": "Heute ist Sonntag. Was ist morgen?",
+          "optionen": [
+            "Montag",
+            "Samstag",
+            "Dienstag"
+          ],
+          "loesung": "Montag"
+        },
+        {
+          "frage": "In welchem Monat ist Weihnachten?",
+          "optionen": [
+            "Dezember",
+            "Juli",
+            "März"
+          ],
+          "loesung": "Dezember",
+          "bild": "🎄"
+        },
+        {
+          "frage": "Welcher Monat ist der kürzeste?",
+          "optionen": [
+            "Februar",
+            "Juli",
+            "Oktober"
+          ],
+          "loesung": "Februar"
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Jahreszeiten und Kalender",
+      "beschreibung": "Wann ist was?",
+      "beispiel": "Der Sommer beginnt im Juni.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Frühling: März, April, Mai · Sommer: Juni, Juli, August · Herbst: September, Oktober, November · Winter: Dezember, Januar, Februar",
+      "blattAufgabe": "Schreibe auf, in welchem Monat du Geburtstag hast und welche Jahreszeit dann ist.",
+      "aufgaben": [
+        {
+          "frage": "Zu welcher Jahreszeit gehört der Juli?",
+          "optionen": [
+            "Sommer",
+            "Winter",
+            "Herbst"
+          ],
+          "loesung": "Sommer"
+        },
+        {
+          "frage": "Zu welcher Jahreszeit gehört der Oktober?",
+          "optionen": [
+            "Herbst",
+            "Frühling",
+            "Sommer"
+          ],
+          "loesung": "Herbst"
+        },
+        {
+          "frage": "Zu welcher Jahreszeit gehört der Januar?",
+          "optionen": [
+            "Winter",
+            "Sommer",
+            "Herbst"
+          ],
+          "loesung": "Winter"
+        },
+        {
+          "frage": "Zu welcher Jahreszeit gehört der April?",
+          "optionen": [
+            "Frühling",
+            "Herbst",
+            "Winter"
+          ],
+          "loesung": "Frühling"
+        },
+        {
+          "frage": "Was zeigt ein Kalender?",
+          "optionen": [
+            "Tage, Wochen und Monate",
+            "das Wetter von morgen",
+            "die Uhrzeit"
+          ],
+          "loesung": "Tage, Wochen und Monate"
+        },
+        {
+          "frage": "Wann sind die Sommerferien?",
+          "optionen": [
+            "im Sommer, zum Beispiel im Juli",
+            "im Dezember",
+            "im Februar"
+          ],
+          "loesung": "im Sommer, zum Beispiel im Juli"
+        },
+        {
+          "frage": "Welche Jahreszeit kommt nach dem Herbst?",
+          "optionen": [
+            "Winter",
+            "Frühling",
+            "Sommer"
+          ],
+          "loesung": "Winter"
+        },
+        {
+          "frage": "Warum sind die Tage im Sommer lang?",
+          "optionen": [
+            "Die Sonne scheint länger.",
+            "Die Uhren gehen langsamer.",
+            "Es regnet mehr."
+          ],
+          "loesung": "Die Sonne scheint länger."
+        },
+        {
+          "frage": "Wie viele Tage hat ein Jahr ungefähr?",
+          "optionen": [
+            "365",
+            "100",
+            "1000"
+          ],
+          "loesung": "365"
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Früher und heute",
+      "beschreibung": "Wie Kinder früher lebten",
+      "beispiel": "Früher gab es kein Handy.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Früher gab es keine Handys, keine Computer und kaum Autos. Kinder schrieben auf Schiefertafeln, spielten mit Murmeln und Holzspielzeug. Heute gibt es viele Geräte mit Strom.",
+      "blattAufgabe": "Frage Oma, Opa oder eine ältere Person: Womit haben sie als Kind gespielt? Schreibe es auf.",
+      "aufgaben": [
+        {
+          "frage": "Was hatten Kinder vor 100 Jahren nicht?",
+          "optionen": [
+            "ein Handy",
+            "einen Ball",
+            "ein Buch"
+          ],
+          "loesung": "ein Handy"
+        },
+        {
+          "frage": "Worauf schrieben Kinder früher in der Schule?",
+          "optionen": [
+            "auf eine Schiefertafel",
+            "auf ein Tablet",
+            "auf einen Computer"
+          ],
+          "loesung": "auf eine Schiefertafel"
+        },
+        {
+          "frage": "Womit spielten Kinder früher oft?",
+          "optionen": [
+            "mit Murmeln und Holzspielzeug",
+            "mit Spielkonsolen",
+            "mit Handys"
+          ],
+          "loesung": "mit Murmeln und Holzspielzeug"
+        },
+        {
+          "frage": "Wie wurde früher Wäsche gewaschen?",
+          "optionen": [
+            "mit der Hand im Waschzuber",
+            "in der Waschmaschine",
+            "gar nicht"
+          ],
+          "loesung": "mit der Hand im Waschzuber"
+        },
+        {
+          "frage": "Womit fuhren die Menschen früher oft, bevor es Autos gab?",
+          "optionen": [
+            "mit der Pferdekutsche",
+            "mit dem Flugzeug",
+            "mit dem E-Roller"
+          ],
+          "loesung": "mit der Pferdekutsche"
+        },
+        {
+          "frage": "Was gab es früher statt elektrischem Licht?",
+          "optionen": [
+            "Kerzen und Öllampen",
+            "Taschenlampen",
+            "Lichterketten"
+          ],
+          "loesung": "Kerzen und Öllampen"
+        },
+        {
+          "frage": "Wie hörte man früher Musik, ohne Handy?",
+          "optionen": [
+            "mit dem Radio oder Plattenspieler",
+            "mit dem Tablet",
+            "gar nicht"
+          ],
+          "loesung": "mit dem Radio oder Plattenspieler"
+        },
+        {
+          "frage": "Was ist heute anders in der Schule als früher?",
+          "optionen": [
+            "Es gibt Computer und Tablets.",
+            "Es gibt keine Lehrer mehr.",
+            "Kinder lernen nichts mehr."
+          ],
+          "loesung": "Es gibt Computer und Tablets."
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Feste und Bräuche",
+      "beschreibung": "Feste in vielen Familien",
+      "beispiel": "Zum Zuckerfest gibt es Süßes.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Familien feiern verschiedene Feste: Weihnachten und Ostern (christlich), das Zuckerfest (muslimisch), Chanukka (jüdisch), Silvester, Karneval und Geburtstage. Viele Feste haben eigene Bräuche.",
+      "blattAufgabe": "Welches Fest feierst du gern? Schreibe auf, was du dann machst.",
+      "aufgaben": [
+        {
+          "frage": "Wann geht man mit Laternen und singt Lieder?",
+          "optionen": [
+            "an Sankt Martin",
+            "an Ostern",
+            "an Silvester"
+          ],
+          "loesung": "an Sankt Martin",
+          "bild": "🏮"
+        },
+        {
+          "frage": "Wann knallt Feuerwerk um Mitternacht?",
+          "optionen": [
+            "an Silvester",
+            "an Ostern",
+            "an Sankt Martin"
+          ],
+          "loesung": "an Silvester",
+          "bild": "🎆"
+        },
+        {
+          "frage": "Was öffnen Kinder im Dezember jeden Tag?",
+          "optionen": [
+            "ein Türchen im Adventskalender",
+            "eine Ostereierschachtel",
+            "eine Schultüte"
+          ],
+          "loesung": "ein Türchen im Adventskalender"
+        },
+        {
+          "frage": "Welches Fest feiern Muslime am Ende des Ramadan?",
+          "optionen": [
+            "das Zuckerfest",
+            "Weihnachten",
+            "Chanukka"
+          ],
+          "loesung": "das Zuckerfest"
+        },
+        {
+          "frage": "Bei welchem Fest werden acht Tage lang Kerzen angezündet?",
+          "optionen": [
+            "Chanukka",
+            "Karneval",
+            "Halloween"
+          ],
+          "loesung": "Chanukka",
+          "bild": "🕎"
+        },
+        {
+          "frage": "Wann bekommen viele Kinder eine Schultüte?",
+          "optionen": [
+            "am ersten Schultag",
+            "an Ostern",
+            "an Weihnachten"
+          ],
+          "loesung": "am ersten Schultag"
+        },
+        {
+          "frage": "Wann verkleiden sich die Menschen und rufen Helau oder Alaaf?",
+          "optionen": [
+            "an Karneval",
+            "an Silvester",
+            "an Sankt Martin"
+          ],
+          "loesung": "an Karneval"
+        },
+        {
+          "frage": "Wie viele Kerzen hat ein Adventskranz?",
+          "optionen": [
+            "4",
+            "8",
+            "2"
+          ],
+          "loesung": "4"
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Mein Leben",
+      "beschreibung": "Vom Baby zum Schulkind",
+      "beispiel": "Zuerst war ich ein Baby.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Jeder Mensch wird älter: Baby, Kleinkind, Kindergartenkind, Schulkind, Jugendlicher, Erwachsener. Auf einer Zeitleiste kann man sein Leben der Reihe nach aufschreiben.",
+      "blattAufgabe": "Klebe oder male Bilder von dir als Baby und heute und schreibe dazu, wie alt du warst.",
+      "aufgaben": [
+        {
+          "frage": "Was warst du, bevor du laufen konntest?",
+          "optionen": [
+            "ein Baby",
+            "ein Schulkind",
+            "ein Erwachsener"
+          ],
+          "loesung": "ein Baby",
+          "bild": "👶"
+        },
+        {
+          "frage": "Was kommt nach dem Kindergarten?",
+          "optionen": [
+            "die Schule",
+            "der Kindergarten noch einmal",
+            "die Rente"
+          ],
+          "loesung": "die Schule"
+        },
+        {
+          "frage": "Was kann ein Baby noch nicht?",
+          "optionen": [
+            "lesen und schreiben",
+            "weinen",
+            "schlafen"
+          ],
+          "loesung": "lesen und schreiben"
+        },
+        {
+          "frage": "Was zeigt eine Zeitleiste?",
+          "optionen": [
+            "was nacheinander passiert ist",
+            "wie das Wetter wird",
+            "wie viel etwas kostet"
+          ],
+          "loesung": "was nacheinander passiert ist"
+        },
+        {
+          "frage": "Wer ist älter: du oder deine Oma?",
+          "optionen": [
+            "meine Oma",
+            "ich",
+            "wir sind gleich alt"
+          ],
+          "loesung": "meine Oma"
+        },
+        {
+          "frage": "Was hast du im ersten Schuljahr gelernt?",
+          "optionen": [
+            "Buchstaben lesen und schreiben",
+            "Autofahren",
+            "Kochen wie ein Profi"
+          ],
+          "loesung": "Buchstaben lesen und schreiben"
+        },
+        {
+          "frage": "Wie alt sind die meisten Kinder in Klasse 2?",
+          "optionen": [
+            "7 oder 8 Jahre",
+            "3 Jahre",
+            "12 Jahre"
+          ],
+          "loesung": "7 oder 8 Jahre"
+        }
+      ]
+    },
+    {
+      "nummer": 6,
+      "name": "Gemischt",
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 8,
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz."
+    }
+  ]
+}

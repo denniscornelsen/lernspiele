@@ -57,6 +57,19 @@ def figur(f, augen, mund, arme, extra=""):
                         f'fill="none" stroke="#8b5a2b" stroke-width="3.5"/>\n')
         gesicht_extra = "".join(f'  <circle cx="{x}" cy="{y}" r="1.5" fill="#7a3e1d"/>\n'
                                 for x, y in [(33, 93), (38, 98), (43, 94), (77, 94), (82, 98), (87, 93)])
+    if merkmal == "schleife":
+        # Schleife oben auf dem Deckel
+        unter_deckel = ""
+        gesicht_extra = (f'  <g transform="rotate(-9 60 44)" stroke="{LINIE}" stroke-width="2.5" stroke-linejoin="round">\n'
+                         '    <path d="M60 28 L44 18 Q40 28 44 36 Z" fill="#ff5d8f"/>\n'
+                         '    <path d="M60 28 L76 18 Q80 28 76 36 Z" fill="#ff5d8f"/>\n'
+                         '    <circle cx="60" cy="28" r="5" fill="#ff8fab"/>\n  </g>\n')
+    if merkmal == "spross":
+        # kleiner Spross mit zwei Blättern: die Jüngste der Familie
+        unter_deckel = (f'    <path d="M60 34 Q58 22 61 12" fill="none" stroke="{LINIE}" stroke-width="7"/>\n'
+                        f'    <path d="M60 34 Q58 22 61 12" fill="none" stroke="#4caf50" stroke-width="3.5"/>\n'
+                        f'    <path d="M61 14 Q48 2 40 12 Q50 20 61 14 Z" fill="#7bd17f"/>\n'
+                        f'    <path d="M61 14 Q72 0 82 9 Q72 19 61 14 Z" fill="#7bd17f"/>\n')
     wangen = ('  <ellipse cx="38" cy="96" rx="6" ry="3.5" fill="#f4a3a0" opacity="0.85"/>\n'
               '  <ellipse cx="82" cy="96" rx="6" ry="3.5" fill="#f4a3a0" opacity="0.85"/>\n')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 130">

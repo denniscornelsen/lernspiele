@@ -1,0 +1,334 @@
+{
+  "klasse": 1,
+  "proRunde": 6,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Gefühle",
+      "beschreibung": "Wie fühlst du dich?",
+      "beispiel": "😊 fröhlich, 😢 traurig",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Alle Menschen haben Gefühle: fröhlich, traurig, wütend, ängstlich. Alle Gefühle sind in Ordnung. Es hilft, darüber zu sprechen.",
+      "blattAufgabe": "Male ein Gesicht, das zeigt, wie du dich heute fühlst.",
+      "aufgaben": [
+        {
+          "frage": "Wie fühlt sich das Kind?",
+          "optionen": [
+            "😊 fröhlich",
+            "😢 traurig",
+            "😠 wütend"
+          ],
+          "loesung": "😊 fröhlich",
+          "bild": "😄"
+        },
+        {
+          "frage": "Wie fühlt sich das Kind?",
+          "optionen": [
+            "😢 traurig",
+            "😊 fröhlich",
+            "😴 müde"
+          ],
+          "loesung": "😢 traurig",
+          "bild": "😭"
+        },
+        {
+          "frage": "Wie fühlt sich das Kind?",
+          "optionen": [
+            "😠 wütend",
+            "😊 fröhlich",
+            "😴 müde"
+          ],
+          "loesung": "😠 wütend",
+          "bild": "😡"
+        },
+        {
+          "frage": "Wie fühlt sich das Kind?",
+          "optionen": [
+            "😨 ängstlich",
+            "😊 fröhlich",
+            "😴 müde"
+          ],
+          "loesung": "😨 ängstlich",
+          "bild": "😱"
+        },
+        {
+          "frage": "Dein Freund weint. Was kannst du tun?",
+          "optionen": [
+            "ihn trösten und fragen, was los ist",
+            "ihn auslachen",
+            "weglaufen"
+          ],
+          "loesung": "ihn trösten und fragen, was los ist"
+        },
+        {
+          "frage": "Wie fühlst du dich vielleicht an deinem Geburtstag?",
+          "optionen": [
+            "😊 fröhlich",
+            "😢 traurig",
+            "😨 ängstlich"
+          ],
+          "loesung": "😊 fröhlich",
+          "bild": "🎂"
+        },
+        {
+          "frage": "Was hilft, wenn du wütend bist?",
+          "optionen": [
+            "tief durchatmen und darüber reden",
+            "etwas kaputt machen",
+            "jemanden hauen"
+          ],
+          "loesung": "tief durchatmen und darüber reden"
+        },
+        {
+          "frage": "Wem kannst du sagen, wenn du traurig bist?",
+          "optionen": [
+            "Mama, Papa oder der Lehrerin",
+            "niemandem",
+            "nur dem Teddy"
+          ],
+          "loesung": "Mama, Papa oder der Lehrerin"
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Regeln in der Klasse",
+      "beschreibung": "Gut miteinander lernen",
+      "beispiel": "Ich melde mich, wenn ich etwas sagen will.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Regeln helfen allen: Ich melde mich. Ich höre zu, wenn andere sprechen. Ich räume auf. Ich bin freundlich.",
+      "blattAufgabe": "Schreibe oder male eine Regel, die dir in der Klasse wichtig ist.",
+      "aufgaben": [
+        {
+          "frage": "Was machst du, wenn du etwas sagen möchtest?",
+          "optionen": [
+            "✋ mich melden",
+            "laut dazwischenrufen",
+            "auf den Tisch klopfen"
+          ],
+          "loesung": "✋ mich melden"
+        },
+        {
+          "frage": "Was machst du, wenn die Lehrerin spricht?",
+          "optionen": [
+            "👂 zuhören",
+            "laut singen",
+            "herumlaufen"
+          ],
+          "loesung": "👂 zuhören"
+        },
+        {
+          "frage": "Was machst du nach dem Malen?",
+          "optionen": [
+            "aufräumen",
+            "alles liegen lassen",
+            "die Stifte werfen"
+          ],
+          "loesung": "aufräumen"
+        },
+        {
+          "frage": "Wie gehst du im Schulhaus?",
+          "optionen": [
+            "langsam",
+            "rennend",
+            "rückwärts"
+          ],
+          "loesung": "langsam"
+        },
+        {
+          "frage": "Was sagst du, wenn dir jemand hilft?",
+          "optionen": [
+            "Danke!",
+            "Nichts.",
+            "Geh weg!"
+          ],
+          "loesung": "Danke!"
+        },
+        {
+          "frage": "Was sagst du, wenn du etwas haben möchtest?",
+          "optionen": [
+            "Bitte!",
+            "Her damit!",
+            "Sofort!"
+          ],
+          "loesung": "Bitte!"
+        },
+        {
+          "frage": "Warum gibt es Regeln?",
+          "optionen": [
+            "Damit sich alle wohlfühlen.",
+            "Damit es langweilig ist.",
+            "Damit niemand spielt."
+          ],
+          "loesung": "Damit sich alle wohlfühlen."
+        },
+        {
+          "frage": "Ein Kind ist neu in der Klasse. Was tust du?",
+          "optionen": [
+            "Ich sage Hallo und zeige ihm alles.",
+            "Ich lache es aus.",
+            "Ich gehe weg."
+          ],
+          "loesung": "Ich sage Hallo und zeige ihm alles."
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Freunde und Streit",
+      "beschreibung": "Wie vertragen wir uns?",
+      "beispiel": "Wir sagen Entschuldigung.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Freunde helfen sich und teilen. Bei Streit: Stopp sagen, miteinander reden, sich entschuldigen und wieder vertragen.",
+      "blattAufgabe": "Male dich mit einem Freund oder einer Freundin.",
+      "aufgaben": [
+        {
+          "frage": "Was machen gute Freunde?",
+          "optionen": [
+            "Sie helfen sich und teilen.",
+            "Sie ärgern sich immer.",
+            "Sie nehmen sich Sachen weg."
+          ],
+          "loesung": "Sie helfen sich und teilen."
+        },
+        {
+          "frage": "Was sagst du, wenn dich jemand ärgert?",
+          "optionen": [
+            "✋ Stopp, hör auf!",
+            "gar nichts",
+            "ich haue zurück"
+          ],
+          "loesung": "✋ Stopp, hör auf!"
+        },
+        {
+          "frage": "Du hast aus Versehen den Turm eines Kindes umgeworfen. Was sagst du?",
+          "optionen": [
+            "Entschuldigung!",
+            "Selbst schuld!",
+            "Ha, ha!"
+          ],
+          "loesung": "Entschuldigung!"
+        },
+        {
+          "frage": "Zwei Kinder wollen dasselbe Spielzeug. Was ist eine gute Idee?",
+          "optionen": [
+            "abwechselnd spielen",
+            "sich darum prügeln",
+            "es kaputt machen"
+          ],
+          "loesung": "abwechselnd spielen"
+        },
+        {
+          "frage": "Ein Kind spielt allein und ist traurig. Was kannst du tun?",
+          "optionen": [
+            "Es fragen, ob es mitspielen möchte.",
+            "Es auslachen.",
+            "Nichts machen."
+          ],
+          "loesung": "Es fragen, ob es mitspielen möchte."
+        },
+        {
+          "frage": "Was hilft nach einem Streit?",
+          "optionen": [
+            "miteinander reden und sich vertragen",
+            "nie wieder miteinander reden",
+            "schreien"
+          ],
+          "loesung": "miteinander reden und sich vertragen"
+        },
+        {
+          "frage": "Wer kann helfen, wenn ihr einen Streit nicht allein lösen könnt?",
+          "optionen": [
+            "die Lehrerin oder eine Betreuerin",
+            "niemand",
+            "ein fremder Mensch auf der Straße"
+          ],
+          "loesung": "die Lehrerin oder eine Betreuerin"
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Familie",
+      "beschreibung": "Wer gehört zu meiner Familie?",
+      "beispiel": "Oma ist die Mutter von Mama oder Papa.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Familien sind verschieden: groß oder klein, mit einem oder zwei Eltern, mit Geschwistern oder ohne, mit Oma und Opa. In einer Familie kümmert man sich umeinander.",
+      "blattAufgabe": "Male deine Familie.",
+      "aufgaben": [
+        {
+          "frage": "Wer ist die Mutter von Mama oder Papa?",
+          "optionen": [
+            "👵 die Oma",
+            "👧 die Schwester",
+            "👩 die Tante"
+          ],
+          "loesung": "👵 die Oma"
+        },
+        {
+          "frage": "Wer ist der Vater von Mama oder Papa?",
+          "optionen": [
+            "👴 der Opa",
+            "👦 der Bruder",
+            "👨 der Onkel"
+          ],
+          "loesung": "👴 der Opa"
+        },
+        {
+          "frage": "Wie heißt das Kind von deinen Eltern, wenn es ein Junge ist?",
+          "optionen": [
+            "der Bruder",
+            "der Opa",
+            "der Onkel"
+          ],
+          "loesung": "der Bruder"
+        },
+        {
+          "frage": "Wie heißt die Schwester von Mama oder Papa?",
+          "optionen": [
+            "die Tante",
+            "die Oma",
+            "die Cousine"
+          ],
+          "loesung": "die Tante"
+        },
+        {
+          "frage": "Sind alle Familien gleich?",
+          "optionen": [
+            "Nein, Familien sind ganz verschieden.",
+            "Ja, alle sind gleich.",
+            "Es gibt nur eine Familie."
+          ],
+          "loesung": "Nein, Familien sind ganz verschieden."
+        },
+        {
+          "frage": "Wie kannst du zu Hause helfen?",
+          "optionen": [
+            "den Tisch decken",
+            "alles liegen lassen",
+            "die Tür knallen"
+          ],
+          "loesung": "den Tisch decken"
+        },
+        {
+          "frage": "Wie heißt das Baby von deinem Onkel oder deiner Tante für dich?",
+          "optionen": [
+            "Cousin oder Cousine",
+            "Opa",
+            "Bruder"
+          ],
+          "loesung": "Cousin oder Cousine"
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Gemischt",
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 6,
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz."
+    }
+  ]
+}

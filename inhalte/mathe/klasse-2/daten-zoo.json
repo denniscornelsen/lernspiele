@@ -1,0 +1,111 @@
+{
+  "klasse": 2,
+  "proRunde": 8,
+  "tiere": [
+    "Affen",
+    "Löwen",
+    "Elefanten",
+    "Giraffen",
+    "Pinguine",
+    "Zebras",
+    "Robben"
+  ],
+  "diagrammAnzahl": 5,
+  "diagramm": {
+    "max": 20,
+    "linie": 1,
+    "zahl": 2,
+    "faktor": 1,
+    "bis": 20,
+    "fragen": [
+      0,
+      1,
+      2
+    ]
+  },
+  "strichliste": [
+    6,
+    30
+  ],
+  "farben": {
+    "rot": "#e53935",
+    "blau": "#1e88e5",
+    "grün": "#43a047",
+    "gelb": "#fdd835"
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Strichlisten",
+      "art": "strichliste",
+      "beschreibung": "Zählen in Fünferbündeln",
+      "beispiel": "13: zwei Fünferbündel und 3 Striche",
+      "tipp": "Ein Bündel mit Querstrich ist 5. Zähle erst die Bündel in Fünferschritten, dann die einzelnen Striche.",
+      "regel": "Bei einer Strichliste ist jedes Bündel mit Querstrich 5. Zähle in Fünferschritten.",
+      "blattText": "Welche Zahl zeigt die Strichliste?"
+    },
+    {
+      "nummer": 2,
+      "name": "Diagramme lesen",
+      "art": "diagramm",
+      "beschreibung": "Lieblingstiere der Klasse 2b",
+      "beispiel": "",
+      "tipp": "Fahre mit dem Finger von der Säule waagerecht nach links zur Zahl. Eine Linie ohne Zahl liegt genau dazwischen.",
+      "regel": "Säulendiagramm: Lies die Höhe jeder Säule an der Achse links ab. Für „wie viele mehr“ rechnest du minus.",
+      "blattText": "Lies das Diagramm ab."
+    },
+    {
+      "nummer": 3,
+      "name": "Wahrscheinlich?",
+      "art": "wahrscheinlichkeit",
+      "beschreibung": "sicher, möglich oder unmöglich",
+      "beispiel": "",
+      "tipp": "Welche Kugeln liegen im Säckchen? Gibt es die Farbe gar nicht: unmöglich. Gibt es nur diese Farbe: sicher.",
+      "regel": "sicher: Es passiert auf jeden Fall · möglich: Es kann passieren · unmöglich: Es kann nicht passieren"
+    },
+    {
+      "nummer": 4,
+      "name": "Kombinieren",
+      "art": "kombinieren",
+      "beschreibung": "Wie viele Möglichkeiten gibt es?",
+      "beispiel": "2 T-Shirts und 2 Hosen: 4 Möglichkeiten",
+      "tipp": "Male alle Möglichkeiten auf. Zähle dann.",
+      "regel": "Probiere geschickt: Nimm das erste T-Shirt mit jeder Hose, dann das zweite T-Shirt mit jeder Hose.",
+      "blattSpalten": 1
+    }
+  ],
+  "kombinieren": [
+    {
+      "text": "Mia hat {a} T-Shirts und 2 Hosen. Wie viele verschiedene Kombinationen kann sie anziehen?",
+      "a": [
+        2,
+        3
+      ],
+      "rechnung": "a*2"
+    },
+    {
+      "text": "Es gibt {a} Eissorten. Man darf eine Kugel in einer Waffel oder in einem Becher nehmen. Wie viele Möglichkeiten gibt es?",
+      "a": [
+        2,
+        3
+      ],
+      "rechnung": "a*2"
+    },
+    {
+      "text": "Tom hat 2 Mützen und {a} Schals. Wie viele verschiedene Paare aus Mütze und Schal kann er bilden?",
+      "a": [
+        2,
+        3
+      ],
+      "rechnung": "a*2"
+    },
+    {
+      "text": "Zum Frühstück gibt es 2 Brotsorten und 2 Aufstriche. Wie viele verschiedene Brote kann man machen?",
+      "rechnung": "2*2"
+    },
+    {
+      "text": "Aus den Ziffern 1 und 2 sollen zweistellige Zahlen gelegt werden. Jede Ziffer darf nur einmal vorkommen. Wie viele Zahlen gibt es?",
+      "rechnung": "2*1"
+    }
+  ]
+}

@@ -40,6 +40,15 @@
     return s + "</svg>";
   }
 
+  // Einfaches Strichmännchen für Verkehrszeichen (x, y = Kopf)
+  function mensch(x, y, farbe, g) {
+    const k = function (n) { return (n * g).toFixed(1); };
+    return '<g stroke="' + farbe + '" stroke-width="' + k(6) + '" stroke-linecap="round" fill="none">' +
+      '<circle cx="' + x + '" cy="' + y + '" r="' + k(6) + '" fill="' + farbe + '" stroke="none"/>' +
+      '<path d="M' + x + " " + (y + 9 * g) + " L" + x + " " + (y + 30 * g) + " M" + (x - 10 * g) + " " + (y + 18 * g) + " L" + (x + 10 * g) + " " + (y + 18 * g) +
+      " M" + x + " " + (y + 30 * g) + " L" + (x - 8 * g) + " " + (y + 46 * g) + " M" + x + " " + (y + 30 * g) + " L" + (x + 8 * g) + " " + (y + 46 * g) + '"/></g>';
+  }
+
   function zeichenSvg(id) {
     let s = '<svg viewBox="0 0 120 120" width="120" role="img" aria-label="Verkehrszeichen">';
     if (id === "stopp") {
@@ -52,6 +61,21 @@
       s += '<rect x="4" y="34" width="112" height="52" fill="#1565c0" rx="4"/><path d="M18 60 L84 60 M72 46 L96 60 L72 74 Z" stroke="#fff" stroke-width="10" fill="#fff"/>';
     } else if (id === "einfahrt-verboten") {
       s += '<circle cx="60" cy="60" r="54" fill="#d32f2f"/><rect x="20" y="51" width="80" height="18" fill="#fff"/>';
+    } else if (id === "fussgaengerueberweg") {
+      // Zebrastreifen: blaues Quadrat, weißes Dreieck, Mensch auf Streifen
+      s += '<rect x="6" y="6" width="108" height="108" rx="6" fill="#1565c0"/><polygon points="60,16 106,98 14,98" fill="#fff"/>' +
+        '<path d="M30 92 H90" stroke="#263238" stroke-width="5" stroke-dasharray="8 6"/>' + mensch(60, 50, "#263238", 1);
+    } else if (id === "gehweg") {
+      s += '<circle cx="60" cy="60" r="54" fill="#1565c0" stroke="#fff" stroke-width="4"/>' + mensch(48, 30, "#fff", 1.1) + mensch(76, 48, "#fff", 0.75);
+    } else if (id === "radweg") {
+      s += '<circle cx="60" cy="60" r="54" fill="#1565c0" stroke="#fff" stroke-width="4"/>' +
+        '<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><circle cx="36" cy="72" r="14"/><circle cx="84" cy="72" r="14"/>' +
+        '<path d="M36 72 L52 48 L74 48 L84 72 M52 48 L62 72 L74 48 M48 40 H58 M74 48 L72 38 H80"/></g>';
+    } else if (id === "achtung-kinder") {
+      s += '<polygon points="60,6 116,108 4,108" fill="#fff" stroke="#d32f2f" stroke-width="10" stroke-linejoin="round"/>' + mensch(48, 46, "#263238", 0.8) + mensch(72, 52, "#263238", 0.65);
+    } else if (id === "spielstrasse") {
+      s += '<rect x="4" y="16" width="112" height="88" rx="6" fill="#1565c0"/><rect x="10" y="22" width="100" height="76" rx="4" fill="none" stroke="#fff" stroke-width="2"/>' +
+        mensch(36, 34, "#fff", 0.8) + '<circle cx="62" cy="82" r="7" fill="#fff"/><path d="M76 72 H104 L100 62 H82 Z" fill="#fff"/><circle cx="84" cy="76" r="4" fill="#fff"/><circle cx="98" cy="76" r="4" fill="#fff"/>';
     } else {
       s += '<circle cx="60" cy="60" r="50" fill="#fff" stroke="#d32f2f" stroke-width="12"/>';
     }

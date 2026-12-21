@@ -1,0 +1,262 @@
+{
+  "klasse": 2,
+  "proRunde": 8,
+  "orte": [
+    "Schule",
+    "Kirche",
+    "Bahnhof",
+    "Park",
+    "Bäckerei",
+    "Spielplatz",
+    "Schwimmbad",
+    "Bücherei"
+  ],
+  "zeichen": {
+    "fussgaengerueberweg": "Zebrastreifen: Hier dürfen Fußgänger über die Straße",
+    "gehweg": "Gehweg: Hier gehen Fußgänger",
+    "radweg": "Radweg: Hier fahren Fahrräder",
+    "stopp": "Stopp: Anhalten!",
+    "achtung-kinder": "Achtung, Kinder!",
+    "vorfahrt-achten": "Vorfahrt gewähren",
+    "einfahrt-verboten": "Einfahrt verboten",
+    "spielstrasse": "Spielstraße: Hier dürfen Kinder spielen, Autos fahren ganz langsam"
+  },
+  "muell": {
+    "🟡 Gelbe Tonne": [
+      "🥤 ein leerer Joghurtbecher",
+      "eine leere Konservendose",
+      "eine Chipstüte",
+      "eine Plastikflasche ohne Pfand"
+    ],
+    "🔵 Papiertonne": [
+      "📰 eine alte Zeitung",
+      "📦 ein Pappkarton",
+      "ein altes Malheft"
+    ],
+    "🟤 Biotonne": [
+      "🍌 eine Bananenschale",
+      "🍎 ein Apfelrest",
+      "🥚 Eierschalen",
+      "🥔 Kartoffelschalen"
+    ],
+    "⚫ Restmüll": [
+      "eine benutzte Windel",
+      "ein kaputter Buntstift",
+      "Staub vom Fegen"
+    ],
+    "🟢 Glascontainer": [
+      "ein leeres Gurkenglas",
+      "ein leeres Marmeladenglas",
+      "eine leere Saftflasche aus Glas"
+    ]
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Sicher unterwegs",
+      "beschreibung": "Schulweg, Ampel und Fahrrad",
+      "beispiel": "Mit Helm aufs Fahrrad",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Am Bordstein stehen bleiben · links, rechts, links schauen · nie zwischen parkenden Autos über die Straße · beim Radfahren immer einen Helm tragen.",
+      "blattAufgabe": "Beschreibe deinen Schulweg in zwei Sätzen. Wo ist eine gefährliche Stelle?",
+      "aufgaben": [
+        {
+          "frage": "Was bedeutet das grüne Männchen an der Ampel?",
+          "optionen": [
+            "Ich darf gehen.",
+            "Ich muss stehen.",
+            "Ich muss rennen."
+          ],
+          "loesung": "Ich darf gehen."
+        },
+        {
+          "frage": "Was machst du, wenn die Ampel beim Gehen auf Rot springt?",
+          "optionen": [
+            "zügig weitergehen bis zur anderen Seite",
+            "stehen bleiben mitten auf der Straße",
+            "umdrehen und zurückrennen"
+          ],
+          "loesung": "zügig weitergehen bis zur anderen Seite"
+        },
+        {
+          "frage": "Warum ist es zwischen parkenden Autos gefährlich?",
+          "optionen": [
+            "Autofahrer können mich nicht sehen.",
+            "Dort ist es zu warm.",
+            "Dort gibt es keine Luft."
+          ],
+          "loesung": "Autofahrer können mich nicht sehen."
+        },
+        {
+          "frage": "Was gehört an ein verkehrssicheres Fahrrad?",
+          "optionen": [
+            "Licht, Klingel und Bremsen",
+            "ein Radio",
+            "ein Kissen"
+          ],
+          "loesung": "Licht, Klingel und Bremsen",
+          "bild": "🚲"
+        },
+        {
+          "frage": "Was trägst du beim Fahrradfahren auf dem Kopf?",
+          "optionen": [
+            "einen Helm",
+            "eine Mütze",
+            "einen Hut"
+          ],
+          "loesung": "einen Helm",
+          "bild": "⛑️"
+        },
+        {
+          "frage": "Auf welcher Seite der Straße fahren Autos in Deutschland?",
+          "optionen": [
+            "rechts",
+            "links",
+            "in der Mitte"
+          ],
+          "loesung": "rechts"
+        },
+        {
+          "frage": "Was zeigt dir ein Schulweg-Plan?",
+          "optionen": [
+            "den sichersten Weg zur Schule",
+            "das Mittagessen",
+            "die Hausaufgaben"
+          ],
+          "loesung": "den sichersten Weg zur Schule"
+        },
+        {
+          "frage": "Was hörst du, wenn ein Krankenwagen kommt?",
+          "optionen": [
+            "ein Martinshorn: Tatü-tata",
+            "eine Klingel",
+            "Musik"
+          ],
+          "loesung": "ein Martinshorn: Tatü-tata"
+        },
+        {
+          "frage": "Was machst du, wenn ein Krankenwagen mit Blaulicht kommt?",
+          "optionen": [
+            "am Rand stehen bleiben und Platz machen",
+            "schnell über die Straße laufen",
+            "hinterherrennen"
+          ],
+          "loesung": "am Rand stehen bleiben und Platz machen"
+        }
+      ],
+      "art": "quiz"
+    },
+    {
+      "nummer": 2,
+      "name": "Verkehrszeichen",
+      "beschreibung": "Was bedeutet das Schild?",
+      "beispiel": "Spielstraße",
+      "tipp": "Achte auf Form und Farbe: Rote Kreise verbieten etwas, blaue Schilder zeigen, was erlaubt ist, Dreiecke warnen.",
+      "regel": "Blaue Schilder: Gebote und Hinweise · rote Kreise: Verbote · rote Dreiecke: Warnung · rotes Achteck: Stopp",
+      "art": "zeichen"
+    },
+    {
+      "nummer": 3,
+      "name": "Pläne lesen",
+      "beschreibung": "Oben, unten, links, rechts",
+      "beispiel": "Auf dem Plan ist Norden oben.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Ein Plan zeigt alles von oben. Die Legende erklärt die Zeichen. Wasser ist blau, Wiesen und Parks sind grün.",
+      "blattAufgabe": "Zeichne einen Plan von deinem Zimmer von oben.",
+      "aufgaben": [
+        {
+          "frage": "Wo ist auf einem Plan oben?",
+          "optionen": [
+            "Norden",
+            "Süden",
+            "immer da, wo ich stehe"
+          ],
+          "loesung": "Norden"
+        },
+        {
+          "frage": "Wie sieht man die Dinge auf einem Plan?",
+          "optionen": [
+            "von oben, wie ein Vogel",
+            "von unten",
+            "von der Seite"
+          ],
+          "loesung": "von oben, wie ein Vogel"
+        },
+        {
+          "frage": "Was zeigt eine Legende auf einer Karte?",
+          "optionen": [
+            "was die Zeichen bedeuten",
+            "wie spät es ist",
+            "wer die Karte gemalt hat"
+          ],
+          "loesung": "was die Zeichen bedeuten"
+        },
+        {
+          "frage": "Wie sind Straßen auf einem Plan oft gemalt?",
+          "optionen": [
+            "grau oder weiß",
+            "blau",
+            "grün"
+          ],
+          "loesung": "grau oder weiß"
+        },
+        {
+          "frage": "Welche Himmelsrichtung ist auf einem Plan unten?",
+          "optionen": [
+            "Süden",
+            "Norden",
+            "Osten"
+          ],
+          "loesung": "Süden"
+        },
+        {
+          "frage": "Was ist auf einem Plan meist blau?",
+          "optionen": [
+            "Wasser, zum Beispiel ein Fluss",
+            "Straßen",
+            "Häuser"
+          ],
+          "loesung": "Wasser, zum Beispiel ein Fluss"
+        },
+        {
+          "frage": "Was ist auf einem Plan meist grün?",
+          "optionen": [
+            "Parks, Wiesen und Wälder",
+            "Flüsse",
+            "Autos"
+          ],
+          "loesung": "Parks, Wiesen und Wälder"
+        },
+        {
+          "frage": "Was brauchst du, um einen Weg zu beschreiben?",
+          "optionen": [
+            "Wörter wie links, rechts, geradeaus",
+            "nur Zahlen",
+            "Farben"
+          ],
+          "loesung": "Wörter wie links, rechts, geradeaus"
+        }
+      ],
+      "art": "quiz"
+    },
+    {
+      "nummer": 4,
+      "name": "Müll trennen",
+      "beschreibung": "Wohin gehört der Müll?",
+      "beispiel": "Gurkenglas → Glascontainer",
+      "tipp": "Verpackungen aus Plastik und Metall: Gelbe Tonne. Papier: Papiertonne. Essensreste: Biotonne. Gläser: Glascontainer.",
+      "regel": "Gelbe Tonne: Verpackungen aus Plastik und Metall · Papiertonne: Papier, Pappe · Biotonne: Obst- und Gemüsereste · Glascontainer: Gläser · Restmüll: alles andere",
+      "art": "muell"
+    },
+    {
+      "nummer": 5,
+      "name": "Gemischt",
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 8,
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "art": "quiz"
+    }
+  ]
+}

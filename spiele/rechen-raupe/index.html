@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rechen-Raupe · Knobelkiste</title>
+  <link rel="icon" href="../../gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../gemeinsam/stil.css">
+  <link rel="stylesheet" href="../../gemeinsam/runde.css">
+  <style>
+    .wiese { background: linear-gradient(#e8f5e9, #c8e6c9); border-radius: 14px; padding: 6px 10px; margin-bottom: 12px; }
+    .wiese svg { display: block; width: 100%; height: auto; }
+    #r-inhalt .r-frage strong { font-size: 1.7rem; }
+  </style>
+</head>
+<body>
+  <main class="seite" id="spiel"></main>
+  <script src="../../gemeinsam/app.js"></script>
+  <script src="../../gemeinsam/runde.js"></script>
+  <script src="raupe.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const K = window.Knobelkiste;
+
+      // Mit jeder gelösten Aufgabe wächst die Raupe um ein Stück und kommt dem Apfel näher
+      function raupe(geloest, gesamt) {
+        const farben = ["#7cb342", "#9ccc65"];
+        let teile = "";
+        for (let i = 0; i < geloest; i++) {
+          const x = 40 + i * 34;
+          teile += '<circle cx="' + x + '" cy="' + (52 + (i % 2) * 4) + '" r="18" fill="' + farben[i % 2] + '" stroke="#33691e" stroke-width="2.5"/>';
+        }
+        const kx = 40 + geloest * 34;
+        const kopf = '<g><circle cx="' + kx + '" cy="48" r="22" fill="#ef5350" stroke="#b71c1c" stroke-width="2.5"/>' +
+          '<circle cx="' + (kx + 7) + '" cy="42" r="5" fill="#fff"/><circle cx="' + (kx + 8) + '" cy="42" r="2.5" fill="#263238"/>' +
+          '<path d="M' + (kx + 4) + ' 56 Q' + (kx + 11) + ' 61 ' + (kx + 16) + ' 54" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round"/>' +
+          '<path d="M' + (kx - 4) + ' 28 L' + (kx - 10) + ' 12 M' + (kx + 8) + ' 28 L' + (kx + 12) + ' 12" stroke="#263238" stroke-width="2.5" stroke-linecap="round"/>' +
+          '<circle cx="' + (kx - 10) + '" cy="11" r="3.5" fill="#263238"/><circle cx="' + (kx + 12) + '" cy="11" r="3.5" fill="#263238"/></g>';
+        const ax = 40 + gesamt * 34 + 40;
+        const apfel = '<circle cx="' + ax + '" cy="50" r="20" fill="#e53935" stroke="#8e0000" stroke-width="2"/><path d="M' + ax + ' 30 Q' + (ax + 2) + ' 22 ' + (ax + 8) + ' 18" stroke="#5d4037" stroke-width="3" fill="none"/>' +
+          '<ellipse cx="' + (ax + 12) + '" cy="24" rx="8" ry="4" fill="#66bb6a"/>';
+        return '<svg viewBox="0 0 ' + (ax + 40) + ' 80" role="img" aria-label="Raupe: ' + geloest + " von " + gesamt + ' Aufgaben">' +
+          '<path d="M0 74 H' + (ax + 40) + '" stroke="#81c784" stroke-width="6"/>' + teile + kopf + apfel + "</svg>";
+      }
+
+      K.starteSpiel({
+        spielId: "rechen-raupe",
+        titel: "Rechen-Raupe",
+        fach: "mathe",
+        datei: "rechen-raupe.json",
+        vorlesen: true,
+        anleitung: "Die kleine Raupe hat Hunger! Mit jeder richtigen Aufgabe wächst sie und kriecht zum Apfel. Wähle ein Blatt:",
+        stufenWort: "Blatt",
+        stufen: function (d) { return d.stufen; },
+        aufgabenFuer: function (stufe, d, anzahl) { return window.Raupe.aufgaben(stufe, d, anzahl); },
+        deko: function (el) {
+          return function (z) {
+            if (!z) { el.innerHTML = ""; return; }
+            el.innerHTML = '<div class="wiese">' + raupe(z.geloest, z.aufgaben.length) + "</div>";
+          };
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

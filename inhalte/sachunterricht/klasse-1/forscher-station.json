@@ -1,0 +1,388 @@
+{
+  "klasse": 1,
+  "proRunde": 6,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Meine Sinne",
+      "beschreibung": "Sehen, hören, riechen, schmecken, fühlen",
+      "beispiel": "Mit den Ohren höre ich.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Ich habe fünf Sinne: Mit den Augen sehe ich. Mit den Ohren höre ich. Mit der Nase rieche ich. Mit der Zunge schmecke ich. Mit der Haut fühle ich.",
+      "blattAufgabe": "Male ein Gesicht und zeichne Augen, Ohren, Nase und Mund ein.",
+      "aufgaben": [
+        {
+          "frage": "Womit siehst du?",
+          "optionen": [
+            "👁️ mit den Augen",
+            "👂 mit den Ohren",
+            "👃 mit der Nase"
+          ],
+          "loesung": "👁️ mit den Augen",
+          "bild": "🌈"
+        },
+        {
+          "frage": "Womit hörst du?",
+          "optionen": [
+            "👂 mit den Ohren",
+            "👁️ mit den Augen",
+            "✋ mit der Hand"
+          ],
+          "loesung": "👂 mit den Ohren",
+          "bild": "🔔"
+        },
+        {
+          "frage": "Womit riechst du an einer Blume?",
+          "optionen": [
+            "👃 mit der Nase",
+            "👂 mit den Ohren",
+            "🦶 mit dem Fuß"
+          ],
+          "loesung": "👃 mit der Nase",
+          "bild": "🌸"
+        },
+        {
+          "frage": "Womit schmeckst du, ob etwas süß ist?",
+          "optionen": [
+            "👅 mit der Zunge",
+            "👁️ mit den Augen",
+            "👂 mit den Ohren"
+          ],
+          "loesung": "👅 mit der Zunge",
+          "bild": "🍭"
+        },
+        {
+          "frage": "Womit fühlst du, ob etwas weich ist?",
+          "optionen": [
+            "✋ mit der Haut",
+            "👂 mit den Ohren",
+            "👃 mit der Nase"
+          ],
+          "loesung": "✋ mit der Haut",
+          "bild": "🧸"
+        },
+        {
+          "frage": "Wie schmeckt eine Zitrone?",
+          "optionen": [
+            "sauer",
+            "süß",
+            "salzig"
+          ],
+          "loesung": "sauer",
+          "bild": "🍋"
+        },
+        {
+          "frage": "Wie schmeckt Honig?",
+          "optionen": [
+            "süß",
+            "sauer",
+            "bitter"
+          ],
+          "loesung": "süß",
+          "bild": "🍯"
+        },
+        {
+          "frage": "Was hörst du, wenn es gewittert?",
+          "optionen": [
+            "den Donner",
+            "den Regenbogen",
+            "die Sonne"
+          ],
+          "loesung": "den Donner",
+          "bild": "⛈️"
+        },
+        {
+          "frage": "Wie viele Sinne hast du?",
+          "optionen": [
+            "5",
+            "2",
+            "10"
+          ],
+          "loesung": "5"
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Gesund und stark",
+      "beschreibung": "Essen, trinken, Zähne putzen",
+      "beispiel": "Obst und Gemüse machen stark.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Gesund ist: viel Wasser trinken, Obst und Gemüse essen, sich bewegen und genug schlafen. Zähne putze ich morgens und abends.",
+      "blattAufgabe": "Male dein Lieblingsobst.",
+      "aufgaben": [
+        {
+          "frage": "Was ist ein gesunder Durstlöscher?",
+          "optionen": [
+            "💧 Wasser",
+            "🥤 Limo",
+            "🍫 Kakao mit viel Zucker"
+          ],
+          "loesung": "💧 Wasser"
+        },
+        {
+          "frage": "Was ist gesund für die Pause?",
+          "optionen": [
+            "🍎 ein Apfel",
+            "🍬 Bonbons",
+            "🍟 Pommes"
+          ],
+          "loesung": "🍎 ein Apfel"
+        },
+        {
+          "frage": "Wann putzt du deine Zähne?",
+          "optionen": [
+            "morgens und abends",
+            "nur am Sonntag",
+            "nie"
+          ],
+          "loesung": "morgens und abends"
+        },
+        {
+          "frage": "Was ist Gemüse?",
+          "optionen": [
+            "🥕 die Möhre",
+            "🍌 die Banane",
+            "🍰 der Kuchen"
+          ],
+          "loesung": "🥕 die Möhre"
+        },
+        {
+          "frage": "Was ist Obst?",
+          "optionen": [
+            "🍐 die Birne",
+            "🥒 die Gurke",
+            "🧀 der Käse"
+          ],
+          "loesung": "🍐 die Birne"
+        },
+        {
+          "frage": "Was ist schlecht für die Zähne?",
+          "optionen": [
+            "🍭 viele Süßigkeiten",
+            "🥕 Möhren",
+            "💧 Wasser"
+          ],
+          "loesung": "🍭 viele Süßigkeiten"
+        },
+        {
+          "frage": "Was machst du vor dem Essen?",
+          "optionen": [
+            "🧼 Hände waschen",
+            "schlafen gehen",
+            "Zähne putzen"
+          ],
+          "loesung": "🧼 Hände waschen"
+        },
+        {
+          "frage": "Was hilft deinem Körper, stark zu werden?",
+          "optionen": [
+            "⚽ viel Bewegung",
+            "den ganzen Tag liegen",
+            "nur fernsehen"
+          ],
+          "loesung": "⚽ viel Bewegung"
+        },
+        {
+          "frage": "Wann gehst du am besten schlafen?",
+          "optionen": [
+            "früh am Abend",
+            "ganz spät in der Nacht",
+            "gar nicht"
+          ],
+          "loesung": "früh am Abend"
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Tiere um uns",
+      "beschreibung": "Haustiere und Tiere im Garten",
+      "beispiel": "Die Katze ist ein Haustier.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Haustiere wie Hund, Katze und Hase brauchen Futter, Wasser und Pflege. Im Garten leben Igel, Vögel, Käfer und Schnecken.",
+      "blattAufgabe": "Welches Tier hättest du gern? Male es.",
+      "aufgaben": [
+        {
+          "frage": "Welches Tier ist ein Haustier?",
+          "optionen": [
+            "🐱 die Katze",
+            "🦁 der Löwe",
+            "🐘 der Elefant"
+          ],
+          "loesung": "🐱 die Katze"
+        },
+        {
+          "frage": "Was braucht ein Haustier jeden Tag?",
+          "optionen": [
+            "Futter und Wasser",
+            "Spielzeugautos",
+            "Schokolade"
+          ],
+          "loesung": "Futter und Wasser"
+        },
+        {
+          "frage": "Welches Tier legt Eier?",
+          "optionen": [
+            "🐔 das Huhn",
+            "🐶 der Hund",
+            "🐱 die Katze"
+          ],
+          "loesung": "🐔 das Huhn"
+        },
+        {
+          "frage": "Welches Tier macht Honig?",
+          "optionen": [
+            "🐝 die Biene",
+            "🐌 die Schnecke",
+            "🐞 der Marienkäfer"
+          ],
+          "loesung": "🐝 die Biene"
+        },
+        {
+          "frage": "Welches Tier trägt sein Haus auf dem Rücken?",
+          "optionen": [
+            "🐌 die Schnecke",
+            "🐦 der Vogel",
+            "🐭 die Maus"
+          ],
+          "loesung": "🐌 die Schnecke"
+        },
+        {
+          "frage": "Was wird aus einer Raupe?",
+          "optionen": [
+            "🦋 ein Schmetterling",
+            "🐦 ein Vogel",
+            "🐸 ein Frosch"
+          ],
+          "loesung": "🦋 ein Schmetterling",
+          "bild": "🐛"
+        },
+        {
+          "frage": "Welches Tier hat Stacheln?",
+          "optionen": [
+            "🦔 der Igel",
+            "🐰 der Hase",
+            "🐟 der Fisch"
+          ],
+          "loesung": "🦔 der Igel"
+        },
+        {
+          "frage": "Wo wohnt ein Fisch?",
+          "optionen": [
+            "im Wasser",
+            "im Baum",
+            "in der Erde"
+          ],
+          "loesung": "im Wasser",
+          "bild": "🐟"
+        },
+        {
+          "frage": "Wie heißt das Kind von der Katze?",
+          "optionen": [
+            "das Kätzchen",
+            "das Fohlen",
+            "das Kalb"
+          ],
+          "loesung": "das Kätzchen",
+          "bild": "🐱"
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Pflanzen",
+      "beschreibung": "Was eine Pflanze braucht",
+      "beispiel": "Pflanzen brauchen Wasser und Licht.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Pflanzen brauchen Wasser, Licht, Luft und Erde. Eine Pflanze hat Wurzeln, einen Stängel, Blätter und oft eine Blüte.",
+      "blattAufgabe": "Male eine Blume und schreibe dazu: Wurzel, Stängel, Blatt, Blüte.",
+      "aufgaben": [
+        {
+          "frage": "Was braucht eine Pflanze zum Wachsen?",
+          "optionen": [
+            "💧 Wasser und ☀️ Licht",
+            "🍫 Schokolade",
+            "🧸 Spielzeug"
+          ],
+          "loesung": "💧 Wasser und ☀️ Licht",
+          "bild": "🌱"
+        },
+        {
+          "frage": "Was ist unten in der Erde?",
+          "optionen": [
+            "die Wurzel",
+            "die Blüte",
+            "das Blatt"
+          ],
+          "loesung": "die Wurzel",
+          "bild": "🌷"
+        },
+        {
+          "frage": "Was wächst an einem Apfelbaum?",
+          "optionen": [
+            "🍎 Äpfel",
+            "🍌 Bananen",
+            "🥕 Möhren"
+          ],
+          "loesung": "🍎 Äpfel"
+        },
+        {
+          "frage": "Was wird aus einem Samen?",
+          "optionen": [
+            "🌱 eine neue Pflanze",
+            "🪨 ein Stein",
+            "🐦 ein Vogel"
+          ],
+          "loesung": "🌱 eine neue Pflanze"
+        },
+        {
+          "frage": "Wann blühen viele Blumen?",
+          "optionen": [
+            "🌷 im Frühling",
+            "❄️ im Winter",
+            "nie"
+          ],
+          "loesung": "🌷 im Frühling"
+        },
+        {
+          "frage": "Welche Farbe haben die meisten Blätter?",
+          "optionen": [
+            "grün",
+            "blau",
+            "schwarz"
+          ],
+          "loesung": "grün",
+          "bild": "🍃"
+        },
+        {
+          "frage": "Was passiert mit einer Pflanze ohne Wasser?",
+          "optionen": [
+            "Sie wird welk.",
+            "Sie wird größer.",
+            "Sie singt."
+          ],
+          "loesung": "Sie wird welk."
+        },
+        {
+          "frage": "Welcher Baum hat Nadeln?",
+          "optionen": [
+            "🎄 die Tanne",
+            "🌳 die Eiche",
+            "🌴 die Palme"
+          ],
+          "loesung": "🎄 die Tanne"
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Gemischt",
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 8,
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "klasse": 2,
+  "proRunde": 8,
+  "formen": {
+    "kreis": {
+      "name": "Kreis",
+      "mehrzahl": "Kreise",
+      "merkmal": "Das ist ein Kreis. Er ist rund und hat keine Ecken."
+    },
+    "dreieck": {
+      "name": "Dreieck",
+      "mehrzahl": "Dreiecke",
+      "merkmal": "Das ist ein Dreieck. Es hat 3 Ecken und 3 Seiten."
+    },
+    "quadrat": {
+      "name": "Quadrat",
+      "mehrzahl": "Quadrate",
+      "merkmal": "Das ist ein Quadrat. Es hat 4 Ecken und 4 gleich lange Seiten."
+    },
+    "rechteck": {
+      "name": "Rechteck",
+      "mehrzahl": "Rechtecke",
+      "merkmal": "Das ist ein Rechteck. Es hat 4 Ecken. Gegenüberliegende Seiten sind gleich lang."
+    }
+  },
+  "koerper": {
+    "wuerfel": {
+      "name": "Würfel",
+      "ecken": 8,
+      "flaechen": 6
+    },
+    "quader": {
+      "name": "Quader",
+      "ecken": 8,
+      "flaechen": 6
+    },
+    "pyramide": {
+      "name": "Pyramide",
+      "ecken": 5,
+      "flaechen": 5
+    },
+    "zylinder": {
+      "name": "Zylinder"
+    },
+    "kegel": {
+      "name": "Kegel"
+    },
+    "kugel": {
+      "name": "Kugel"
+    }
+  },
+  "musterArten": [
+    "AAB",
+    "ABC",
+    "ABB",
+    "AABB",
+    "ABAC"
+  ],
+  "zaehlenBis": 7,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Formen",
+      "art": "flaechenform",
+      "beschreibung": "Kreis, Dreieck, Quadrat, Rechteck",
+      "beispiel": "",
+      "tipp": "Zähle die Ecken und vergleiche die Seiten. Sind alle vier Seiten gleich lang, ist es ein Quadrat.",
+      "regel": "Kreis: keine Ecken · Dreieck: 3 Ecken · Rechteck: 4 Ecken, gegenüberliegende Seiten gleich lang · Quadrat: ein Rechteck mit 4 gleich langen Seiten",
+      "blattText": "Wie heißt die Form? Kreuze an."
+    },
+    {
+      "nummer": 2,
+      "name": "Muster",
+      "art": "muster",
+      "beschreibung": "Schwierigere Muster fortsetzen",
+      "beispiel": "⭐ ⭐ 🔺 ⭐ ⭐ 🔺 ?",
+      "tipp": "Suche den Teil, der sich wiederholt. Zähle, wie lang er ist.",
+      "regel": "Ein Muster wiederholt sich. Finde den Teil, der sich wiederholt, und setze ihn fort.",
+      "blattText": "Setze das Muster fort."
+    },
+    {
+      "nummer": 3,
+      "name": "Körper",
+      "art": "koerper",
+      "beschreibung": "Körper erkennen, Ecken und Flächen zählen",
+      "beispiel": "Ein Würfel hat 8 Ecken.",
+      "tipp": "Zähle in Ruhe. Die gestrichelten Linien sind hinten versteckt, ihre Ecken zählen auch.",
+      "regel": "Würfel und Quader: 8 Ecken, 6 Flächen · Pyramide: 5 Ecken · Kugel, Zylinder und Kegel rollen.",
+      "blattText": "Schau dir die Körper an und beantworte die Fragen."
+    },
+    {
+      "nummer": 4,
+      "name": "Kästchen zählen",
+      "art": "flaeche",
+      "beschreibung": "Wie groß ist die Fläche?",
+      "beispiel": "",
+      "tipp": "Zähle die Kästchen Reihe für Reihe.",
+      "regel": "Die Größe einer Fläche misst du mit Kästchen. Zähle Reihe für Reihe.",
+      "blattText": "Wie viele Kästchen groß ist die Fläche?"
+    },
+    {
+      "nummer": 5,
+      "name": "Symmetrie",
+      "art": "symmetrie",
+      "beschreibung": "Passen beide Hälften zusammen?",
+      "beispiel": "",
+      "tipp": "Vergleiche jedes Kästchen links mit seinem Spiegelbild rechts.",
+      "regel": "Achsensymmetrisch: Faltet man an der Achse, liegen beide Hälften genau aufeinander.",
+      "blattText": "Ist die Figur achsensymmetrisch? Kreuze an."
+    }
+  ]
+}

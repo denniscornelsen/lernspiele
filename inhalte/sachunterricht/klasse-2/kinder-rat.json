@@ -1,0 +1,403 @@
+{
+  "klasse": 2,
+  "proRunde": 8,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Gefühle",
+      "beschreibung": "Gefühle erkennen und zeigen",
+      "beispiel": "Wenn ich wütend bin, atme ich tief durch.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Gefühle wie Freude, Trauer, Wut und Angst sind alle in Ordnung. Wichtig ist, wie wir mit ihnen umgehen: darüber reden, durchatmen, Hilfe holen.",
+      "blattAufgabe": "Schreibe auf, was dir hilft, wenn du traurig bist.",
+      "aufgaben": [
+        {
+          "frage": "Woran erkennst du, dass jemand traurig ist?",
+          "optionen": [
+            "Er weint oder schaut nach unten.",
+            "Er lacht laut.",
+            "Er hüpft herum."
+          ],
+          "loesung": "Er weint oder schaut nach unten."
+        },
+        {
+          "frage": "Was kannst du tun, wenn du wütend bist?",
+          "optionen": [
+            "bis zehn zählen und tief atmen",
+            "andere schubsen",
+            "Sachen werfen"
+          ],
+          "loesung": "bis zehn zählen und tief atmen"
+        },
+        {
+          "frage": "Ein Kind hat Angst vor dem Gewitter. Was hilft?",
+          "optionen": [
+            "bei ihm bleiben und es trösten",
+            "es auslachen",
+            "ihm noch mehr Angst machen"
+          ],
+          "loesung": "bei ihm bleiben und es trösten"
+        },
+        {
+          "frage": "Wie zeigst du jemandem, dass du dich freust?",
+          "optionen": [
+            "Ich lächle und sage es.",
+            "Ich drehe mich weg.",
+            "Ich schimpfe."
+          ],
+          "loesung": "Ich lächle und sage es."
+        },
+        {
+          "frage": "Ist es in Ordnung, manchmal traurig zu sein?",
+          "optionen": [
+            "Ja, alle Gefühle sind in Ordnung.",
+            "Nein, nie.",
+            "Nur für Erwachsene."
+          ],
+          "loesung": "Ja, alle Gefühle sind in Ordnung."
+        },
+        {
+          "frage": "Was ist ein Ich-Satz?",
+          "optionen": [
+            "Ich bin traurig, weil du mich ausgelacht hast.",
+            "Du bist doof!",
+            "Immer machst du alles falsch!"
+          ],
+          "loesung": "Ich bin traurig, weil du mich ausgelacht hast."
+        },
+        {
+          "frage": "Wem kannst du ein Geheimnis erzählen, das dir Bauchweh macht?",
+          "optionen": [
+            "einem Erwachsenen, dem ich vertraue",
+            "niemandem, nie",
+            "jemandem im Internet"
+          ],
+          "loesung": "einem Erwachsenen, dem ich vertraue"
+        },
+        {
+          "frage": "Was heißt „Nein sagen“?",
+          "optionen": [
+            "Ich darf sagen, wenn mir etwas nicht gefällt.",
+            "Ich muss immer Ja sagen.",
+            "Nur Erwachsene dürfen Nein sagen."
+          ],
+          "loesung": "Ich darf sagen, wenn mir etwas nicht gefällt."
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Klassenrat und Regeln",
+      "beschreibung": "Gemeinsam entscheiden",
+      "beispiel": "Im Klassenrat sprechen wir über Probleme.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Im Klassenrat sprechen alle Kinder über Wünsche und Probleme. Jeder darf etwas sagen, die anderen hören zu. Bei Abstimmungen zählt jede Stimme gleich.",
+      "blattAufgabe": "Schreibe einen Wunsch für deine Klasse auf.",
+      "aufgaben": [
+        {
+          "frage": "Was macht man im Klassenrat?",
+          "optionen": [
+            "gemeinsam über Wünsche und Probleme sprechen",
+            "Mathe rechnen",
+            "Pause machen"
+          ],
+          "loesung": "gemeinsam über Wünsche und Probleme sprechen"
+        },
+        {
+          "frage": "Wer darf im Klassenrat etwas sagen?",
+          "optionen": [
+            "alle Kinder",
+            "nur die Lehrerin",
+            "nur die Größten"
+          ],
+          "loesung": "alle Kinder"
+        },
+        {
+          "frage": "Die Klasse will einen Ausflug machen: Zoo oder Wald. Wie wird entschieden?",
+          "optionen": [
+            "Alle stimmen ab.",
+            "Einer bestimmt.",
+            "Wer am lautesten ruft."
+          ],
+          "loesung": "Alle stimmen ab."
+        },
+        {
+          "frage": "Was machst du, wenn ein anderes Kind spricht?",
+          "optionen": [
+            "zuhören und ausreden lassen",
+            "dazwischenrufen",
+            "weggucken und lachen"
+          ],
+          "loesung": "zuhören und ausreden lassen"
+        },
+        {
+          "frage": "Wozu gibt es Klassendienste?",
+          "optionen": [
+            "Jeder hilft mit, damit alles klappt.",
+            "Damit einer alles allein macht.",
+            "Zum Ärgern."
+          ],
+          "loesung": "Jeder hilft mit, damit alles klappt."
+        },
+        {
+          "frage": "Welcher Klassendienst gießt die Blumen?",
+          "optionen": [
+            "der Blumendienst",
+            "der Tafeldienst",
+            "der Austeildienst"
+          ],
+          "loesung": "der Blumendienst"
+        },
+        {
+          "frage": "Was passiert, wenn alle Regeln einhalten?",
+          "optionen": [
+            "Alle können gut lernen und sich wohlfühlen.",
+            "Es wird chaotisch.",
+            "Niemand hat Spaß."
+          ],
+          "loesung": "Alle können gut lernen und sich wohlfühlen."
+        },
+        {
+          "frage": "Was ist fair beim Spielen?",
+          "optionen": [
+            "Alle dürfen mitmachen und die Regeln gelten für alle.",
+            "Nur ich gewinne.",
+            "Ich schummle."
+          ],
+          "loesung": "Alle dürfen mitmachen und die Regeln gelten für alle."
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Streit lösen",
+      "beschreibung": "Konflikte fair klären",
+      "beispiel": "Erst reden, dann vertragen.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Streit schlichten: 1. Stopp sagen. 2. Jeder erzählt, was passiert ist. 3. Gemeinsam eine Lösung suchen. 4. Sich entschuldigen und vertragen.",
+      "blattAufgabe": "Schreibe auf, was du sagen kannst, wenn dich jemand ärgert.",
+      "aufgaben": [
+        {
+          "frage": "Was ist der erste Schritt, wenn ein Streit beginnt?",
+          "optionen": [
+            "Stopp sagen",
+            "zurückschlagen",
+            "weglaufen und petzen"
+          ],
+          "loesung": "Stopp sagen"
+        },
+        {
+          "frage": "Was ist wichtig, wenn beide erzählen, was passiert ist?",
+          "optionen": [
+            "Jeder darf ausreden.",
+            "Nur einer darf sprechen.",
+            "Beide schreien gleichzeitig."
+          ],
+          "loesung": "Jeder darf ausreden."
+        },
+        {
+          "frage": "Was ist eine gute Lösung, wenn zwei Kinder schaukeln wollen?",
+          "optionen": [
+            "abwechseln, jeder darf eine Zeit lang",
+            "der Stärkere darf",
+            "keiner darf mehr"
+          ],
+          "loesung": "abwechseln, jeder darf eine Zeit lang"
+        },
+        {
+          "frage": "Was ist ein Streitschlichter?",
+          "optionen": [
+            "ein Kind, das hilft, einen Streit zu lösen",
+            "ein Kind, das Streit anfängt",
+            "ein Schiedsrichter beim Fußball"
+          ],
+          "loesung": "ein Kind, das hilft, einen Streit zu lösen"
+        },
+        {
+          "frage": "Was zeigt, dass ihr euch wieder vertragt?",
+          "optionen": [
+            "Ihr gebt euch die Hand und spielt weiter.",
+            "Ihr redet nie wieder.",
+            "Ihr ärgert euch weiter."
+          ],
+          "loesung": "Ihr gebt euch die Hand und spielt weiter."
+        },
+        {
+          "frage": "Was ist Mobbing?",
+          "optionen": [
+            "Wenn jemand immer wieder geärgert und ausgeschlossen wird.",
+            "Ein lustiges Spiel.",
+            "Ein Sport."
+          ],
+          "loesung": "Wenn jemand immer wieder geärgert und ausgeschlossen wird."
+        },
+        {
+          "frage": "Was tust du, wenn ein Kind immer wieder geärgert wird?",
+          "optionen": [
+            "Ich helfe und hole einen Erwachsenen.",
+            "Ich mache mit.",
+            "Ich schaue weg."
+          ],
+          "loesung": "Ich helfe und hole einen Erwachsenen."
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Kinderrechte",
+      "beschreibung": "Was Kinder brauchen",
+      "beispiel": "Kinder haben ein Recht auf Spiel.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Alle Kinder auf der Welt haben Rechte: Recht auf Schule, auf Spiel und Freizeit, auf Gesundheit, auf Schutz vor Gewalt und darauf, ihre Meinung zu sagen.",
+      "blattAufgabe": "Welches Kinderrecht ist dir am wichtigsten? Schreibe es auf.",
+      "aufgaben": [
+        {
+          "frage": "Welches Recht haben alle Kinder?",
+          "optionen": [
+            "das Recht, zur Schule zu gehen",
+            "das Recht, nie zu schlafen",
+            "das Recht auf jeden Tag Schokolade"
+          ],
+          "loesung": "das Recht, zur Schule zu gehen"
+        },
+        {
+          "frage": "Welches Recht haben alle Kinder?",
+          "optionen": [
+            "das Recht auf Spiel und Freizeit",
+            "das Recht auf ein eigenes Auto",
+            "das Recht, immer bestimmen zu dürfen"
+          ],
+          "loesung": "das Recht auf Spiel und Freizeit"
+        },
+        {
+          "frage": "Dürfen Erwachsene Kinder schlagen?",
+          "optionen": [
+            "Nein, Kinder haben ein Recht auf Schutz vor Gewalt.",
+            "Ja, wenn sie frech sind.",
+            "Ja, immer."
+          ],
+          "loesung": "Nein, Kinder haben ein Recht auf Schutz vor Gewalt."
+        },
+        {
+          "frage": "Gelten Kinderrechte für alle Kinder auf der Welt?",
+          "optionen": [
+            "Ja, für alle Kinder.",
+            "Nur in Deutschland.",
+            "Nur für Jungen."
+          ],
+          "loesung": "Ja, für alle Kinder."
+        },
+        {
+          "frage": "Was bedeutet das Recht auf Meinung?",
+          "optionen": [
+            "Kinder dürfen sagen, was sie denken.",
+            "Kinder müssen immer still sein.",
+            "Nur Erwachsene haben eine Meinung."
+          ],
+          "loesung": "Kinder dürfen sagen, was sie denken."
+        },
+        {
+          "frage": "Wenn Kinder krank sind, haben sie das Recht auf …",
+          "optionen": [
+            "einen Arzt und gute Pflege",
+            "mehr Hausaufgaben",
+            "Fernsehen"
+          ],
+          "loesung": "einen Arzt und gute Pflege"
+        },
+        {
+          "frage": "Welches Recht hat jedes Kind von Geburt an?",
+          "optionen": [
+            "einen Namen",
+            "ein Handy",
+            "ein Pony"
+          ],
+          "loesung": "einen Namen"
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Familien und Zusammenleben",
+      "beschreibung": "Viele Familien, viele Länder",
+      "beispiel": "Jede Familie ist anders.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Familien sind verschieden. Viele Kinder haben Familie in anderen Ländern und sprechen mehrere Sprachen. Wir respektieren alle und helfen einander.",
+      "blattAufgabe": "Wie sagt man „Hallo“ in einer anderen Sprache? Frage in deiner Klasse und schreibe zwei Wörter auf.",
+      "aufgaben": [
+        {
+          "frage": "Was ist schön daran, dass Familien verschieden sind?",
+          "optionen": [
+            "Wir können viel voneinander lernen.",
+            "Nichts.",
+            "Alle müssen gleich sein."
+          ],
+          "loesung": "Wir können viel voneinander lernen."
+        },
+        {
+          "frage": "Ein Kind spricht zu Hause eine andere Sprache. Was ist richtig?",
+          "optionen": [
+            "Das ist toll, es kann zwei Sprachen.",
+            "Das ist verboten.",
+            "Das ist komisch."
+          ],
+          "loesung": "Das ist toll, es kann zwei Sprachen."
+        },
+        {
+          "frage": "Was heißt Respekt?",
+          "optionen": [
+            "Ich behandle andere so, wie ich behandelt werden möchte.",
+            "Ich lache über andere.",
+            "Ich bestimme über andere."
+          ],
+          "loesung": "Ich behandle andere so, wie ich behandelt werden möchte."
+        },
+        {
+          "frage": "Wie kannst du einem älteren Nachbarn helfen?",
+          "optionen": [
+            "die Einkaufstasche tragen",
+            "laut vor seiner Tür spielen",
+            "seine Blumen ausreißen"
+          ],
+          "loesung": "die Einkaufstasche tragen"
+        },
+        {
+          "frage": "Welche Aufgabe kannst du zu Hause übernehmen?",
+          "optionen": [
+            "den Müll rausbringen",
+            "alles herumliegen lassen",
+            "immer nur fernsehen"
+          ],
+          "loesung": "den Müll rausbringen"
+        },
+        {
+          "frage": "Wo treffen sich Menschen in der Nachbarschaft?",
+          "optionen": [
+            "auf dem Spielplatz, im Park oder beim Bäcker",
+            "nur im Keller",
+            "nirgends"
+          ],
+          "loesung": "auf dem Spielplatz, im Park oder beim Bäcker"
+        },
+        {
+          "frage": "Wie heißen die Kinder von den Geschwistern deiner Eltern?",
+          "optionen": [
+            "Cousin und Cousine",
+            "Enkel",
+            "Neffe und Nichte"
+          ],
+          "loesung": "Cousin und Cousine"
+        }
+      ]
+    },
+    {
+      "nummer": 6,
+      "name": "Gemischt",
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 8,
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz."
+    }
+  ]
+}

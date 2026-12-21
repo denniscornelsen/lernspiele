@@ -1,0 +1,469 @@
+{
+  "klasse": 2,
+  "proRunde": 8,
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Sinne und Körper",
+      "beschreibung": "Sinnesorgane und Körperteile",
+      "beispiel": "Das Herz pumpt das Blut.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Sinnesorgane: Augen, Ohren, Nase, Zunge, Haut. Im Körper: Das Herz pumpt das Blut, die Lunge atmet, die Knochen halten uns aufrecht.",
+      "blattAufgabe": "Wie schützt du deine Augen und Ohren? Schreibe zwei Sätze.",
+      "aufgaben": [
+        {
+          "frage": "Welches Sinnesorgan hilft dir beim Lesen?",
+          "optionen": [
+            "die Augen",
+            "die Nase",
+            "die Zunge"
+          ],
+          "loesung": "die Augen"
+        },
+        {
+          "frage": "Was schützt deine Ohren vor zu lauter Musik?",
+          "optionen": [
+            "leiser stellen und Abstand halten",
+            "noch lauter machen",
+            "die Augen zumachen"
+          ],
+          "loesung": "leiser stellen und Abstand halten"
+        },
+        {
+          "frage": "Was pumpt das Blut durch deinen Körper?",
+          "optionen": [
+            "das Herz",
+            "der Magen",
+            "die Lunge"
+          ],
+          "loesung": "das Herz"
+        },
+        {
+          "frage": "Womit atmest du?",
+          "optionen": [
+            "mit der Lunge",
+            "mit dem Herzen",
+            "mit dem Magen"
+          ],
+          "loesung": "mit der Lunge"
+        },
+        {
+          "frage": "Was hält deinen Körper aufrecht?",
+          "optionen": [
+            "die Knochen",
+            "die Haare",
+            "die Fingernägel"
+          ],
+          "loesung": "die Knochen",
+          "bild": "🦴"
+        },
+        {
+          "frage": "Wo kommt das Essen nach dem Schlucken hin?",
+          "optionen": [
+            "in den Magen",
+            "in die Lunge",
+            "in das Herz"
+          ],
+          "loesung": "in den Magen"
+        },
+        {
+          "frage": "Was fühlt deine Haut?",
+          "optionen": [
+            "warm und kalt",
+            "Farben",
+            "Töne"
+          ],
+          "loesung": "warm und kalt"
+        },
+        {
+          "frage": "Wie schmeckt eine Salzbrezel?",
+          "optionen": [
+            "salzig",
+            "süß",
+            "sauer"
+          ],
+          "loesung": "salzig",
+          "bild": "🥨"
+        },
+        {
+          "frage": "Warum blinzeln wir?",
+          "optionen": [
+            "Damit die Augen feucht und sauber bleiben.",
+            "Damit wir besser hören.",
+            "Damit die Nase riecht."
+          ],
+          "loesung": "Damit die Augen feucht und sauber bleiben."
+        }
+      ]
+    },
+    {
+      "nummer": 2,
+      "name": "Gesunde Ernährung",
+      "beschreibung": "Was gehört auf den Teller?",
+      "beispiel": "Obst und Gemüse jeden Tag",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Viel: Wasser, Obst, Gemüse, Brot · Mittel: Milch, Käse, Fleisch, Fisch, Eier · Wenig: Süßigkeiten, Chips, Limo. Morgens und abends Zähne putzen.",
+      "blattAufgabe": "Schreibe dein gesundes Pausenbrot auf.",
+      "aufgaben": [
+        {
+          "frage": "Wovon solltest du am meisten trinken?",
+          "optionen": [
+            "Wasser",
+            "Limo",
+            "Cola"
+          ],
+          "loesung": "Wasser"
+        },
+        {
+          "frage": "Wovon solltest du nur wenig essen?",
+          "optionen": [
+            "Süßigkeiten",
+            "Gemüse",
+            "Obst"
+          ],
+          "loesung": "Süßigkeiten"
+        },
+        {
+          "frage": "Was gehört in eine gesunde Brotdose?",
+          "optionen": [
+            "Vollkornbrot, Apfel und Möhre",
+            "Chips und Gummibärchen",
+            "Schokoriegel"
+          ],
+          "loesung": "Vollkornbrot, Apfel und Möhre"
+        },
+        {
+          "frage": "Wie lange solltest du deine Zähne putzen?",
+          "optionen": [
+            "etwa 3 Minuten",
+            "10 Sekunden",
+            "eine Stunde"
+          ],
+          "loesung": "etwa 3 Minuten"
+        },
+        {
+          "frage": "Woraus wird Käse gemacht?",
+          "optionen": [
+            "aus Milch",
+            "aus Äpfeln",
+            "aus Mehl"
+          ],
+          "loesung": "aus Milch",
+          "bild": "🧀"
+        },
+        {
+          "frage": "Woraus wird Brot gebacken?",
+          "optionen": [
+            "aus Mehl",
+            "aus Milch",
+            "aus Zucker"
+          ],
+          "loesung": "aus Mehl",
+          "bild": "🍞"
+        },
+        {
+          "frage": "Was ist ein gutes Frühstück?",
+          "optionen": [
+            "Müsli mit Obst",
+            "Bonbons",
+            "nur Limo"
+          ],
+          "loesung": "Müsli mit Obst"
+        },
+        {
+          "frage": "Warum essen wir Obst und Gemüse?",
+          "optionen": [
+            "Es hat viele Vitamine.",
+            "Es macht die Zähne kaputt.",
+            "Es ist immer süß."
+          ],
+          "loesung": "Es hat viele Vitamine."
+        },
+        {
+          "frage": "Wie viele Portionen Obst und Gemüse sollst du am Tag essen?",
+          "optionen": [
+            "etwa 5",
+            "nur 1",
+            "20"
+          ],
+          "loesung": "etwa 5"
+        }
+      ]
+    },
+    {
+      "nummer": 3,
+      "name": "Tiere in Wald und Garten",
+      "beschreibung": "Wie Tiere leben",
+      "beispiel": "Das Eichhörnchen sammelt Nüsse.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Im Wald leben Reh, Fuchs, Eichhörnchen, Specht und Wildschwein. Manche Tiere halten Winterschlaf (Igel), andere sammeln Vorräte (Eichhörnchen). Zugvögel fliegen im Herbst in den Süden.",
+      "blattAufgabe": "Wie kannst du Tieren im Winter helfen? Schreibe eine Idee auf.",
+      "aufgaben": [
+        {
+          "frage": "Welches Tier hält Winterschlaf?",
+          "optionen": [
+            "der Igel",
+            "das Reh",
+            "der Fuchs"
+          ],
+          "loesung": "der Igel"
+        },
+        {
+          "frage": "Was sammelt das Eichhörnchen im Herbst?",
+          "optionen": [
+            "Nüsse",
+            "Steine",
+            "Blätter"
+          ],
+          "loesung": "Nüsse",
+          "bild": "🐿️"
+        },
+        {
+          "frage": "Welches Tier klopft Löcher in Bäume?",
+          "optionen": [
+            "der Specht",
+            "der Hase",
+            "der Frosch"
+          ],
+          "loesung": "der Specht"
+        },
+        {
+          "frage": "Was wird aus einer Kaulquappe?",
+          "optionen": [
+            "ein Frosch",
+            "ein Fisch",
+            "ein Vogel"
+          ],
+          "loesung": "ein Frosch"
+        },
+        {
+          "frage": "Was machen viele Zugvögel im Herbst?",
+          "optionen": [
+            "Sie fliegen in den Süden.",
+            "Sie halten Winterschlaf.",
+            "Sie bauen Schneehöhlen."
+          ],
+          "loesung": "Sie fliegen in den Süden."
+        },
+        {
+          "frage": "Wie heißt das Kind vom Reh?",
+          "optionen": [
+            "das Kitz",
+            "das Fohlen",
+            "das Ferkel"
+          ],
+          "loesung": "das Kitz",
+          "bild": "🦌"
+        },
+        {
+          "frage": "Wie viele Beine hat ein Käfer?",
+          "optionen": [
+            "6",
+            "4",
+            "8"
+          ],
+          "loesung": "6",
+          "bild": "🐞"
+        },
+        {
+          "frage": "Wie viele Beine hat eine Spinne?",
+          "optionen": [
+            "8",
+            "6",
+            "4"
+          ],
+          "loesung": "8",
+          "bild": "🕷️"
+        },
+        {
+          "frage": "Welches Tier ist ein Insekt?",
+          "optionen": [
+            "die Biene",
+            "die Spinne",
+            "die Schnecke"
+          ],
+          "loesung": "die Biene"
+        }
+      ]
+    },
+    {
+      "nummer": 4,
+      "name": "Pflanzen",
+      "beschreibung": "Teile einer Pflanze und Frühblüher",
+      "beispiel": "Die Wurzel holt Wasser aus der Erde.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Teile einer Pflanze: Wurzel, Stängel, Blätter, Blüte. Die Wurzel hält die Pflanze fest und holt Wasser. Frühblüher wie Schneeglöckchen, Krokus und Tulpe blühen schon im Frühling.",
+      "blattAufgabe": "Male eine Pflanze und beschrifte Wurzel, Stängel, Blatt und Blüte.",
+      "aufgaben": [
+        {
+          "frage": "Was holt Wasser aus der Erde?",
+          "optionen": [
+            "die Wurzel",
+            "die Blüte",
+            "das Blatt"
+          ],
+          "loesung": "die Wurzel"
+        },
+        {
+          "frage": "Welche Blume blüht schon ganz früh im Jahr?",
+          "optionen": [
+            "das Schneeglöckchen",
+            "die Sonnenblume",
+            "die Rose"
+          ],
+          "loesung": "das Schneeglöckchen"
+        },
+        {
+          "frage": "Was transportiert das Wasser von der Wurzel nach oben?",
+          "optionen": [
+            "der Stängel",
+            "die Blüte",
+            "der Samen"
+          ],
+          "loesung": "der Stängel"
+        },
+        {
+          "frage": "Was brauchen Pflanzen zum Wachsen?",
+          "optionen": [
+            "Wasser, Licht, Luft und Erde",
+            "nur Dunkelheit",
+            "Zucker"
+          ],
+          "loesung": "Wasser, Licht, Luft und Erde"
+        },
+        {
+          "frage": "Welches Tier hilft Blumen, Früchte zu bilden?",
+          "optionen": [
+            "die Biene",
+            "der Maulwurf",
+            "der Fisch"
+          ],
+          "loesung": "die Biene"
+        },
+        {
+          "frage": "Aus welcher Pflanze ist die Kartoffel?",
+          "optionen": [
+            "aus der Kartoffelpflanze, sie wächst unter der Erde",
+            "vom Kartoffelbaum",
+            "aus dem Wasser"
+          ],
+          "loesung": "aus der Kartoffelpflanze, sie wächst unter der Erde"
+        },
+        {
+          "frage": "Was ist im Apfel versteckt?",
+          "optionen": [
+            "Kerne (Samen)",
+            "Steine",
+            "Nüsse"
+          ],
+          "loesung": "Kerne (Samen)",
+          "bild": "🍎"
+        },
+        {
+          "frage": "Was passiert im Herbst mit vielen Blättern?",
+          "optionen": [
+            "Sie werden bunt und fallen ab.",
+            "Sie werden blau.",
+            "Sie wachsen schneller."
+          ],
+          "loesung": "Sie werden bunt und fallen ab.",
+          "bild": "🍂"
+        }
+      ]
+    },
+    {
+      "nummer": 5,
+      "name": "Wasser",
+      "beschreibung": "Eis, Wasser, Dampf",
+      "beispiel": "Im Gefrierfach wird Wasser zu Eis.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Wasser gibt es fest (Eis), flüssig (Wasser) und gasförmig (Wasserdampf). Kälte macht Wasser zu Eis, Wärme macht Eis zu Wasser.",
+      "blattAufgabe": "Wo brauchst du zu Hause Wasser? Schreibe drei Dinge auf.",
+      "aufgaben": [
+        {
+          "frage": "Was passiert mit Wasser im Gefrierfach?",
+          "optionen": [
+            "Es wird zu Eis.",
+            "Es wird zu Saft.",
+            "Es verschwindet."
+          ],
+          "loesung": "Es wird zu Eis."
+        },
+        {
+          "frage": "Was passiert mit einem Eiswürfel in der Sonne?",
+          "optionen": [
+            "Er schmilzt.",
+            "Er wird größer.",
+            "Er wird zu Stein."
+          ],
+          "loesung": "Er schmilzt.",
+          "bild": "🧊"
+        },
+        {
+          "frage": "Was steigt aus einem Topf mit kochendem Wasser auf?",
+          "optionen": [
+            "Wasserdampf",
+            "Sand",
+            "Rauch"
+          ],
+          "loesung": "Wasserdampf"
+        },
+        {
+          "frage": "Was schwimmt im Wasser?",
+          "optionen": [
+            "ein Korken",
+            "ein Stein",
+            "ein Schlüssel"
+          ],
+          "loesung": "ein Korken"
+        },
+        {
+          "frage": "Was geht im Wasser unter?",
+          "optionen": [
+            "ein Stein",
+            "ein Blatt",
+            "ein Korken"
+          ],
+          "loesung": "ein Stein"
+        },
+        {
+          "frage": "Warum sollen wir Wasser sparen?",
+          "optionen": [
+            "Sauberes Wasser ist kostbar.",
+            "Wasser ist giftig.",
+            "Wasser ist zu laut."
+          ],
+          "loesung": "Sauberes Wasser ist kostbar."
+        },
+        {
+          "frage": "Wie kannst du Wasser sparen?",
+          "optionen": [
+            "Beim Zähneputzen den Hahn zudrehen",
+            "Den Hahn immer laufen lassen",
+            "Jeden Tag lange baden"
+          ],
+          "loesung": "Beim Zähneputzen den Hahn zudrehen"
+        },
+        {
+          "frage": "Woher kommt der Regen?",
+          "optionen": [
+            "aus den Wolken",
+            "aus der Erde",
+            "vom Mond"
+          ],
+          "loesung": "aus den Wolken",
+          "bild": "🌧️"
+        }
+      ]
+    },
+    {
+      "nummer": 6,
+      "name": "Gemischt",
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 8,
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz."
+    }
+  ]
+}

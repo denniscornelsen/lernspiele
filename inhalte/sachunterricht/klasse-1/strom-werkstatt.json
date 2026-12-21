@@ -1,0 +1,226 @@
+{
+  "klasse": 1,
+  "proRunde": 6,
+  "magnetPole": false,
+  "magnet": {
+    "ja": [
+      "ein Nagel",
+      "eine Büroklammer",
+      "eine Schraube",
+      "ein Schlüssel aus Eisen",
+      "eine Stecknadel"
+    ],
+    "nein": [
+      "ein Holzstab",
+      "ein Blatt Papier",
+      "ein Radiergummi",
+      "ein Glas",
+      "ein Lineal aus Plastik",
+      "ein Apfel",
+      "ein Wollfaden"
+    ]
+  },
+  "stufen": [
+    {
+      "nummer": 1,
+      "name": "Strom und Sicherheit",
+      "beschreibung": "Was braucht Strom? Was ist gefährlich?",
+      "beispiel": "Die Lampe braucht Strom.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Viele Geräte brauchen Strom: Lampe, Fernseher, Kühlschrank. Strom aus der Steckdose ist gefährlich! Nichts in die Steckdose stecken und nie mit nassen Händen.",
+      "blattAufgabe": "Male drei Dinge, die Strom brauchen.",
+      "aufgaben": [
+        {
+          "frage": "Was darfst du nie in eine Steckdose stecken?",
+          "optionen": [
+            "eine Schere oder einen Stift",
+            "nichts, alles ist erlaubt",
+            "nur Finger"
+          ],
+          "loesung": "eine Schere oder einen Stift",
+          "bild": "🔌"
+        },
+        {
+          "frage": "Welches Gerät braucht Strom?",
+          "optionen": [
+            "💡 die Lampe",
+            "📖 das Buch",
+            "⚽ der Ball"
+          ],
+          "loesung": "💡 die Lampe"
+        },
+        {
+          "frage": "Welches Gerät braucht Strom?",
+          "optionen": [
+            "📺 der Fernseher",
+            "🚲 das Fahrrad",
+            "✏️ der Bleistift"
+          ],
+          "loesung": "📺 der Fernseher"
+        },
+        {
+          "frage": "Was ist gefährlich?",
+          "optionen": [
+            "Strom aus der Steckdose",
+            "Strom aus einer kleinen Batterie",
+            "ein Buch lesen"
+          ],
+          "loesung": "Strom aus der Steckdose"
+        },
+        {
+          "frage": "Was machst du, wenn ein Kabel kaputt ist?",
+          "optionen": [
+            "Ich sage einem Erwachsenen Bescheid.",
+            "Ich fasse es an.",
+            "Ich spiele damit."
+          ],
+          "loesung": "Ich sage einem Erwachsenen Bescheid."
+        },
+        {
+          "frage": "Darfst du ein Gerät mit nassen Händen einstecken?",
+          "optionen": [
+            "Nein, das ist gefährlich.",
+            "Ja, immer.",
+            "Ja, wenn es schnell geht."
+          ],
+          "loesung": "Nein, das ist gefährlich."
+        },
+        {
+          "frage": "Was gibt Strom für eine Taschenlampe?",
+          "optionen": [
+            "🔋 die Batterie",
+            "💧 das Wasser",
+            "🍎 der Apfel"
+          ],
+          "loesung": "🔋 die Batterie",
+          "bild": "🔦"
+        },
+        {
+          "frage": "Wie kannst du Strom sparen?",
+          "optionen": [
+            "Licht ausmachen, wenn ich rausgehe",
+            "Alle Lampen anlassen",
+            "Den Kühlschrank offen lassen"
+          ],
+          "loesung": "Licht ausmachen, wenn ich rausgehe"
+        }
+      ],
+      "art": "quiz"
+    },
+    {
+      "nummer": 2,
+      "name": "Magnete",
+      "beschreibung": "Was zieht der Magnet an?",
+      "beispiel": "Der Magnet zieht den Nagel an.",
+      "tipp": "Ist das Ding aus Eisen oder Metall wie ein Nagel? Dann zieht der Magnet es an. Holz, Plastik und Papier nicht.",
+      "regel": "Magnete ziehen Dinge aus Eisen an, zum Beispiel Nägel, Büroklammern und Schrauben. Holz, Papier, Plastik und Glas zieht ein Magnet nicht an.",
+      "art": "magnet"
+    },
+    {
+      "nummer": 3,
+      "name": "Werkzeuge und Berufe",
+      "beschreibung": "Wer macht was? Womit?",
+      "beispiel": "Mit dem Hammer schlägt man Nägel.",
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "regel": "Werkzeuge helfen bei der Arbeit: Hammer, Schere, Säge, Pinsel. Viele Menschen haben Berufe, in denen sie anderen helfen.",
+      "blattAufgabe": "Was möchtest du später werden? Male dich bei der Arbeit.",
+      "aufgaben": [
+        {
+          "frage": "Womit schlägt man einen Nagel in die Wand?",
+          "optionen": [
+            "🔨 mit dem Hammer",
+            "✂️ mit der Schere",
+            "🥄 mit dem Löffel"
+          ],
+          "loesung": "🔨 mit dem Hammer"
+        },
+        {
+          "frage": "Womit schneidet man Papier?",
+          "optionen": [
+            "✂️ mit der Schere",
+            "🔨 mit dem Hammer",
+            "🖌️ mit dem Pinsel"
+          ],
+          "loesung": "✂️ mit der Schere"
+        },
+        {
+          "frage": "Wer löscht ein Feuer?",
+          "optionen": [
+            "🚒 die Feuerwehr",
+            "🍞 der Bäcker",
+            "📮 die Post"
+          ],
+          "loesung": "🚒 die Feuerwehr"
+        },
+        {
+          "frage": "Wer backt Brot und Brötchen?",
+          "optionen": [
+            "der Bäcker",
+            "die Ärztin",
+            "der Polizist"
+          ],
+          "loesung": "der Bäcker",
+          "bild": "🥖"
+        },
+        {
+          "frage": "Wer hilft, wenn du krank bist?",
+          "optionen": [
+            "👩‍⚕️ die Ärztin",
+            "👨‍🍳 der Koch",
+            "👷 der Bauarbeiter"
+          ],
+          "loesung": "👩‍⚕️ die Ärztin"
+        },
+        {
+          "frage": "Wer bringt Briefe und Pakete?",
+          "optionen": [
+            "der Postbote",
+            "die Lehrerin",
+            "der Bäcker"
+          ],
+          "loesung": "der Postbote",
+          "bild": "📦"
+        },
+        {
+          "frage": "Womit malt man ein Bild?",
+          "optionen": [
+            "🖍️ mit Stiften",
+            "🔨 mit dem Hammer",
+            "🧹 mit dem Besen"
+          ],
+          "loesung": "🖍️ mit Stiften"
+        },
+        {
+          "frage": "Was braucht man zum Kleben?",
+          "optionen": [
+            "Klebstoff",
+            "Wasser",
+            "Sand"
+          ],
+          "loesung": "Klebstoff"
+        },
+        {
+          "frage": "Wer fährt den Bus?",
+          "optionen": [
+            "der Busfahrer",
+            "der Bäcker",
+            "die Friseurin"
+          ],
+          "loesung": "der Busfahrer",
+          "bild": "🚌"
+        }
+      ],
+      "art": "quiz"
+    },
+    {
+      "nummer": 4,
+      "name": "Gemischt",
+      "beschreibung": "Alles durcheinander",
+      "beispiel": "",
+      "gemischt": true,
+      "proRunde": 8,
+      "tipp": "Hör dir die Frage noch einmal an. Denk an den Merksatz.",
+      "art": "quiz"
+    }
+  ]
+}
