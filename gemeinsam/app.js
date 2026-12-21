@@ -6,14 +6,6 @@
 (function () {
   "use strict";
 
-  // Umzug: Die Knobelkiste wohnt jetzt unter https://knobelkiste.vediki.de.
-  // Wer noch die alte GitHub-Pages-Adresse öffnet, landet auf derselben Seite an der neuen Adresse.
-  if (location.hostname === "denniscornelsen.github.io") {
-    const pfad = location.pathname.replace(/^\/lernspiele/, "") || "/";
-    location.replace("https://knobelkiste.vediki.de" + pfad + location.search + location.hash);
-    return;
-  }
-
   // Basis-Adresse der Sammlung (Ordner über "gemeinsam/"), damit Pfade
   // unabhängig davon funktionieren, wie tief eine Seite im Ordnerbaum liegt.
   const skript = document.currentScript;

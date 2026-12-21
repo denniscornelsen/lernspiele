@@ -208,9 +208,7 @@ Die Knobelkiste läuft unter **https://knobelkiste.vediki.de** (Hetzner-Server v
 (systemd-Timer `knobelkiste-update.timer`, `git pull --ff-only`). Was hier gemergt wird, ist also spätestens
 10 Minuten später online.
 
-Die alte Adresse https://denniscornelsen.github.io/lernspiele/ (GitHub Pages) leitet automatisch auf die neue Adresse um
-(siehe Anfang von `gemeinsam/app.js`). Wichtig: Gespeicherte Antworten und Einstellungen hängen an der Adresse und
-werden nicht mitgenommen.
+GitHub Pages wird nicht mehr genutzt.
 
 ## Lokal ausprobieren
 
