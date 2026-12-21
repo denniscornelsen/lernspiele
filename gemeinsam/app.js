@@ -324,9 +324,10 @@
   function aufnahmenVorladen(j) {
     if (!("caches" in window) || !navigator.onLine) return;
     try { if (sessionStorage.getItem(SPEICHER_PREFIX + "audioGeladen")) return; } catch (e) { /* weiter */ }
-    // Die langsamen Aufnahmen nur dort vorladen, wo Klasse 1 oder 2 gespielt wird
+    // Klasse 1 und 2 brauchen nur die langsamen Aufnahmen, die anderen Klassen nur die normalen.
+    // Schon gespeicherte Aufnahmen der anderen Gruppe bleiben erhalten (ein Laptop für mehrere Klassen).
     const ordner = ["de", "en", "de-langsam"];
-    const laden = langsam() ? ordner : ["de", "en"];
+    const laden = langsam() ? ["de-langsam"] : ["de", "en"];
     const adressen = [], gewollt = new Set();
     ordner.forEach(function (o) {
       (j[o] || []).forEach(function (id) {
