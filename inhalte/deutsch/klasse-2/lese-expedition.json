@@ -4,71 +4,72 @@
     {
       "nummer": 1,
       "ort": "Wiese",
-      "titel": "Der Igel",
+      "titel": "Pieks im Garten",
       "art": "Sachtext",
       "absaetze": [
-        "Der Igel hat viele Stacheln auf dem Rücken. Bei Gefahr rollt er sich zu einer Kugel zusammen.",
-        "Am Tag schläft der Igel. In der Nacht sucht er Futter. Er frisst gern Käfer, Würmer und Schnecken.",
-        "Im Winter hält der Igel Winterschlaf. Er schläft in einem Haufen aus Laub."
+        "Im Garten von Familie Sommer wohnt ein Igel. Die Kinder nennen ihn Pieks. Er hat einen kleinen weißen Fleck am Ohr.",
+        "Am Tag schläft Pieks unter der Hecke. Am Abend kommt er heraus. Er frisst gern Käfer und Schnecken aus dem Beet.",
+        "Im Herbst baut Papa Sommer einen Haufen aus Laub und Ästen. Dort hält Pieks seinen Winterschlaf. Im März wacht er wieder auf."
       ],
       "fragen": [
         {
           "typ": "auswahl",
-          "frage": "Was hat der Igel auf dem Rücken?",
+          "frage": "Wie heißt der Igel?",
           "antworten": [
-            "Federn",
-            "Stacheln",
-            "Schuppen"
+            "Stupsi",
+            "Stachel",
+            "Pieks"
           ],
-          "richtig": 1,
+          "richtig": 2,
           "absatz": 0
         },
         {
           "typ": "auswahl",
-          "frage": "Wann sucht der Igel Futter?",
+          "frage": "Wo schläft Pieks am Tag?",
           "antworten": [
-            "In der Nacht",
-            "Am Mittag",
-            "Am Morgen"
+            "Unter der Hecke",
+            "Im Laubhaufen",
+            "Im Gartenhaus"
           ],
           "richtig": 0,
           "absatz": 1
         },
         {
           "typ": "richtigfalsch",
-          "aussage": "Der Igel frisst gern Käfer und Würmer.",
+          "aussage": "Pieks hat einen weißen Fleck am Ohr.",
           "richtig": true,
-          "absatz": 1
+          "absatz": 0
         },
         {
           "typ": "finden",
-          "auftrag": "Finde den Satz, der sagt, wo der Igel im Winter schläft.",
-          "loesung": "Er schläft in einem Haufen aus Laub",
+          "auftrag": "Finde den Satz, der sagt, wann Pieks wieder aufwacht.",
+          "loesung": "Im März wacht er wieder auf",
           "absatz": 2
         }
       ],
-      "schreibaufgabe": "Was frisst der Igel? Schreibe einen Satz."
+      "schreibaufgabe": "Wer baut den Laubhaufen für Pieks? Schreibe einen Satz.",
+      "schreibLoesung": "Papa Sommer baut den Laubhaufen."
     },
     {
       "nummer": 2,
       "ort": "Spielplatz",
-      "titel": "Der rote Ball",
+      "titel": "Linas Ball",
       "art": "Geschichte",
       "absaetze": [
-        "Lina spielt mit ihrem roten Ball auf dem Spielplatz. Sie wirft ihn hoch in die Luft.",
+        "Lina spielt mit ihrem gelben Ball auf dem Spielplatz. Sie wirft ihn hoch in die Luft.",
         "Oh nein! Der Ball fliegt über den Zaun. Er landet in einem Busch.",
         "Ein Junge holt den Ball aus dem Busch. Er heißt Emil. Jetzt spielen Lina und Emil zusammen."
       ],
       "fragen": [
         {
           "typ": "auswahl",
-          "frage": "Welche Farbe hat der Ball?",
+          "frage": "Welche Farbe hat Linas Ball?",
           "antworten": [
-            "blau",
-            "grün",
-            "rot"
+            "rot",
+            "gelb",
+            "blau"
           ],
-          "richtig": 2,
+          "richtig": 1,
           "absatz": 0
         },
         {
@@ -76,8 +77,8 @@
           "frage": "Wo landet der Ball?",
           "antworten": [
             "In einem Busch",
-            "Im Wasser",
-            "Auf dem Dach"
+            "Im Sandkasten",
+            "Auf der Rutsche"
           ],
           "richtig": 0,
           "absatz": 1
@@ -95,55 +96,57 @@
           "absatz": 2
         }
       ],
-      "schreibaufgabe": "Was spielst du gern auf dem Spielplatz? Schreibe einen Satz."
+      "schreibaufgabe": "Wer holt den Ball aus dem Busch? Schreibe einen Satz.",
+      "schreibLoesung": "Emil holt den Ball aus dem Busch."
     },
     {
       "nummer": 3,
       "ort": "Bauernhof",
-      "titel": "Die Kuh",
+      "titel": "Die Kuh Berta",
       "art": "Sachtext",
       "absaetze": [
-        "Die Kuh lebt auf dem Bauernhof. Sie frisst Gras und Heu. Am Tag frisst sie sehr viel.",
-        "Die Kuh gibt Milch. Aus Milch macht man Käse, Butter und Joghurt.",
-        "Ein Kuhkind heißt Kalb. Das Kalb trinkt Milch bei seiner Mutter."
+        "Auf dem Hof von Bauer Brinkmann leben zwölf Kühe. Die älteste Kuh heißt Berta. Sie hat braune Flecken.",
+        "Jeden Morgen um sechs Uhr werden die Kühe gemolken. Danach dürfen sie auf die Weide. Dort fressen sie Gras.",
+        "Gestern hat Berta ein Kalb bekommen. Das Kalb heißt Lotte. Es trinkt Milch bei seiner Mutter."
       ],
       "fragen": [
         {
           "typ": "auswahl",
-          "frage": "Was frisst die Kuh?",
+          "frage": "Wie viele Kühe leben auf dem Hof?",
           "antworten": [
-            "Fleisch",
-            "Gras und Heu",
-            "Nüsse"
+            "Zwei",
+            "Zehn",
+            "Zwölf"
           ],
-          "richtig": 1,
+          "richtig": 2,
           "absatz": 0
         },
         {
           "typ": "auswahl",
-          "frage": "Was macht man aus Milch?",
+          "frage": "Wann werden die Kühe gemolken?",
           "antworten": [
-            "Käse und Butter",
-            "Brot und Nudeln",
-            "Saft"
+            "Am Abend",
+            "Am Mittag",
+            "Um sechs Uhr am Morgen"
           ],
-          "richtig": 0,
+          "richtig": 2,
           "absatz": 1
         },
         {
           "typ": "richtigfalsch",
-          "aussage": "Ein Kuhkind heißt Fohlen.",
+          "aussage": "Das Kalb heißt Berta.",
           "richtig": false,
           "absatz": 2
         },
         {
           "typ": "finden",
-          "auftrag": "Finde den Satz, der sagt, was das Kalb trinkt.",
-          "loesung": "Das Kalb trinkt Milch bei seiner Mutter",
-          "absatz": 2
+          "auftrag": "Finde den Satz, der sagt, wie Berta aussieht.",
+          "loesung": "Sie hat braune Flecken",
+          "absatz": 0
         }
       ],
-      "schreibaufgabe": "Welche Tiere leben noch auf dem Bauernhof? Schreibe zwei auf."
+      "schreibaufgabe": "Was dürfen die Kühe nach dem Melken machen? Schreibe einen Satz.",
+      "schreibLoesung": "Die Kühe dürfen auf die Weide und fressen dort Gras."
     },
     {
       "nummer": 4,
@@ -151,29 +154,29 @@
       "titel": "Der erste Schnee",
       "art": "Geschichte",
       "absaetze": [
-        "Am Morgen schaut Ali aus dem Fenster. Alles ist weiß! Es hat geschneit.",
-        "In der Pause rennen alle Kinder auf den Schulhof. Sie bauen einen großen Schneemann.",
-        "Der Schneemann bekommt eine Möhre als Nase. Ali gibt ihm seine Mütze. Jetzt friert der Schneemann nicht."
+        "Am Morgen schaut Ali aus dem Fenster. Alles ist weiß! Es hat geschneit. Schnell zieht er seine grüne Mütze an.",
+        "In der Pause rennen alle Kinder auf den Schulhof. Ali und Mira bauen eine Schneeburg. Die anderen Kinder bauen einen Schneemann.",
+        "Der Schneemann bekommt einen Ast als Nase. Ali gibt ihm seine Mütze. Jetzt friert der Schneemann nicht."
       ],
       "fragen": [
         {
           "typ": "auswahl",
-          "frage": "Was sieht Ali am Morgen?",
+          "frage": "Welche Farbe hat Alis Mütze?",
           "antworten": [
-            "Regen",
-            "Schnee",
-            "Sonne"
+            "Rot",
+            "Grün",
+            "Blau"
           ],
           "richtig": 1,
           "absatz": 0
         },
         {
           "typ": "auswahl",
-          "frage": "Was bauen die Kinder in der Pause?",
+          "frage": "Was bauen Ali und Mira?",
           "antworten": [
-            "Eine Burg",
             "Einen Schneemann",
-            "Ein Haus"
+            "Eine Schneeburg",
+            "Eine Rutschbahn"
           ],
           "richtig": 1,
           "absatz": 1
@@ -181,7 +184,7 @@
         {
           "typ": "richtigfalsch",
           "aussage": "Der Schneemann bekommt eine Möhre als Nase.",
-          "richtig": true,
+          "richtig": false,
           "absatz": 2
         },
         {
@@ -191,55 +194,57 @@
           "absatz": 2
         }
       ],
-      "schreibaufgabe": "Was machst du gern im Schnee? Schreibe einen Satz."
+      "schreibaufgabe": "Was bauen die anderen Kinder? Schreibe einen Satz.",
+      "schreibLoesung": "Die anderen Kinder bauen einen Schneemann."
     },
     {
       "nummer": 5,
       "ort": "Teich",
-      "titel": "Vom Ei zum Frosch",
+      "titel": "Der Teich im Schulgarten",
       "art": "Sachtext",
       "absaetze": [
-        "Im Frühling legt der Frosch viele Eier in den Teich. Die Eier heißen Laich.",
-        "Aus den Eiern schlüpfen kleine Kaulquappen. Sie haben einen Schwanz und leben im Wasser.",
-        "Bald wachsen den Kaulquappen Beine. Der Schwanz wird immer kürzer. Am Ende ist aus der Kaulquappe ein kleiner Frosch geworden."
+        "Die Klasse 2a hat einen kleinen Teich im Schulgarten. Im April finden die Kinder dort Froschlaich. So heißen die Eier vom Frosch.",
+        "Nach zehn Tagen schlüpfen kleine Kaulquappen. Sie sind schwarz und haben einen Schwanz. Tom zählt 35 Kaulquappen.",
+        "Im Juni haben die Kaulquappen schon Beine. Der Schwanz wird immer kürzer. In den Sommerferien hüpfen die ersten kleinen Frösche aus dem Teich."
       ],
       "fragen": [
         {
           "typ": "auswahl",
-          "frage": "Wie heißen die Eier vom Frosch?",
+          "frage": "Wann finden die Kinder den Froschlaich?",
           "antworten": [
-            "Laich",
-            "Larven",
-            "Kerne"
+            "Im Winter",
+            "Im Juni",
+            "Im April"
           ],
-          "richtig": 0,
+          "richtig": 2,
           "absatz": 0
         },
         {
           "typ": "auswahl",
-          "frage": "Was schlüpft aus den Eiern?",
+          "frage": "Wie viele Kaulquappen zählt Tom?",
           "antworten": [
-            "Kleine Fische",
-            "Kaulquappen",
-            "Vögel"
+            "35",
+            "45",
+            "53"
           ],
-          "richtig": 1,
+          "richtig": 0,
           "absatz": 1
         },
         {
           "typ": "richtigfalsch",
-          "aussage": "Kaulquappen leben im Wasser.",
+          "aussage": "Die Kaulquappen schlüpfen nach zehn Tagen.",
           "richtig": true,
           "absatz": 1
         },
         {
           "typ": "finden",
-          "auftrag": "Finde den Satz, der sagt, was mit dem Schwanz passiert.",
-          "loesung": "Der Schwanz wird immer kürzer",
+          "auftrag": "Finde den Satz, der sagt, wann die ersten Frösche aus dem Teich hüpfen.",
+          "loesung": "In den Sommerferien hüpfen die ersten kleinen Frösche",
           "absatz": 2
         }
       ],
-      "schreibaufgabe": "Wie wird aus einem Ei ein Frosch? Schreibe es in zwei Sätzen auf."
+      "schreibaufgabe": "Wo ist der Teich der Klasse 2a? Schreibe einen Satz.",
+      "schreibLoesung": "Der Teich ist im Schulgarten."
     }
   ]
 }

@@ -9,7 +9,7 @@
  * Sie liegen in einem eigenen Speicher, der bei neuen Versionen erhalten bleibt
  * (gemeinsam/app.js lädt sie im Hintergrund vor), und kommen zuerst aus dem Speicher.
  */
-const VERSION = "knobelkiste-v19";
+const VERSION = "knobelkiste-v20";
 const AUDIO = "knobelkiste-audio";
 const DATEIEN = [
   "./",
