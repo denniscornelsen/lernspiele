@@ -248,7 +248,10 @@
 
   // ---------- Vorlesen ----------
   // Zuerst mitgelieferte Aufnahmen (audio/, natürliche Piper-Stimmen, überall gleich).
-  // Gibt es für einen Text keine Aufnahme (z. B. Zufallszahlen), spricht die Stimme des Browsers.
+  // Klasse 1 und 2 hören eigene, langsamere Aufnahmen (audio/de-langsam/).
+  // Gibt es für einen Satz keine Aufnahme (z. B. Zufallszahlen), wird er aus Bausteinen
+  // (Zahlen, Rechenzeichen, Wortgruppen) zusammengesetzt. Erst wenn auch das fehlt,
+  // spricht die Stimme des Browsers – die klingt je nach Computer sehr unterschiedlich.
 
   // Prüfsumme cyrb53 über "sprache|text" – gleiche Rechnung wie werkzeuge/stimmen/erzeugen.py
   function kennung(sprache, text) {
@@ -274,32 +277,67 @@
     return t.replace(/\s+/g, " ").trim();
   }
 
-  // Verzeichnis der Aufnahmen: { de: Set, en: Set }
+  // Langsam und deutlich für Klasse 1 und 2
+  const LANGSAM_BIS_KLASSE = 2;
+  function langsam() { return figurKlasse <= LANGSAM_BIS_KLASSE; }
+
+  // Verzeichnis der Aufnahmen: { de: Set, en: Set, "de-langsam": Set }
   let aufnahmen = null;
   const aufnahmenBereit = fetch(BASE + "audio/index.json").then(function (r) {
     return r.ok ? r.json() : null;
   }).then(function (j) {
     if (!j) return null;
-    aufnahmen = { de: new Set(j.de || []), en: new Set(j.en || []) };
+    aufnahmen = { de: new Set(j.de || []), en: new Set(j.en || []), "de-langsam": new Set(j["de-langsam"] || []) };
     setTimeout(function () { aufnahmenVorladen(j); }, 4000);
     return aufnahmen;
   }).catch(function () { return null; });
 
+  function aufnahmeIn(ordner, sprache, text) {
+    if (!aufnahmen || !aufnahmen[ordner]) return null;
+    const id = kennung(sprache, text);
+    return aufnahmen[ordner].has(id) ? BASE + "audio/" + ordner + "/" + id + ".ogg" : null;
+  }
+
+  // Adresse der Aufnahme (Klasse 1 und 2: zuerst die langsame) oder null
   function aufnahmeAdresse(sprache, text) {
-    const id = kennung(sprache, textNormal(text));
-    return aufnahmen && aufnahmen[sprache] && aufnahmen[sprache].has(id) ? BASE + "audio/" + sprache + "/" + id + ".ogg" : null;
+    sprache = sprache || "de";
+    text = textNormal(text);
+    return (sprache === "de" && langsam() && aufnahmeIn("de-langsam", sprache, text)) || aufnahmeIn(sprache, sprache, text);
+  }
+
+  // Bausteine eines Satzes: Zahlen, Rechenzeichen und Wörter in „…“ einzeln, Wortgruppen dazwischen
+  // (bis zum nächsten Komma) am Stück.
+  // Gleiche Regel wie in werkzeuge/stimmen/texte-sammeln.js.
+  const ZEICHEN = { "+": "plus", "−": "minus", "-": "minus", "=": "gleich", "<": "kleiner als", ">": "größer als", "·": "mal", "€": "Euro" };
+  function bausteine(satz) {
+    const teile = [];
+    textNormal(satz).split(/(\d+(?:[.,]\d+)*|(?<=^|\s)[+−\-=<>·?€](?=\s|$)|[„“]|,\s|(?<=:)\s)/).forEach(function (t) {
+      t = t.trim();
+      if (ZEICHEN[t]) teile.push(ZEICHEN[t]);
+      else if (/^\d/.test(t)) teile.push(t);
+      else { t = t.replace(/^[\s,.;:!?…]+/, "").replace(/[.,;]+$/, "").trim(); if (/\p{L}/u.test(t)) teile.push(t); }
+    });
+    return teile;
   }
 
   // Alle Aufnahmen im Hintergrund für den Offline-Betrieb speichern (nur einmal pro Sitzung)
   function aufnahmenVorladen(j) {
     if (!("caches" in window) || !navigator.onLine) return;
     try { if (sessionStorage.getItem(SPEICHER_PREFIX + "audioGeladen")) return; } catch (e) { /* weiter */ }
-    const adressen = [];
-    ["de", "en"].forEach(function (sp) { (j[sp] || []).forEach(function (id) { adressen.push(BASE + "audio/" + sp + "/" + id + ".ogg"); }); });
+    // Die langsamen Aufnahmen nur dort vorladen, wo Klasse 1 oder 2 gespielt wird
+    const ordner = ["de", "en", "de-langsam"];
+    const laden = langsam() ? ordner : ["de", "en"];
+    const adressen = [], gewollt = new Set();
+    ordner.forEach(function (o) {
+      (j[o] || []).forEach(function (id) {
+        const a = new URL(BASE + "audio/" + o + "/" + id + ".ogg", location.href).href;
+        gewollt.add(a);
+        if (laden.indexOf(o) >= 0) adressen.push(a);
+      });
+    });
     caches.open("knobelkiste-audio").then(function (cache) {
       return cache.keys().then(function (vorhanden) {
         const da = new Set(vorhanden.map(function (r) { return r.url; }));
-        const gewollt = new Set(adressen);
         vorhanden.forEach(function (r) { if (!gewollt.has(r.url)) cache.delete(r); });
         const fehlt = adressen.filter(function (a) { return !da.has(a); });
         function naechste() {
@@ -320,11 +358,19 @@
   function stimmeSuchen(sprache) {
     sprache = sprache || "de";
     if (!("speechSynthesis" in window)) return null;
-    const stimmen = speechSynthesis.getVoices();
+    // Natürlich klingende Stimmen (Google, Microsoft "Natural", Apple) vor einfachen wie eSpeak
+    const stimmen = speechSynthesis.getVoices().filter(function (s) { return s.lang && s.lang.toLowerCase().replace("_", "-").indexOf(sprache) === 0; });
     const bevorzugt = { de: ["de-DE"], en: ["en-GB", "en-US"] }[sprache] || [];
-    let stimme = null;
-    bevorzugt.some(function (l) { stimme = stimmen.find(function (s) { return s.lang && s.lang.replace("_", "-") === l; }) || null; return stimme; });
-    stimme = stimme || stimmen.find(function (s) { return s.lang && s.lang.toLowerCase().indexOf(sprache) === 0; }) || null;
+    function punkte(s) {
+      const name = s.name || "";
+      let p = 0;
+      const l = bevorzugt.indexOf(s.lang.replace("_", "-"));
+      if (l >= 0) p += 10 - l;
+      if (/natural|online|neural|premium|enhanced|google|siri|anna|helena|katja|hedda/i.test(name)) p += 20;
+      if (/espeak|festival|mbrola|pico/i.test(name)) p -= 20;
+      return p;
+    }
+    const stimme = stimmen.slice().sort(function (a, b) { return punkte(b) - punkte(a); })[0] || null;
     stimmenCache[sprache] = stimme;
     return stimme;
   }
@@ -365,7 +411,7 @@
     aeusserung.lang = sprache === "en" ? "en-GB" : "de-DE";
     const stimme = stimmenCache[sprache] || stimmeSuchen(sprache);
     if (stimme) aeusserung.voice = stimme;
-    aeusserung.rate = sprache === "en" ? 0.85 : 0.9;
+    aeusserung.rate = langsam() ? 0.75 : sprache === "en" ? 0.85 : 0.9;
     if (danach) aeusserung.onend = function () { danach(); };
     speechSynthesis.speak(aeusserung);
   }
@@ -380,6 +426,11 @@
     const adresse = adressen.shift();
     if (!adresse) { if (danach) danach(); return; }
     const ton = new Audio(adresse);
+    // Fehlt in Klasse 1 und 2 eine langsame Aufnahme, wird die normale etwas langsamer abgespielt
+    if (langsam() && adresse.indexOf("/audio/de/") >= 0) {
+      ton.preservesPitch = true;
+      ton.playbackRate = 0.85;
+    }
     laufendeAufnahme = ton;
     ton.addEventListener("ended", function () {
       if (laufendeAufnahme === ton) aufnahmenAbspielen(adressen, sprache, ersatzText, danach);
@@ -396,8 +447,18 @@
     anhalten();
     let adressen = [aufnahmeAdresse(sprache, text)];
     if (!adressen[0]) {
-      adressen = saetze(text).map(function (t) { return aufnahmeAdresse(sprache, t); });
-      if (adressen.length < 2 || adressen.indexOf(null) >= 0) { browserVorlesen(text, sprache, danach); return; }
+      // Satz für Satz, und Sätze ohne Aufnahme aus Bausteinen
+      adressen = [];
+      const ok = saetze(text).every(function (satz) {
+        const a = aufnahmeAdresse(sprache, satz);
+        if (a) { adressen.push(a); return true; }
+        if (sprache !== "de") return false;
+        const teile = bausteine(satz).map(function (t) { return aufnahmeAdresse(sprache, t); });
+        if (!teile.length || teile.indexOf(null) >= 0) return false;
+        adressen = adressen.concat(teile);
+        return true;
+      });
+      if (!ok || !adressen.length) { browserVorlesen(text, sprache, danach); return; }
     }
     aufnahmenAbspielen(adressen, sprache, text, danach);
   }
