@@ -323,7 +323,7 @@
   // Alle Aufnahmen im Hintergrund für den Offline-Betrieb speichern (nur einmal pro Sitzung)
   function aufnahmenVorladen(j) {
     if (!("caches" in window) || !navigator.onLine) return;
-    try { if (sessionStorage.getItem(SPEICHER_PREFIX + "audioGeladen")) return; } catch (e) { /* weiter */ }
+    try { if (sessionStorage.getItem(SPEICHER_PREFIX + "audioGeladen" + (langsam() ? "Langsam" : ""))) return; } catch (e) { /* weiter */ }
     // Klasse 1 und 2 brauchen nur die langsamen Aufnahmen, die anderen Klassen nur die normalen.
     // Schon gespeicherte Aufnahmen der anderen Gruppe bleiben erhalten (ein Laptop für mehrere Klassen).
     const ordner = ["de", "en", "de-langsam"];
@@ -349,7 +349,7 @@
         return Promise.all([naechste(), naechste(), naechste()]);
       });
     }).then(function () {
-      try { sessionStorage.setItem(SPEICHER_PREFIX + "audioGeladen", "1"); } catch (e) { /* egal */ }
+      try { sessionStorage.setItem(SPEICHER_PREFIX + "audioGeladen" + (langsam() ? "Langsam" : ""), "1"); } catch (e) { /* egal */ }
     }).catch(function () {});
   }
 
