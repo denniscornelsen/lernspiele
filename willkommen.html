@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Willkommen · Knobelkiste</title>
+  <link rel="icon" href="gemeinsam/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="gemeinsam/stil.css">
+  <style>
+    .willkommen-kopf { text-align: center; margin: 24px 0 8px; }
+    .willkommen-kopf h1 { font-size: 2.4rem; margin: 0; color: var(--akzent-dunkel); }
+    .willkommen-kopf .kiste { width: 72px; height: 72px; }
+    .begruessung { display: flex; gap: 18px; align-items: center; background: var(--flaeche); border: 3px dashed var(--rand); border-radius: var(--radius); padding: 16px 20px; margin: 20px 0; }
+    .begruessung .figur-bild { width: 120px; }
+    .begruessung p { margin: 0 0 8px; }
+    @media (max-width: 560px) { .begruessung .figur-bild { width: 72px; } }
+    .los { text-align: center; margin: 24px 0 8px; }
+    .los .knopf { font-size: 1.3rem; padding: 14px 34px; }
+    .erwachsenen-info { margin-top: 40px; }
+    .erwachsenen-info h2 { font-size: 1.3rem; margin: 0 0 8px; }
+    .erwachsenen-info h3 { font-size: 1.05rem; margin: 22px 0 6px; }
+    .erwachsenen-info p, .erwachsenen-info li { font-size: 0.9rem; }
+    .browser-tipp { background: #e8f4ea; border: 2px solid #8bc59a; border-radius: 14px; padding: 10px 16px; }
+    .browser-hinweis { font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main class="seite">
+    <header class="willkommen-kopf">
+      <img class="kiste" src="gemeinsam/icon.svg" alt="">
+      <h1>Willkommen in der Knobelkiste!</h1>
+    </header>
+
+    <section class="begruessung">
+      <img class="figur-bild" src="gemeinsam/maskottchen/kiki-freut.svg" alt="Kiki Knobelkiste">
+      <div>
+        <p><b>Hallo, ich bin Kiki Knobelkiste!</b></p>
+        <p>Hier findest du Lernspiele für Deutsch, Mathe, Sachunterricht und Englisch.
+          Du suchst dir deine Klasse aus, dann ein Fach und ein Spiel. Für jede Runde bekommst du Sterne.</p>
+        <p>Du musst dich nicht anmelden. Deine Sterne und Antworten bleiben auf diesem Computer.</p>
+      </div>
+    </section>
+
+    <p class="los"><a class="knopf haupt" id="los" href="index.html">Los geht's!</a></p>
+
+    <section class="erwachsenen-info textseite" aria-labelledby="erwachsene-titel">
+      <h2 id="erwachsene-titel">Für Erwachsene</h2>
+      <p>Die Knobelkiste ist eine kostenlose Sammlung von Lernspielen für die Klassen 1 bis 4 nach dem Kernlehrplan NRW,
+        entstanden für die Hausaufgabenhilfe der Arche Bielefeld. Sie läuft im Browser, ohne Installation, ohne Anmeldung und ohne Werbung.</p>
+
+      <h3>Was mit den Daten passiert</h3>
+      <ul>
+        <li>Es gibt keine Konten, keine Cookies und keine Statistik- oder Werbedienste.</li>
+        <li>Sterne und Antworten der Kinder werden nur im Browser dieses Geräts gespeichert und nirgendwohin geschickt.</li>
+        <li>Unter <a href="antworten.html">Meine Antworten</a> kann ein Kind seine Aufgaben als PDF für die Lehrkraft herunterladen. Das PDF entsteht auf dem Gerät.</li>
+        <li>Auf gemeinsam genutzten Laptops bitte vor jedem neuen Kind auf <a href="antworten.html">Meine Antworten</a> den Knopf „Liste leeren“ drücken.</li>
+      </ul>
+
+      <h3>Welcher Browser?</h3>
+      <div class="browser-tipp">
+        <p><b>Wir empfehlen Firefox.</b> Alle Spiele laufen in jedem aktuellen Browser. Beim Vorlesen gibt es aber einen Unterschied:</p>
+        <ul>
+          <li>Die meisten Texte liest eine Aufnahme von unserem Server vor. Da wird nichts weitergegeben.</li>
+          <li>Bei manchen Aufgaben, etwa zufällig erzeugten Rechenaufgaben, liest die Stimme des Browsers vor.
+            <b>Firefox</b> nutzt dafür nur Stimmen, die auf dem Computer installiert sind.
+            <b>Chrome</b> und <b>Edge</b> bieten zusätzlich Online-Stimmen an. Wird so eine Stimme genutzt, schickt der Browser den Aufgabentext an Google bzw. Microsoft.
+            Die Knobelkiste nimmt deshalb immer zuerst eine Stimme auf dem Gerät, wenn es eine gibt.</li>
+        </ul>
+        <p class="browser-hinweis versteckt" id="browser-hinweis"></p>
+      </div>
+
+      <h3>Arbeitsblätter</h3>
+      <p>Zu jedem Spiel gibt es ein Arbeitsblatt zum Ausdrucken, mit Lösungsblatt. Bei jedem Ausdruck kommen neue Aufgaben.</p>
+
+      <p>Mehr dazu steht in der <a href="datenschutz.html">Datenschutzerklärung</a> und im <a href="impressum.html">Impressum</a>.</p>
+    </section>
+  </main>
+  <footer class="rechtliches" data-rechtliches><a href="willkommen.html">Infos für Erwachsene</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></footer>
+  <script>
+    (function () {
+      "use strict";
+      // Merken, dass die Willkommensseite gesehen wurde (index.html zeigt sie sonst beim ersten Besuch).
+      try { localStorage.setItem("knobelkiste.willkommenGesehen", "1"); } catch (e) { /* egal */ }
+
+      // Kurzer Hinweis, welcher Browser gerade benutzt wird
+      const ua = navigator.userAgent;
+      let text = "";
+      if (/Firefox\//.test(ua)) text = "Sie nutzen gerade Firefox. Prima!";
+      else if (/Edg\//.test(ua)) text = "Sie nutzen gerade Edge. Das funktioniert, für das Vorlesen empfehlen wir aber Firefox.";
+      else if (/Chrome\//.test(ua)) text = "Sie nutzen gerade Chrome oder einen ähnlichen Browser. Das funktioniert, für das Vorlesen empfehlen wir aber Firefox.";
+      if (text) {
+        const el = document.getElementById("browser-hinweis");
+        el.textContent = text;
+        el.classList.remove("versteckt");
+      }
+    })();
+  </script>
+</body>
+</html>

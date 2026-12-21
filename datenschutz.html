@@ -28,8 +28,8 @@
 
     <h2>1. Wer ist verantwortlich?</h2>
     <p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:<br>
-      <span class="platzhalter">Dennis Cornelsen</span>, <span class="platzhalter">Ehlentruper Weg 66</span>, <span class="platzhalter">33604 Bielefeld</span><br>
-      E-Mail: <span class="platzhalter">dc@vediki.de</span></p>
+      Dennis Cornelsen, Ehlentruper Weg 66, 33604 Bielefeld<br>
+      E-Mail: <a href="mailto:dc@vediki.de">dc@vediki.de</a></p>
 
     <h2>2. Das Wichtigste in Kürze</h2>
     <ul>
@@ -55,8 +55,8 @@
     <p>Diese Daten werden nur benötigt, um die Seite auszuliefern, ihre Sicherheit zu gewährleisten und Fehler zu finden.
       Sie werden nicht mit anderen Daten zusammengeführt und nicht ausgewertet, um einzelne Personen zu erkennen.
       Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und funktionierenden Angebot).
-      Die Logdateien werden nach <span class="platzhalter">Speicherdauer laut Hoster, z. B. 7 Tagen</span> gelöscht oder anonymisiert.</p>
-    <p>Mit dem Hoster besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO. 
+      Die Logdateien werden nach <span class="platzhalter">[Speicherdauer laut Hoster, z. B. 7 Tagen]</span> gelöscht oder anonymisiert.</p>
+    <p>Mit dem Hoster besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO.</p>
     <p>Die Verbindung ist per HTTPS verschlüsselt.</p>
 
     <h2>4. Was im Browser auf dem Gerät gespeichert wird</h2>
@@ -69,6 +69,7 @@
         Daraus kann unter „Meine Antworten“ ein PDF für Lehrkräfte erstellt werden.</li>
       <li>Den <b>Namen</b>, den ein Kind auf der Seite „Meine Antworten“ für das PDF eintippt. Ein Name ist freiwillig; ein Vorname genügt.</li>
       <li>Eine Markierung für die aktuelle Sitzung, ob die Sprachaufnahmen schon vorgeladen sind.</li>
+      <li>Eine Markierung, dass die Willkommensseite schon gezeigt wurde.</li>
       <li>Eine <b>Offline-Kopie</b> der Seiten und Sprachaufnahmen (Service Worker), damit die Spiele auch bei schwachem WLAN laufen.
         Sie enthält nur die Dateien der Knobelkiste, keine persönlichen Daten.</li>
     </ul>
@@ -88,8 +89,9 @@
     <p>Die meisten Texte werden mit Sprachaufnahmen vorgelesen, die auf unserem Server liegen. Dabei werden keine Daten an Dritte übertragen.</p>
     <p>Wenn es für einen Text keine Aufnahme gibt (zum Beispiel bei zufällig erzeugten Rechenaufgaben), nutzt die Seite die Vorlesefunktion des Browsers.
       Je nach Browser und Betriebssystem kann diese Stimme vom Hersteller online erzeugt werden (zum Beispiel einige „Google“-Stimmen in Chrome oder „Online“-Stimmen von Microsoft in Edge).
-      Dann schickt der Browser den vorzulesenden Aufgabentext an diesen Hersteller. Das liegt außerhalb unseres Einflusses; es werden dabei nur Aufgabentexte vorgelesen, keine Namen oder Antworten.
-      Wer das vermeiden möchte, nutzt einen Browser mit eingebauter Stimme (z. B. Firefox unter Linux) oder verzichtet bei diesen Aufgaben auf „Vorlesen“.</p>
+      Dann schickt der Browser den vorzulesenden Aufgabentext an diesen Hersteller. Es werden dabei nur Aufgabentexte vorgelesen, keine Namen oder Antworten.
+      Die Knobelkiste wählt deshalb immer zuerst eine Stimme, die auf dem Gerät installiert ist; eine Online-Stimme nur, wenn der Browser keine andere anbietet.</p>
+    <p><b>Wir empfehlen Firefox.</b> Firefox nutzt zum Vorlesen nur Stimmen, die auf dem Computer installiert sind, und schickt keine Texte an Dritte.</p>
 
     <h2>6. Kinder</h2>
     <p>Die Knobelkiste richtet sich an Grundschulkinder. Deshalb sammeln wir bewusst keine Daten über sie: Es gibt keine Konten, kein Tracking und keine Weitergabe.
@@ -108,6 +110,6 @@
     <p class="stand">Stand: Dezember 2026</p>
     <p><a href="impressum.html">Zum Impressum</a></p>
   </main>
-  <footer class="rechtliches" data-rechtliches><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></footer>
+  <footer class="rechtliches" data-rechtliches><a href="willkommen.html">Infos für Erwachsene</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></footer>
 </body>
 </html>
