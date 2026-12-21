@@ -201,11 +201,14 @@ Jedes Spiel hat ein Arbeitsblatt (Knopf „Arbeitsblatt“). Jedes Blatt hat ein
 Gibt man diese Nummer später wieder ein und schaltet „Lösungen zeigen“ an, erscheint das passende Lösungsblatt.
 Gedruckt wird über den Knopf „Drucken“ (DIN A4, auch als PDF speicherbar).
 
-## Veröffentlichen mit GitHub Pages
+## Online
 
-Einmalig in GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch**,
-Branch `main`, Ordner `/ (root)`, speichern. Nach ein bis zwei Minuten ist die Seite erreichbar unter
-https://denniscornelsen.github.io/lernspiele/
+Die Knobelkiste läuft unter **https://knobelkiste.vediki.de** (Hetzner-Server vediki.de, Caddy liefert den Ordner
+`/srv/www/knobelkiste` aus). Der Server holt sich alle 10 Minuten den neuesten Stand von `main`
+(systemd-Timer `knobelkiste-update.timer`, `git pull --ff-only`). Was hier gemergt wird, ist also spätestens
+10 Minuten später online.
+
+GitHub Pages wird nicht mehr genutzt.
 
 ## Lokal ausprobieren
 
