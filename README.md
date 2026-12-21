@@ -171,8 +171,15 @@ Neue Dateien bitte in `sw.js` bei `DATEIEN` eintragen und die Zahl bei `VERSION`
 Alles, was die Spiele vorlesen, ist als Aufnahme mitgeliefert (`audio/de/`, `audio/en/`), damit es auf
 jedem Computer gleich klingt und auch offline geht. Die Aufnahmen sind mit den freien Piper-Stimmen
 erzeugt: Deutsch „Thorsten“ (Datensatz CC0), Englisch „Cori“ (LibriVox-Aufnahmen, gemeinfrei).
-Fehlt für einen Text eine Aufnahme, spricht die Stimme des Browsers. Das ist bei Aufgaben mit
-Zufallszahlen so (Zahlen-Tresor, Teile vom Größen-Markt), weil es davon zu viele gibt.
+Klasse 1 und 2 hören eigene, langsamere Aufnahmen mit kleinen Pausen zwischen den Sätzen
+(`audio/de-langsam/`, gleiche Stimme, Einstellungen in `erzeugen.py`).
+
+Aufgaben mit Zufallszahlen (Zahlen-Tresor, Rechen-Raupe, Teile vom Größen-Markt) haben zu viele
+verschiedene Sätze für eigene Aufnahmen. Sie werden aus Bausteinen zusammengesetzt: Zahlen (0 bis 1000,
+langsam 0 bis 100), Rechenzeichen („plus“, „minus“, „gleich“ …) und die Wortgruppen dazwischen, z. B.
+„57“ + „minus“ + „3“ + „ist gleich?“. Erst wenn auch ein Baustein fehlt (etwa sehr große Zahlen in
+Klasse 4), spricht die Stimme des Browsers. Die klingt je nach Computer sehr unterschiedlich; es wird
+die natürlichste vorhandene deutsche Stimme genommen.
 
 **Nach dem Ändern von Wörtern, Fragen oder Sätzen** die Aufnahmen neu erzeugen:
 

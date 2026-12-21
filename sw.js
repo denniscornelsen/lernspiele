@@ -5,11 +5,11 @@
  * wird die gespeicherte Version gezeigt.
  * Bei neuen Dateien: VERSION erhöhen und Datei in DATEIEN eintragen.
  *
- * Sprachaufnahmen (audio/<sprache>/<prüfsumme>.ogg) ändern sich nie, ihr Name hängt am Text.
+ * Sprachaufnahmen (audio/<sprache>/<prüfsumme>.ogg, Klasse 1 und 2 auch audio/de-langsam/) ändern sich nie, ihr Name hängt am Text.
  * Sie liegen in einem eigenen Speicher, der bei neuen Versionen erhalten bleibt
  * (gemeinsam/app.js lädt sie im Hintergrund vor), und kommen zuerst aus dem Speicher.
  */
-const VERSION = "knobelkiste-v20";
+const VERSION = "knobelkiste-v21";
 const AUDIO = "knobelkiste-audio";
 const DATEIEN = [
   "./",
@@ -224,7 +224,7 @@ self.addEventListener("activate", function (event) {
 
 self.addEventListener("fetch", function (event) {
   if (event.request.method !== "GET" || new URL(event.request.url).origin !== location.origin) return;
-  if (/\/audio\/[a-z]+\/[0-9a-z]+\.ogg$/.test(new URL(event.request.url).pathname)) {
+  if (/\/audio\/[a-z-]+\/[0-9a-z]+\.ogg$/.test(new URL(event.request.url).pathname)) {
     event.respondWith(
       caches.open(AUDIO).then(function (cache) {
         return cache.match(event.request, { ignoreSearch: true }).then(function (gespeichert) {
